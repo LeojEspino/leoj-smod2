@@ -4,7 +4,7 @@
   "Body": {
     "Size": 0.5,
     "Length": 0.5,
-    "Velocity": 20.0,
+    "Velocity": 30.0,
     "Range": 16.0,
     "Lifetime": 0.25,
     "Color": "#FFFF5E",
@@ -19,8 +19,8 @@
       "AudioClip": "shot_03",
       "Ammunition": 100021,
       "Color": "#00000000",
-      "Quantity": 2,
-      "Rotation": "-5+i*10"
+      "Quantity": 3,
+      "Rotation": "-5+i*5"
     },
     {
       "Condition": 3,

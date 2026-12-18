@@ -3,7 +3,7 @@
   "Id": 30005,
   "QuestType": 2,
   "StartCondition": 6,
-  "Weight": 1.0,
+  "Weight": 0.05,
   "Requirement": {
     "Type": 6,
     "MinValue": 70,

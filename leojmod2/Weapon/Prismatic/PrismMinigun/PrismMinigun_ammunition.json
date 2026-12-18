@@ -3,7 +3,7 @@
   "Id": 1000210,
   "Body": {
     "Size": 1.0,
-    "Velocity": 40.0,
+    "Velocity": 60.0,
     "ParentVelocityEffect": 0.0,
     "AttachedToParent": true,
     "Range": 40.0,

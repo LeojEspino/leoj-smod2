@@ -5,8 +5,14 @@
     "Size": 1.0,
     "Velocity": 60.0,
     "Range": 40.0,
+    "Weight": 1.0,
     "BulletPrefab": 2010,
     "CanBeDisarmed": true
+  },
+  "Controller": {
+    "Type": 1,
+    "StartingVelocityModifier": 1.0,
+    "SmartAim": true
   },
   "Triggers": [
     {

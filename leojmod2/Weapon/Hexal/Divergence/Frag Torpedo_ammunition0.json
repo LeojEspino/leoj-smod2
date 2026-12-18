@@ -56,8 +56,8 @@
       "EffectType": 1,
       "VisualEffect": 10003,
       "Color": "#00000000",
-      "Size": 3.0,
-      "Lifetime": 1.0,
+      "Size": 0.5,
+      "Lifetime": 0.25,
       "Cooldown": 1.0
     }
   ],

@@ -10,7 +10,9 @@
 	// this is to avoid the annoying behaviour of EH adding and DBE removing fields
 	// from ship builds.
 	"KeepShipBuildsDefaultValues": true,
-	"FontIndex": 4, // index starts with 0, then 1,2....
+	"AddStartingVelocityModifier": true,
+	"CompileWithHeavyDuty": true,
+	"FontIndex": 6, // index starts with 0, then 1,2....
 	// You can add your own font, if the name is recognized it will work.
 	"Fonts": [
 		"Consolas",
@@ -139,13 +141,13 @@
 			"Accent3": "#6D6D6D" 
 		},
 		{
-			"Name": "DBE", 	// Not used internally, an ID
-			"BorderColor": "#191919",		// rgb(25,25,25)
-			"BackgroundColor": "#000000",	// 45, 45, 45 rgb
-			"FontColor": "#00FF00",			// COLOR OF FONT AND THE GRADIENT AT THE TOP
-			"Accent": "#414141", 			// 65, 65, 65 rgb
-			"Accent2": "#5F5F5F",			// rgb(95,95,95)
-			"Accent3": "#5F5F5F"			// USED FOR CREATE MOD BUTTON ONLY
+			"Name": "Redhood",
+			"BorderColor": "#202020",
+			"BackgroundColor": "#171616",
+			"FontColor": "#cd2b32",
+			"Accent": "#3c161d",
+			"Accent2": "#663839",
+			"Accent3": "#c82a31"
 		},
 	]
 }

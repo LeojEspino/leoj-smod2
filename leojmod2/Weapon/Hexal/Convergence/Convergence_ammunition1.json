@@ -5,7 +5,6 @@
     "Size": 1.0,
     "Length": 0.5,
     "Velocity": 20.0,
-    "ParentVelocityEffect": 0.0,
     "Range": 20.0,
     "Lifetime": 1.0,
     "Color": "#FFFF5E",
@@ -42,7 +41,7 @@
   "ImpactType": 1,
   "Effects": [
     {
-      "Power": 4.0
+      "Power": 10.0
     }
   ]
 }
