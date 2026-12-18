@@ -2,7 +2,7 @@
   "ItemType": 1,
   "Id": 69,
   "Name": "$InertialDamper",
-  "Description": "Slightly reduces ship weight.",
+  "Description": "Slightly reduces ship weight.\n\nThis component, capable of reducing a ship's weight, is an essential component for military ships. The massive increase in agility provided by these modules makes them the centerpiece of many fleets.\n\nDespite it's popularity, how it functions is a mystery.",
   "DisplayCategory": 6,
   "Availability": 1,
   "ComponentStatsId": 69,
