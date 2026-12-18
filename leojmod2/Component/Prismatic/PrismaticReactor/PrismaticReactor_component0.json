@@ -2,6 +2,7 @@
   "ItemType": 1,
   "Id": 1000308,
   "Name": "Prismatic Reactor",
+  "Description": "This reactor consists of a set of many crystals surrounding an anomaly. The crystals generates power, seemingly drawing from emissions of this anomaly.",
   "DisplayCategory": 3,
   "Availability": 1,
   "ComponentStatsId": 1000308,

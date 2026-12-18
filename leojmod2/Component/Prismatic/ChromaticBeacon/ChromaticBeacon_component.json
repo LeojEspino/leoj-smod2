@@ -2,7 +2,7 @@
   "ItemType": 1,
   "Id": 1000342,
   "Name": "Chromatic Beacon",
-  "Description": "Go to a Prismatic's starbase and interact with the Faction Mission to summon a special ship.",
+  "Description": "<i>This beacon emits a strange light. The crews are almost <color=#FF0000>h</color><color=#FF9900>y</color><color=#CBFF00>p</color><color=#32FF00>n</color><color=#00FF66>o</color><color=#00FEFF>t</color><color=#0065FF>i</color><color=#3200FF>z</color><color=#CC00FF>e</color><color=#FF0098>d</color> by its colors.</i>\n<color=#85FF8C7A><size=16>Go to a Prismatic starbase and interact with the Faction Mission to summon a special ship.</size></color>",
   "DisplayCategory": 6,
   "ComponentStatsId": 1,
   "Faction": 10005,

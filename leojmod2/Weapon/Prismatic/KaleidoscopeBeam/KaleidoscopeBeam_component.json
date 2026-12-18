@@ -2,6 +2,7 @@
   "ItemType": 1,
   "Id": 1000236,
   "Name": "Harmonic Beam",
+  "Description": "An extremely potent beam that tears enemy apart, but with a curious firing pattern.\n\n<i>This is the very definition of \"knife through butter\". It does exactly that to anything subjected to these rays. The only saving grace is it's limited range and strange sweeping fire.</i>",
   "DisplayCategory": 1,
   "Availability": 2,
   "ComponentStatsId": 1,

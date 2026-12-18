@@ -6,6 +6,7 @@
   },
   "SizeClass": 3,
   "Name": "Kaleidoscope",
+  "Description": "A powerful Prismatic ship equipped with an extremely potent beam emitter.\n\n<i>No bulk of armor will last that guy. Avoid it all cost.</i>",
   "Faction": 10005,
   "IconImage": "kaleidoscope.png",
   "IconScale": 1.0,

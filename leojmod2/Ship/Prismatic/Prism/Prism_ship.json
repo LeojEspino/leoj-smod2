@@ -5,6 +5,7 @@
     "LeaveWreck": 2
   },
   "Name": "Prism",
+  "Description": "The smallest Prismatic ship. Often seen with a devastating crystal-based weapon.\n\n<i>These...things, I would have been more comfortable fighting them if not for these \"ghost\" that remains after their death. I could not, for the better or the worse, find a better way to describe the aftermath of their destruction by any other words but \"a ghost\".</i>",
   "Faction": 10005,
   "IconImage": "prism.png",
   "IconScale": 1.0,

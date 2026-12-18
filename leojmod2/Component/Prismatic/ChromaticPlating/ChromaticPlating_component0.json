@@ -2,6 +2,7 @@
   "ItemType": 1,
   "Id": 1000310,
   "Name": "Light Chromatic Plating",
+  "Description": "This plating seems to be made out of some sort of crystalline growth. Provides excellent protection against most conventional weapons.",
   "DisplayCategory": 2,
   "Availability": 1,
   "ComponentStatsId": 1000310,

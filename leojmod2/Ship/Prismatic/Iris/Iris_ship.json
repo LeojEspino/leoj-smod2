@@ -6,6 +6,7 @@
   },
   "SizeClass": 3,
   "Name": "Iris",
+  "Description": "A large Prismatic ship capable of fielding many drones and wields an exotic weapon.\n\n<i>Best dealt with by a maneuverable ship with an experienced pilot. Even though this sounds simple, it's arsenal have strange trajectories. And getting hit by it can tear a ship apart in an instant.</i>",
   "Faction": 10005,
   "IconImage": "iris.png",
   "IconScale": 1.0,

@@ -2,6 +2,7 @@
   "ItemType": 1,
   "Id": 1000263,
   "Name": "Light Crusher",
+  "Description": "Fires a pair of crystal balls with an odd flight pattern, that partially shatters upon collision.\n\n<i>I call it the wrecking ball. Direct impact can tear apart hull, and even the shatter from their collision is bad news if one hits the ship. It will tear apart any close formations.</i>",
   "DisplayCategory": 1,
   "Availability": 1,
   "ComponentStatsId": 1,

@@ -2,6 +2,7 @@
   "ItemType": 1,
   "Id": 1000312,
   "Name": "Heavy Chromatic Plating",
+  "Description": "<i>If there are a weakness to these armors, it would be corrosion. These crystals gives way more easily against corrosive substances; however this is not a significant weakness.</i>",
   "DisplayCategory": 2,
   "Availability": 1,
   "ComponentStatsId": 1000312,

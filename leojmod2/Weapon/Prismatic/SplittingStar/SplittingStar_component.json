@@ -2,6 +2,7 @@
   "ItemType": 1,
   "Id": 1000313,
   "Name": "Splitting Star",
+  "Description": "Fires a strange pattern of many projectiles, with wide coverage.\n\n<i>The worst thing about this weapon is that it leaves no room to avoid. The pattern that it creates also remind me of what they call \"bullet hell\".</i>",
   "DisplayCategory": 1,
   "Availability": 2,
   "ComponentStatsId": 1,
