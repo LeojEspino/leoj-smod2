@@ -2,7 +2,7 @@
   "ItemType": 1,
   "Id": 71,
   "Name": "$InertialStabilizer",
-  "Description": "Reduces ship weight.",
+  "Description": "Reduces ship weight.\n\nThe Neganari holds monopoly over production and maintenance of these components - owing to their expertise over their functions - and makes extensive use of inertia reducers on their ships. This gives Neganari ships superior agility in battles, allowing their ships to pick opponents, engage or retreat on demand.",
   "DisplayCategory": 6,
   "Availability": 1,
   "ComponentStatsId": 71,
