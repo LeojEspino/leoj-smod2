@@ -2,6 +2,7 @@
   "ItemType": 1,
   "Id": 1000210,
   "Name": "Prism Minigun",
+  "Description": "Fires a hail of crystals with different effects on impact.\n\n<i>Seems to materialize exotic crystals out of thin air, and lob them at enemy ships. Each crystal do a different thing, thus makes it a gun with few counters but staying away from it's reach.</i>",
   "DisplayCategory": 1,
   "Availability": 1,
   "ComponentStatsId": 1,

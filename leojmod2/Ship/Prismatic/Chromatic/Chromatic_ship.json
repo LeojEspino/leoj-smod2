@@ -7,6 +7,7 @@
   "ShipRarity": 3,
   "SizeClass": 4,
   "Name": "Chromatic",
+  "Description": "An extremely powerful Prismatic capital ship, capable of laying waste to a large fleet by itself.\n\n<i>Took down seven capital ships before it fell. If that was not enough, when we finally saw an explosion ripping it in half, the \"ghost\" that spawned from it's wreck tore down our entire fleet. I went full speed and bolted as it fell, so I was spared the grip of death, but everyone else? Not so lucky. Not a single signal remained but a field of debris, when it finally calmed down.</i>",
   "Faction": 10005,
   "IconImage": "chromatic.png",
   "IconScale": 1.0,

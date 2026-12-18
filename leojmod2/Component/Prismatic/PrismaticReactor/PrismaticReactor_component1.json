@@ -1,7 +1,8 @@
 {
   "ItemType": 1,
   "Id": 1000309,
-  "Name": "Large Prismatic Reactor ",
+  "Name": "Large Prismatic Reactor",
+  "Description": "<i>This looks so rudimentary. Yet it is more efficient than anything we have ever produced. Tell me, what am i supposed to not be angry about? I can't even modify this damned thing without making it worse! Even through it looks like a kid assembled it!</i>",
   "DisplayCategory": 3,
   "Availability": 1,
   "ComponentStatsId": 1000309,

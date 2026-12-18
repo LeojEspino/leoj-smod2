@@ -2,6 +2,7 @@
   "ItemType": 1,
   "Id": 1000307,
   "Name": "Prism Rift",
+  "Description": "<i>This device draws open a localized wormhole inside of our ship. A ship of these rainbow guys comes out of it, and another one churns out after a while if the first one gets blown up. It functions exactly like a drone bay, which doesn't sit right with me. Why do it have these constraints? It feels like we are playing with fire trying to make use of this thing.</i>",
   "DisplayCategory": 5,
   "Availability": 2,
   "ComponentStatsId": 2,

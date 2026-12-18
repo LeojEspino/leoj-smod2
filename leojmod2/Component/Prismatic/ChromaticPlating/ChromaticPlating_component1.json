@@ -2,6 +2,7 @@
   "ItemType": 1,
   "Id": 1000311,
   "Name": "Chromatic Plating",
+  "Description": "<i>Crystals are rather effective as a defensive method on this scale. The crystals making up this armor are very tough. It also just straight up diffract beams and dissipate energy shocks. Pretty damn scary, and certainly very useful for our ships.</i>",
   "DisplayCategory": 2,
   "Availability": 1,
   "ComponentStatsId": 1000311,
