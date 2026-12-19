@@ -2,7 +2,7 @@
   "ItemType": 1,
   "Id": 1000102,
   "Name": "Counter Striker",
-  "Description": "Readies an attack, upon about to get hit, teleports you forward and do a long-range powerful strike",
+  "Description": "Readies a counter-attack, upon getting hit, teleports you forward and executes a long-range, powerful counter.",
   "DisplayCategory": 1,
   "Availability": 1,
   "ComponentStatsId": 1,
