@@ -2,6 +2,7 @@
   "ItemType": 1,
   "Id": 1000200,
   "Name": "!ì:<",
+  "Description": "Unknown weapon. No database matches.\n\nCaptain's log: <i>Ever since we made use of these....weapons, shipyards have been refusing us repair service. Plenty of gazes from other captains, too. Makes sense, with these wiggling black...things patched all over the ship. Not like we needed their services, anyways. \nHowever, it is also much more difficult to find willing crews to join us, and the rare few who do have a strange look on their face. They seems to love tending to the black masses clinging to our ship, though.</i>",
   "DisplayCategory": 1,
   "Availability": 1,
   "ComponentStatsId": 1,
