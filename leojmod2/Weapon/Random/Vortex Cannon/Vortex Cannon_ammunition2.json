@@ -1,0 +1,39 @@
+{
+  "ItemType": 25,
+  "Id": 3000042,
+  "Body": {
+    "Size": 1.0,
+    "AttachedToParent": true,
+    "Lifetime": 10.0
+  },
+  "Controller": {
+    "Type": 1,
+    "StartingVelocityModifier": 0.1
+  },
+  "Triggers": [
+    {
+      "Condition": 8,
+      "EffectType": 2,
+      "AudioClip": "zap_01",
+      "Ammunition": 3000043,
+      "Color": "#00000000",
+      "Quantity": 3,
+      "Size": 1.0,
+      "Cooldown": 0.7,
+      "Rotation": "RANDOM(-1,1) * 5",
+      "OffsetX": "0"
+    },
+    {
+      "Condition": 8,
+      "EffectType": 1,
+      "VisualEffect": 2000,
+      "Color": "#99FFE3",
+      "ColorMode": 2,
+      "Size": 0.9,
+      "Lifetime": 0.4,
+      "Cooldown": 0.7,
+      "UseBulletPosition": true
+    }
+  ],
+  "ImpactType": 2
+}

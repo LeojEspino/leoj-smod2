@@ -2,7 +2,7 @@
   "ItemType": 3,
   "Id": 30015,
   "WeaponClass": 1,
-  "FireRate": 0.05,
+  "FireRate": 0.04,
   "ActivationType": 2,
   "ControlButtonIcon": "controls_shot"
 }

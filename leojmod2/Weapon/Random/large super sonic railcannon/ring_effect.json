@@ -1,0 +1,12 @@
+{
+  "ItemType": 26,
+  "Id": 30017,
+  "Elements": [
+    {
+      "Image": "ring.png",
+      "Color": "#000000",
+      "GrowthRate": 1.0,
+      "ParticleSize": 0.001
+    }
+  ]
+}

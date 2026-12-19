@@ -1,0 +1,35 @@
+{
+  "ItemType": 25,
+  "Id": 3000041,
+  "Body": {
+    "Size": 1.0,
+    "AttachedToParent": true,
+    "Lifetime": 9.99,
+    "BulletPrefab": 100017
+  },
+  "Controller": {
+    "Type": 3,
+    "StartingVelocityModifier": 0.1,
+    "X": "COS(t * 1.1^t) * t",
+    "Y": "SIN(t * 1.1^t) * t",
+    "Rotation": "2^t"
+  },
+  "Triggers": [
+    {
+      "Condition": 1,
+      "EffectType": 2,
+      "Ammunition": 3000042,
+      "Color": "#00000000",
+      "Quantity": 1
+    },
+    {
+      "EffectType": 1,
+      "VisualEffect": 10004,
+      "Color": "#00000000",
+      "Size": 3.0,
+      "Lifetime": 0.1,
+      "UseBulletPosition": true
+    }
+  ],
+  "ImpactType": 1
+}

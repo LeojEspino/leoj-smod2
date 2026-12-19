@@ -1,0 +1,9 @@
+{
+  "ItemType": 3,
+  "Id": 30017,
+  "FireRate": 0.15,
+  "ActivationType": 1,
+  "ShotSound": "railshot",
+  "ShotEffectPrefab": "FlashAdditive",
+  "ControlButtonIcon": "controls_shot"
+}

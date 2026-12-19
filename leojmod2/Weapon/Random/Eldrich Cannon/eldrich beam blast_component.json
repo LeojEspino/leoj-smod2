@@ -1,0 +1,15 @@
+{
+  "ItemType": 1,
+  "Id": 30020,
+  "Name": "aksjdksh",
+  "Description": "something about this says this weapon is from a completely higher plain of existance",
+  "DisplayCategory": 1,
+  "ComponentStatsId": 1,
+  "Icon": "eldritch_cannon.png",
+  "Color": "#FADB50",
+  "Layout": "011110011110011110011110011110011110",
+  "CellType": "4",
+  "WeaponId": 30020,
+  "AmmunitionId": 30020,
+  "WeaponSlotType": "T"
+}

@@ -1,0 +1,26 @@
+{
+  "ItemType": 25,
+  "Id": 30018,
+  "Body": {
+    "Size": 1.0,
+    "ParentVelocityEffect": 0.0,
+    "Lifetime": 0.3,
+    "AiBulletBehavior": 3
+  },
+  "Triggers": [
+    {
+      "Condition": 1,
+      "EffectType": 1,
+      "VisualEffect": 3,
+      "Color": "#00000000",
+      "Size": 1.0,
+      "UseBulletPosition": true
+    }
+  ],
+  "ImpactType": 1,
+  "Effects": [
+    {
+      "Power": 150.0
+    }
+  ]
+}

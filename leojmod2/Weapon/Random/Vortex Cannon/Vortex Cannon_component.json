@@ -1,0 +1,14 @@
+{
+  "ItemType": 1,
+  "Id": 3000040,
+  "Name": "Vortex Cannon",
+  "DisplayCategory": 1,
+  "ComponentStatsId": 1,
+  "Icon": "doom11.png",
+  "Color": "#00FFA9",
+  "Layout": "111111111",
+  "CellType": "4",
+  "WeaponId": 3000040,
+  "AmmunitionId": 3000040,
+  "WeaponSlotType": "L"
+}

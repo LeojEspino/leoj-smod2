@@ -4,7 +4,7 @@
   "Body": {
     "Size": 1.0,
     "Range": 1.0,
-    "Lifetime": 4.0,
+    "Lifetime": 2.0,
     "FriendlyFire": true,
     "AiBulletBehavior": 3
   },
@@ -22,7 +22,7 @@
   "Effects": [
     {
       "Type": 7,
-      "Power": 200.0,
+      "Power": 150.0,
       "Factor": 2.0
     }
   ]

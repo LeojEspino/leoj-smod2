@@ -1,0 +1,24 @@
+{
+  "ItemType": 25,
+  "Id": 3000040,
+  "Body": {
+    "Size": 1.0,
+    "AttachedToParent": true,
+    "Range": 10.0,
+    "Lifetime": 10.0,
+    "Color": "#00FF88",
+    "EnergyCost": 20.0
+  },
+  "Triggers": [
+    {
+      "Condition": 1,
+      "EffectType": 2,
+      "Ammunition": 3000041,
+      "Color": "#00000000",
+      "Quantity": 3,
+      "Size": 0.5,
+      "Rotation": "i*(360/Quantity)+RANDOM(-1,1)*20"
+    }
+  ],
+  "ImpactType": 2
+}

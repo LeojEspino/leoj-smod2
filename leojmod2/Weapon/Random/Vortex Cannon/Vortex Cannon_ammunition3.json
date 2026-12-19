@@ -1,0 +1,38 @@
+{
+  "ItemType": 25,
+  "Id": 3000043,
+  "Body": {
+    "Size": 1.0,
+    "Range": 120.0,
+    "Lifetime": 0.2,
+    "BulletPrefab": 5,
+    "AiBulletBehavior": 2
+  },
+  "Controller": {
+    "Type": 2,
+    "StartingVelocityModifier": 0.1
+  },
+  "Triggers": [
+    {
+      "Condition": 3,
+      "EffectType": 1,
+      "VisualEffect": 2005,
+      "AudioClip": "explosion_04",
+      "Color": "#00000000",
+      "Size": 1.0,
+      "Lifetime": 0.3
+    }
+  ],
+  "ImpactType": 1,
+  "Effects": [
+    {
+      "DamageType": 1,
+      "Power": 2.0
+    },
+    {
+      "Type": 3,
+      "DamageType": 1,
+      "Power": 0.5
+    }
+  ]
+}

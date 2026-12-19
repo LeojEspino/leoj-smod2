@@ -1,0 +1,9 @@
+{
+  "ItemType": 3,
+  "Id": 30020,
+  "FireRate": 0.025,
+  "ActivationType": 1,
+  "ShotSound": "bigcannon2",
+  "ShotEffectPrefab": "FlashAdditive",
+  "ControlButtonIcon": "controls_shot"
+}
