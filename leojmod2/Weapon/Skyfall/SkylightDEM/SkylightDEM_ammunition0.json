@@ -1,0 +1,69 @@
+{
+  "ItemType": 25,
+  "Id": 207000,
+  "Body": {
+    "Size": 0.65,
+    "Velocity": 24.0,
+    "Range": 25.0,
+    "Lifetime": 4.0,
+    "Weight": 0.75,
+    "HitPoints": 5,
+    "Color": "#7FC9FF",
+    "BulletPrefab": 16,
+    "EnergyCost": 10.0,
+    "AiBulletBehavior": 1
+  },
+  "Controller": {
+    "Type": 1,
+    "StartingVelocityModifier": 0.01,
+    "SmartAim": true
+  },
+  "Triggers": [
+    {
+      "Condition": 5,
+      "EffectType": 2,
+      "AudioClip": "dragonfire_dem_payload_01",
+      "Ammunition": 2070001,
+      "Color": "#00000000",
+      "Quantity": 1,
+      "Size": 1.0,
+      "PowerMultiplier": 1.0
+    },
+    {
+      "Condition": 1,
+      "EffectType": 2,
+      "AudioClip": "dragonfire_dem_targeting_01",
+      "Ammunition": 2070002,
+      "Color": "#171616",
+      "Quantity": 1,
+      "Size": 1.0,
+      "Rotation": "0",
+      "OffsetX": "0"
+    },
+    {
+      "Condition": 1,
+      "EffectType": 4,
+      "VisualEffect": 207000,
+      "Color": "#808080",
+      "ColorMode": 1,
+      "Size": 2.0,
+      "Lifetime": 0.5
+    },
+    {
+      "Condition": 3,
+      "EffectType": 4,
+      "VisualEffect": 207000,
+      "AudioClip": "hit_01",
+      "Color": "#808080",
+      "ColorMode": 1,
+      "Size": 2.0,
+      "Lifetime": 1.0,
+      "OncePerCollision": true
+    }
+  ],
+  "Effects": [
+    {
+      "Power": 10.0
+    }
+  ]
+}

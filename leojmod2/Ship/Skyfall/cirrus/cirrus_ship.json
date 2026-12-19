@@ -49,9 +49,9 @@
     }
   ],
   "Features": {
-    "EnergyResistance": 0.5,
-    "KineticResistance": 0.2,
-    "HeatResistance": 0.2,
+    "EnergyResistance": 1.0,
+    "KineticResistance": 0.75,
+    "HeatResistance": 0.75,
     "EquipmentWeightBonus": -0.3,
     "VelocityBonus": 0.2,
     "TurnRateBonus": 0.2,

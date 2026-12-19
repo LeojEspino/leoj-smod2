@@ -1,0 +1,25 @@
+{
+  "ItemType": 25,
+  "Id": 77779,
+  "Body": {
+    "Size": 1.0,
+    "ParentVelocityEffect": 0.001,
+    "Lifetime": 1.0
+  },
+  "Triggers": [
+    {
+      "Condition": 1,
+      "EffectType": 1,
+      "VisualEffect": 200700,
+      "Color": "#00000000",
+      "Size": 1.0,
+      "Lifetime": 0.5
+    }
+  ],
+  "ImpactType": 2,
+  "Effects": [
+    {
+      "Power": 1E-06
+    }
+  ]
+}

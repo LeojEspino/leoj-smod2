@@ -1,0 +1,11 @@
+{
+  "ItemType": 3,
+  "Id": 200701,
+  "FireRate": 1.0,
+  "Magazine": 1,
+  "ActivationType": 1,
+  "ShotSound": "hit_01",
+  "ShotEffectPrefab": "0",
+  "EffectSize": 2.0,
+  "ControlButtonIcon": "controls_shot"
+}

@@ -1,0 +1,24 @@
+{
+  "ItemType": 1,
+  "Id": 200701,
+  "Name": "\"Thunderclap\" Multilance",
+  "Description": "<i>[ Best match: High energy laser shotgun / show partial match: true / WARNING: This variant does not have any registered database ID / WARNING: This variant has unlogged specifications ]</i>\n\n\"..firing a spread of multiple high-energy concentrated beams that tear through hull in an instant.\"",
+  "DisplayCategory": 1,
+  "Availability": 1,
+  "ComponentStatsId": 1,
+  "Faction": 30000,
+  "Level": 175,
+  "Icon": "cannon1.png",
+  "Color": "#7FC9FF",
+  "Layout": "1111",
+  "CellType": "4",
+  "WeaponId": 200701,
+  "AmmunitionId": 200701,
+  "WeaponSlotType": "L",
+  "PossibleModifications": [
+    16,
+    5,
+    66,
+    7
+  ]
+}

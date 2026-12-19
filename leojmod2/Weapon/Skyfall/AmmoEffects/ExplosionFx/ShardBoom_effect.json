@@ -1,0 +1,47 @@
+{
+  "ItemType": 26,
+  "Id": 77778,
+  "Elements": [
+    {
+      "Type": 6,
+      "Image": "shard_bullet.png",
+      "Color": "#00000000",
+      "Quantity": 8,
+      "Size": 0.5,
+      "Lifetime": 0.65,
+      "ParticleSize": 0.15
+    },
+    {
+      "Image": "star",
+      "Color": "#00000000",
+      "Size": 1.25,
+      "Lifetime": 0.75,
+      "ParticleSize": 0.001
+    },
+    {
+      "Type": 2,
+      "Image": "wave",
+      "Color": "#00000000",
+      "Size": 2.0,
+      "Lifetime": 0.5,
+      "ParticleSize": 0.001
+    },
+    {
+      "Type": 4,
+      "Image": "CloudWhite",
+      "ColorMode": 1,
+      "Color": "#8000FFFF",
+      "Quantity": 4,
+      "Lifetime": 0.45
+    },
+    {
+      "Type": 4,
+      "Image": "CloudWhite",
+      "ColorMode": 1,
+      "Color": "#80007F7F",
+      "Quantity": 2,
+      "Lifetime": 0.3,
+      "ParticleSize": 2.0
+    }
+  ]
+}

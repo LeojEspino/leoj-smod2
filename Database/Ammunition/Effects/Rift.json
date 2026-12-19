@@ -9,13 +9,13 @@
     },
     {
       "Type": 8,
-      "Image": "beam",
+      "Image": "laserthin.png",
       "ColorMode": 2,
       "Quantity": 6,
       "Size": 2.0,
       "TurnRate": 1.0,
       "Lifetime": 0.5,
-      "ParticleSize": 1.5
+      "ParticleSize": 2.0
     },
     {
       "Image": "cloud",

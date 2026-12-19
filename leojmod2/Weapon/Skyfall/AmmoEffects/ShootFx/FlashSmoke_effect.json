@@ -1,0 +1,31 @@
+{
+  "ItemType": 26,
+  "Id": 200700,
+  "Elements": [
+    {
+      "Image": "star",
+      "Color": "#7FFFFF",
+      "Size": 2.0,
+      "Lifetime": 2.5,
+      "ParticleSize": 0.5
+    },
+    {
+      "Type": 4,
+      "Image": "CloudWhite",
+      "Color": "#80007F7F",
+      "Quantity": 3,
+      "Lifetime": 0.75,
+      "ParticleSize": 0.5
+    },
+    {
+      "Type": 8,
+      "Image": "laserthin.png",
+      "ColorMode": 1,
+      "Color": "#7FFFFF",
+      "Quantity": 5,
+      "Size": 3.0,
+      "Lifetime": 0.0,
+      "ParticleSize": 1.5
+    }
+  ]
+}

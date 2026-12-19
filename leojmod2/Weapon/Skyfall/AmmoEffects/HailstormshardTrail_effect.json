@@ -1,0 +1,14 @@
+{
+  "ItemType": 26,
+  "Id": 77777,
+  "Elements": [
+    {
+      "Type": 6,
+      "Image": "shard_bullet.png",
+      "Color": "#00000000",
+      "Size": 0.01,
+      "Lifetime": 0.5,
+      "ParticleSize": 0.8
+    }
+  ]
+}

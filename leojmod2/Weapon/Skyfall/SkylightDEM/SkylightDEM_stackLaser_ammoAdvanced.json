@@ -1,0 +1,31 @@
+{
+  "ItemType": 25,
+  "Id": 2070001,
+  "Body": {
+    "AttachedToParent": true,
+    "Range": 1.0,
+    "Lifetime": 0.1,
+    "Color": "#00000000",
+    "BulletPrefab": 19,
+    "EnergyCost": 20.0,
+    "AiBulletBehavior": 2
+  },
+  "Triggers": [
+    {
+      "Condition": 1,
+      "EffectType": 2,
+      "AudioClip": "dragonfire_dem_payload_01",
+      "Ammunition": 207001,
+      "Color": "#00000000",
+      "Quantity": 5,
+      "Size": 1.0,
+      "PowerMultiplier": 1.0,
+      "Rotation": "0",
+      "OffsetX": "0"
+    }
+  ],
+  "ImpactType": 1,
+  "Effects": [
+    {}
+  ]
+}

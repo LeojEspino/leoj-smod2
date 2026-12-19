@@ -2,47 +2,46 @@
   "ItemType": 25,
   "Id": 200700,
   "Body": {
-    "Size": 1.15,
-    "Velocity": 35.0,
-    "Range": 50.0,
+    "Size": 0.75,
+    "Velocity": 30.0,
+    "Range": 10.0,
     "Color": "#B5F1F1",
-    "BulletPrefab": 100013,
+    "BulletPrefab": 2010,
     "EnergyCost": 2.5
-  },
-  "Controller": {
-    "StartingVelocityModifier": 0.1
   },
   "Triggers": [
     {
-      "Condition": 6,
+      "Condition": 2,
       "EffectType": 1,
-      "VisualEffect": 6,
-      "AudioClip": "hit_02",
+      "VisualEffect": 77778,
+      "AudioClip": "gun_hit_heavy_02",
       "Color": "#00000000",
-      "Size": 0.45,
+      "Size": 1.25,
       "Lifetime": 1.0
     },
     {
-      "Condition": 6,
-      "EffectType": 1,
-      "VisualEffect": 11,
-      "Color": "#00000000",
-      "Size": 0.5,
-      "Lifetime": 1.0
-    },
-    {
-      "Condition": 6,
+      "Condition": 2,
       "EffectType": 2,
       "Ammunition": 200700,
       "Color": "#00000000",
       "Quantity": 4,
       "Size": 0.5,
       "RandomFactor": 1.0,
-      "MaxNestingLevel": 2,
-      "Rotation": "RANDOM(0,90)"
+      "PowerMultiplier": 0.5,
+      "MaxNestingLevel": 1,
+      "Rotation": "RANDOM(-30,30)"
+    },
+    {
+      "Condition": 8,
+      "EffectType": 2,
+      "Ammunition": 77777,
+      "Color": "#00000000",
+      "Quantity": 1,
+      "Size": 1.0,
+      "Cooldown": 0.05,
+      "OffsetX": "0"
     }
   ],
-  "ImpactType": 1,
   "Effects": [
     {
       "Power": 5.0

@@ -1,0 +1,15 @@
+{
+  "ItemType": 1,
+  "Id": 207000,
+  "Name": "\"Skylight\" DEM Launcher",
+  "DisplayCategory": 1,
+  "ComponentStatsId": 1,
+  "Level": 200,
+  "Icon": "missile05.png",
+  "Color": "#7FFFFF",
+  "Layout": "110110110",
+  "CellType": "4",
+  "WeaponId": 207000,
+  "AmmunitionId": 207000,
+  "WeaponSlotType": "T"
+}

@@ -1,0 +1,12 @@
+{
+  "ItemType": 3,
+  "Id": 207000,
+  "WeaponClass": 3,
+  "FireRate": 0.25,
+  "Spread": 30.0,
+  "Magazine": 2,
+  "ActivationType": 1,
+  "ShotSound": "dragonfire_dem_fire_01",
+  "ShotEffectPrefab": "FlashAdditive",
+  "ControlButtonIcon": "controls_shot"
+}
