@@ -13,7 +13,7 @@
   "Layout": "110110110",
   "CellType": "4",
   "WeaponId": 100027,
-  "AmmunitionId": 100029,
+  "AmmunitionId": 100027,
   "WeaponSlotType": "C",
   "PossibleModifications": [
     13,
