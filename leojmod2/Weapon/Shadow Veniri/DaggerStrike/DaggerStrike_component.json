@@ -2,7 +2,7 @@
   "ItemType": 1,
   "Id": 100097,
   "Name": "Striker",
-  "Description": "Teleports you forward and does a single strike",
+  "Description": "Teleports your ship forward while executing a single slash",
   "DisplayCategory": 1,
   "Availability": 1,
   "ComponentStatsId": 1,

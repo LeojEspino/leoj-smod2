@@ -2,7 +2,7 @@
   "ItemType": 1,
   "Id": 100095,
   "Name": "Dagger Shooter",
-  "Description": "Shoots daggers that constantly slashes at what it hits",
+  "Description": "Shoots daggers that constantly slashes at it's target",
   "DisplayCategory": 1,
   "Availability": 1,
   "ComponentStatsId": 1,
