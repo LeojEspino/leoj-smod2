@@ -1,7 +1,7 @@
 {
   "ItemType": 3,
   "Id": 100027,
-  "FireRate": 4.0,
+  "FireRate": 1.0,
   "ActivationType": 1,
   "ShotEffectPrefab": "FlashAdditive",
   "ControlButtonIcon": "controls_shot"

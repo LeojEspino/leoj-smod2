@@ -1,0 +1,34 @@
+{
+  "ItemType": 25,
+  "Id": 1000345,
+  "Body": {
+    "Size": 10.0,
+    "Velocity": 100.0,
+    "Range": 100.0
+  },
+  "Triggers": [
+    {
+      "Condition": 3,
+      "EffectType": 2,
+      "Ammunition": 1000346,
+      "Color": "#00000000"
+    },
+    {
+      "Condition": 8,
+      "EffectType": 4,
+      "VisualEffect": 10006,
+      "Color": "#32FFFF5E",
+      "Size": 0.1,
+      "Lifetime": 0.5,
+      "Cooldown": 0.0125
+    },
+    {
+      "Condition": 1,
+      "EffectType": 1,
+      "VisualEffect": 10006,
+      "Color": "#00000000",
+      "Size": 0.1,
+      "UseBulletPosition": true
+    }
+  ]
+}

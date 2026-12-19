@@ -3,43 +3,24 @@
   "Id": 100027,
   "Body": {
     "Size": 1.0,
-    "Velocity": 30.0,
+    "Velocity": 100.0,
     "ParentVelocityEffect": 0.0,
-    "Range": 5.0
+    "AttachedToParent": true,
+    "Range": 100.0,
+    "Lifetime": 0.25,
+    "Color": "#FFFF5E",
+    "EnergyCost": 4.0,
+    "AiBulletBehavior": 2
   },
   "Triggers": [
     {
-      "Condition": 1,
+      "Condition": 8,
       "EffectType": 2,
+      "AudioClip": "shot_04",
       "Ammunition": 100028,
-      "ColorMode": 3,
-      "Quantity": 2,
-      "Rotation": "0",
-      "OffsetY": "-1+i*2"
-    },
-    {
-      "Condition": 5,
-      "EffectType": 2,
-      "Ammunition": 100029,
-      "ColorMode": 3,
-      "MaxNestingLevel": 5
-    },
-    {
-      "Condition": 2,
-      "EffectType": 4,
-      "VisualEffect": 2,
-      "AudioClip": "explosion_02",
       "Color": "#00000000",
-      "Size": 3.0,
-      "Lifetime": 0.5
-    },
-    {
-      "Condition": 2,
-      "EffectType": 4,
-      "VisualEffect": 1,
-      "ColorMode": 1,
-      "Size": 1.0,
-      "Lifetime": 0.5
+      "Cooldown": 0.1,
+      "Rotation": "RANDOM(150, 210)"
     }
   ],
   "ImpactType": 1
