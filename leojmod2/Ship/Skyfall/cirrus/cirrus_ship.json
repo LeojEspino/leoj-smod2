@@ -1,0 +1,62 @@
+{
+  "ItemType": 6,
+  "Id": 77777,
+  "Name": "Cirrus",
+  "Description": "A remnant from some ancient, obscure autonomous weapon systems project long abandoned. The Cirrus is a frigate that flanks, and destroys enemy ships with it's powerful thrusters..",
+  "Faction": 30000,
+  "IconImage": "cirrus_icon.png",
+  "IconScale": 1.0,
+  "ModelImage": "cirrus.png",
+  "ModelScale": 2.15,
+  "EngineColor": "#7FFFFF",
+  "Engines": [
+    {
+      "Position": {
+        "x": -0.5,
+        "y": 0.1
+      },
+      "Size": 0.2
+    },
+    {
+      "Position": {
+        "x": -0.5,
+        "y": -0.1
+      },
+      "Size": 0.2
+    }
+  ],
+  "Layout": "000000000000000000000000004400000000000000004400000000000000004400000000000000002200000000000000002200000000000000002200000000000000002200000000000000042240000000000000042240000000000000042240000000000000032230000000000000553355000000000000553355000000000001103301100000000000001100000000000000001100000000000000000000000000",
+  "Barrels": [
+    {
+      "Position": {
+        "x": 0.7647059
+      },
+      "WeaponClass": "CLST"
+    },
+    {
+      "Position": {
+        "x": -0.05882353,
+        "y": 0.1764706
+      },
+      "WeaponClass": "CT"
+    },
+    {
+      "Position": {
+        "x": -0.05882353,
+        "y": -0.1764706
+      },
+      "WeaponClass": "CT"
+    }
+  ],
+  "Features": {
+    "EnergyResistance": 0.5,
+    "KineticResistance": 0.2,
+    "HeatResistance": 0.2,
+    "EquipmentWeightBonus": -0.3,
+    "VelocityBonus": 0.2,
+    "TurnRateBonus": 0.2,
+    "ArmorBonus": -0.1,
+    "EnergyBonus": 0.3
+  },
+  "BuiltinDevices": []
+}

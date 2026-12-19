@@ -1,0 +1,83 @@
+{
+  "ItemType": 6,
+  "Id": 77780,
+  "SizeClass": 1,
+  "Name": "Cirrostratus",
+  "Faction": 30000,
+  "IconImage": "cirrostratus_icon.png",
+  "IconScale": 1.0,
+  "ModelImage": "cirrostratus.png",
+  "ModelScale": 3.0,
+  "EngineColor": "#7FFFFF",
+  "Engines": [
+    {
+      "Position": {
+        "x": -0.5,
+        "y": -0.1
+      },
+      "Size": 0.3
+    },
+    {
+      "Position": {
+        "x": -0.5,
+        "y": 0.1
+      },
+      "Size": 0.3
+    },
+    {
+      "Position": {
+        "x": -0.55,
+        "y": -0.2
+      },
+      "Size": 0.1
+    },
+    {
+      "Position": {
+        "x": -0.55,
+        "y": 0.2
+      },
+      "Size": 0.1
+    }
+  ],
+  "Layout": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000111000000000000000000000044400000000000000000000004440000000000000000000000444000000000000000000000011100000000000000000000002220000000000000000000000222000000000000000000000022200000000000000000000012221000000000000000000044222440000000000000000004422244000000000000000000332223300000000000000000035535530000000000000000055553555500000000000000015500100551000000000000001100010001100000000000000000001000000000000000000000000100000000000000000000000000000000000000000000000000000000000000",
+  "Barrels": [
+    {
+      "Position": {
+        "x": 0.416666657
+      },
+      "AutoAimingArc": 30.0,
+      "RotationSpeed": 15.0,
+      "WeaponClass": "CLST"
+    },
+    {
+      "Position": {
+        "x": -0.208333328,
+        "y": 0.208333328
+      },
+      "AutoAimingArc": 15.0,
+      "RotationSpeed": 5.0,
+      "WeaponClass": "CLS"
+    },
+    {
+      "Position": {
+        "x": -0.208333328,
+        "y": -0.208333328
+      },
+      "AutoAimingArc": 15.0,
+      "RotationSpeed": 5.0,
+      "WeaponClass": "CLS"
+    }
+  ],
+  "Features": {
+    "EnergyResistance": 0.5,
+    "KineticResistance": 0.2,
+    "HeatResistance": 0.2,
+    "ShipWeightBonus": -0.3,
+    "EquipmentWeightBonus": -0.3,
+    "VelocityBonus": 0.2,
+    "TurnRateBonus": 0.2,
+    "ArmorBonus": -0.1,
+    "EnergyBonus": 0.3
+  },
+  "BuiltinDevices": []
+}

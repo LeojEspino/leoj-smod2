@@ -1,0 +1,14 @@
+{
+  "ItemType": 6,
+  "Id": 77778,
+  "Name": "Cirrostratus",
+  "IconImage": "fs1",
+  "IconScale": 1.0,
+  "ModelImage": "fs1",
+  "ModelScale": 1.0,
+  "Layout": "4",
+  "Barrels": [
+    {}
+  ],
+  "BuiltinDevices": []
+}

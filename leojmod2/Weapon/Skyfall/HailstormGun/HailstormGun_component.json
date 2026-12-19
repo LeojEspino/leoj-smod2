@@ -1,0 +1,24 @@
+{
+  "ItemType": 1,
+  "Id": 200700,
+  "Name": "\"Hailstorm\" Kinetic Fragments",
+  "Description": "<i>[ Best match: \"Hailstorm\" kinetic shotgun / show partial match: true / WARNING: This variant does not have any registered database ID / WARNING: This variant has unlogged specifications ]</i>\n\n\"...firing ultra-dense kinetic shards that cut through armor and spall throughout a ship's compartments in seconds, as it's brittleness causes it to fragment upon impact.\"",
+  "DisplayCategory": 1,
+  "Availability": 1,
+  "ComponentStatsId": 1,
+  "Faction": 30000,
+  "Level": 175,
+  "Icon": "shotgun1",
+  "Color": "#7FFFFF",
+  "Layout": "010010010",
+  "CellType": "4",
+  "WeaponId": 200700,
+  "AmmunitionId": 200700,
+  "WeaponSlotType": "C",
+  "PossibleModifications": [
+    16,
+    5,
+    2,
+    7
+  ]
+}
