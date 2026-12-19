@@ -2,6 +2,7 @@
   "ItemType": 1,
   "Id": 1000180,
   "Name": "‡m ö",
+  "Description": "Unknown weapon. No database matches.\n\nSensor report: <i>It bends space around it. Seems to draw in local background radiation and gives off false readings on sensors. This doesn't feel like the usual gravity weapons, sensor logs give off signs of extreme mass increase near the target ship. How did it even do that?</i>",
   "DisplayCategory": 1,
   "Availability": 1,
   "ComponentStatsId": 1,

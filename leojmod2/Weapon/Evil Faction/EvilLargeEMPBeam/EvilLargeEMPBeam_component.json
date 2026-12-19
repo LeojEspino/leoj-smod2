@@ -2,6 +2,7 @@
   "ItemType": 1,
   "Id": 1000191,
   "Name": "CTÔ ú",
+  "Description": "Unknown weapon. No database matches.\n\nDamage control report: <i>It fried most of our electronic systems. Tech looked at me like I massacred his entire family when he heard the news. This will cost a lot to replace, not to mention how everyone on the ship is pissed off at you, captain, for engaging in combat with these guys.</i>",
   "DisplayCategory": 1,
   "Availability": 1,
   "ComponentStatsId": 1,

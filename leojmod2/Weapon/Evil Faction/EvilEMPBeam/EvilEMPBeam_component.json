@@ -2,6 +2,7 @@
   "ItemType": 1,
   "Id": 1000169,
   "Name": "îPg",
+  "Description": "Unknown weapon. No database matches.\n\nTech report: <i>This thing can destroy electronics in record speed. Nasty EMP burst. I recommend you do not engage in combat with these guys any further. Please, captain.</i>",
   "DisplayCategory": 1,
   "Availability": 1,
   "ComponentStatsId": 1,
