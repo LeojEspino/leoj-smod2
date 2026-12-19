@@ -4,6 +4,6 @@
   "Type": 1,
   "ArmorPoints": 12.5,
   "Weight": 200.0,
-  "KineticResistance": 18.75,
-  "ThermalResistance": 18.75
+  "KineticResistance": 12.5,
+  "ThermalResistance": 12.5
 }
