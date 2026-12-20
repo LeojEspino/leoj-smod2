@@ -2,7 +2,7 @@
   "ItemType": 14,
   "Id": 20004,
   "Name": "Mirage",
-  "Color": "#FEA3E4",
-  "HomeStarDistance": 50,
-  "WanderingShipsDistance": 25
+  "Color": "#FF7575",
+  "HomeStarDistance": 70,
+  "WanderingShipsDistance": 40
 }

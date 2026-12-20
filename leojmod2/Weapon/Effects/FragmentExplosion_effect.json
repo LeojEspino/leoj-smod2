@@ -1,0 +1,11 @@
+{
+  "ItemType": 26,
+  "Id": 10007,
+  "Elements": [
+    {
+      "Image": "13explosion.png",
+      "Color": "#00000000",
+      "GrowthRate": 1.0
+    }
+  ]
+}

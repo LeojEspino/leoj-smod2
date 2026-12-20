@@ -1,0 +1,12 @@
+{
+  "ItemType": 26,
+  "Id": 10008,
+  "Elements": [
+    {
+      "Rotation": 90.0,
+      "Image": "trace_01.png",
+      "Color": "#00000000",
+      "Size": 10.0
+    }
+  ]
+}

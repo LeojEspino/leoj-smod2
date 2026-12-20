@@ -1,0 +1,23 @@
+{
+  "ItemType": 25,
+  "Id": 1000348,
+  "Body": {
+    "Size": 0.5,
+    "Velocity": 5.0,
+    "ParentVelocityEffect": 0.0,
+    "Range": 999.0,
+    "Lifetime": 0.5,
+    "BulletPrefab": 2010,
+    "CanBeDisarmed": true,
+    "FriendlyFire": true
+  },
+  "Triggers": [
+    {
+      "Condition": 5,
+      "EffectType": 2,
+      "Ammunition": 1000349,
+      "Color": "#00000000"
+    }
+  ],
+  "ImpactType": 1
+}

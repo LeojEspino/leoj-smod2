@@ -1,0 +1,46 @@
+{
+  "ItemType": 6,
+  "Id": 1000130,
+  "Name": "Peer",
+  "Faction": 20004,
+  "IconImage": "peericon.png",
+  "IconScale": 1.0,
+  "ModelImage": "peer.png",
+  "ModelScale": 1.0,
+  "EngineColor": "#40FF7A7A",
+  "Engines": [
+    {
+      "Position": {
+        "x": -0.8
+      },
+      "Size": 0.125
+    }
+  ],
+  "Layout": "0011100001310040131044334334132423105242500500050",
+  "Barrels": [
+    {
+      "Position": {
+        "x": 0.1,
+        "y": 0.9
+      },
+      "WeaponClass": "TM"
+    },
+    {
+      "Position": {
+        "x": 0.1,
+        "y": -0.9
+      },
+      "WeaponClass": "M"
+    },
+    {
+      "Position": {
+        "x": -0.4
+      },
+      "AutoAimingArc": 120.0,
+      "WeaponClass": "T",
+      "Image": "peerturret.png",
+      "Size": 0.75
+    }
+  ],
+  "BuiltinDevices": []
+}
