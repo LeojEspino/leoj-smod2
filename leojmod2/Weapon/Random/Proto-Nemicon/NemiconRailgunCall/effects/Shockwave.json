@@ -1,0 +1,12 @@
+{
+  "ItemType": 26,
+  "Id": 5007,
+  "Elements": [
+    {
+      "Type": 1,
+      "Image": "glowring.png",
+      "Size": 0.1,
+      "GrowthRate": 3.0
+    }
+  ]
+}

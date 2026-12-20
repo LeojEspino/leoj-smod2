@@ -1,7 +1,8 @@
 {
   "ItemType": 3,
   "Id": 5030,
-  "FireRate": 0.5,
+  "WeaponClass": 1,
+  "FireRate": 0.2,
   "ActivationType": 1,
   "ControlButtonIcon": "controls_missile"
 }

@@ -1,0 +1,40 @@
+{
+  "ItemType": 25,
+  "Id": 5030,
+  "Body": {
+    "Size": 2.0,
+    "Velocity": 20.0,
+    "Range": 280.0,
+    "Color": "#B0BAFF",
+    "EnergyCost": 100.0,
+    "BulletPrefab": 5005
+  },
+  "Controller": {
+    "Type": 1,
+    "StartingVelocityModifier": 0.1
+  },
+  "Triggers": [
+    {
+      "Condition": 1,
+      "EffectType": 1,
+      "AudioClip": "shot_06"
+    },
+    {
+      "Condition": 8,
+      "EffectType": 2,
+      "Ammunition": 5031,
+      "Quantity": 1,
+      "Cooldown": 0.3
+    },
+    {
+      "Condition": 2,
+      "EffectType": 2,
+      "Ammunition": 5032,
+      "Quantity": 1,
+      "Cooldown": 0.3
+    }
+  ],
+  "ImpactType": 1,
+  "Effects": [
+  ]
+}

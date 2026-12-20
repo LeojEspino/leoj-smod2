@@ -44,16 +44,16 @@
   "Barrels": [
     {
       "Position": {
-        "x": 0.9,
-        "y": 0.06666667
+        "x": 0.98,
+        "y": 0.05
       },
       "AutoAimingArc": 5.0,
       "WeaponClass": "L"
     },
     {
       "Position": {
-        "x": 0.9,
-        "y": -0.06666667
+        "x": 0.98,
+        "y": -0.05
       },
       "AutoAimingArc": 5.0,
       "WeaponClass": "L"

@@ -1,0 +1,41 @@
+{
+  "ItemType": 26,
+  "Id": 5004,
+  "Elements": [
+    {
+      "Type": 1,
+      "Image": "sparkle.png",
+      "ColorMode": 3,
+      "Color": "#40FFFFFF",
+      "Size": 0.4,
+      "GrowthRate": 4.0,
+      "TurnRate": 120.0
+    },
+    {
+      "Type": 1,
+      "Image": "explo1.png",
+      "Size": 0.2,
+      "GrowthRate": 5.0,
+      "TurnRate": -120.0
+    },
+    {
+      "Type": 1,
+      "Image": "extend.png",
+      "ColorMode": 3,
+      "Color": "#0FFFFFFF",
+      "Size": 0.3,
+      "GrowthRate": 8.0
+    },
+    {
+      "Type": 1,
+      "Image": "extend.png",
+      "ColorMode": 3,
+      "Color": "#0FFFFFFF",
+      "Size": 0.2,
+      "GrowthRate": 8.0
+    },
+    {
+      "Type": 5
+    }
+  ]
+}

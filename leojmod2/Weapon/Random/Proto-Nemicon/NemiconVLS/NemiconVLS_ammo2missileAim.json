@@ -1,0 +1,41 @@
+{
+  "ItemType": 25,
+  "Id": 5022,
+  "Body": {
+    "Size": 0.3,
+    "Velocity": 50.0,
+    "AttachedToParent": true,
+    "Range": 140.0,
+    "Lifetime": 0.48,
+    "Color": "#B0BAFF",
+    "BulletPrefab": 5004,
+    "EnergyCost": 5.0,
+    "AiBulletBehavior": 1
+  },
+  "Controller": {
+    "Type": 1,
+    "StartingVelocityModifier": 0.1
+  },
+  "Triggers": [
+    {
+      "SyncLifetimeWithBullet": true,
+      "Condition": 1,
+      "EffectType": 1,
+      "VisualEffect": 5003,
+      "AudioClip": "shot_01",
+      "Size": 12.0
+    },
+    {
+      "Condition": 5,
+      "EffectType": 2,
+      "Ammunition": 5023,
+      "Quantity": 1
+    },
+    {
+      "Condition": 3,
+      "EffectType": 2,
+      "Ammunition": 5024,
+      "Quantity": 1
+    }
+  ]
+}

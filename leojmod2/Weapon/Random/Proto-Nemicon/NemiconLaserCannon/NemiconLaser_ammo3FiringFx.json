@@ -1,0 +1,25 @@
+{
+  "ItemType": 25,
+  "Id": 5013,
+  "Body": {
+    "Size": 1.0,
+    "ParentVelocityEffect": 0.0,
+    "AttachedToParent": true,
+    "Lifetime": 555.0,
+    "Color": "#FFFFFF",
+    "EnergyCost": 50.0
+  },
+  "Controller": {
+    "StartingVelocityModifier": 0.1
+  },
+  "Triggers": [
+    {
+      "SyncLifetimeWithBullet": true,
+      "Condition": 1,
+      "EffectType": 1,
+      "VisualEffect": 5002,
+      "Size": 0.8
+    }
+  ],
+  "ImpactType": 1
+}

@@ -1,0 +1,13 @@
+{
+  "ItemType": 26,
+  "Id": 5008,
+  "Elements": [
+    {
+      "Type": 1,
+      "Image": "lightbolt.png",
+      "Size": 4.0,
+      "Color": "2FFFFFF",
+      "ColorMode": 2
+    }
+  ]
+}

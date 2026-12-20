@@ -1,0 +1,30 @@
+{
+  "ItemType": 25,
+  "Id": 5037,
+  "Body": {
+    "Size": 1.0,
+    "Lifetime": 0.3
+  },
+  "Controller": {
+    "StartingVelocityModifier": 0.1
+  },
+  "Triggers": [
+    {
+      "Condition": 1,
+      "EffectType": 1,
+      "VisualEffect": 5007,
+      "Size": 8.0,
+      "Lifetime": 1.0
+    },
+    {
+      "Condition": 1,
+      "EffectType": 1,
+      "VisualEffect": 5008,
+      "Size": 8.0,
+      "Lifetime": 1.0
+    }
+  ],
+  "ImpactType": 1,
+  "Effects": [
+  ]
+}

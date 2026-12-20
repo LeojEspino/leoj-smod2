@@ -3,10 +3,10 @@
   "Id": 5001,
   "Body": {
     "Size": 0.1,
+    "Velocity": 500.0,
     "AttachedToParent": true,
-    "Lifetime": 99999.0,
     "Range": 25.0,
-    "Velocity": 500.0
+    "Lifetime": 99999.0
   },
   "Controller": {
     "Type": 1,
@@ -21,6 +21,5 @@
     }
   ],
   "ImpactType": 1,
-  "Effects": [
-  ]
+  "Effects": []
 }

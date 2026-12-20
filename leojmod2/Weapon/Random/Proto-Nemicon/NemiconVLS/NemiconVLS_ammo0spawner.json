@@ -1,0 +1,28 @@
+{
+  "ItemType": 25,
+  "Id": 5020,
+  "Body": {
+    "Size": 0.1,
+    "Velocity": 50.0,
+    "Range": 140.0,
+    "Lifetime": 0.02,
+    "Color": "#D8D4FF",
+    "EnergyCost": 2.0,
+    "AiBulletBehavior": 1
+  },
+  "Controller": {
+    "StartingVelocityModifier": 0.1
+  },
+  "Triggers": [
+    {
+      "Condition": 1,
+      "EffectType": 2,
+      "Ammunition": 5021,
+      "Quantity": 1,
+      "OffsetY": "RANDOM(-0.3,0.4)",
+      "OffsetX": "RANDOM(-0.1,0.0)"
+    }
+  ],
+  "ImpactType": 1,
+  "Effects": []
+}

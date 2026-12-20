@@ -1,0 +1,19 @@
+{
+  "ItemType": 25,
+  "Id": 5012,
+  "Body": {
+    "Size": 1.5,
+    "Length": 3.0,
+    "Velocity": 30.0,
+    "ParentVelocityEffect": 0.0,
+    "Range": 2.0,
+    "Color": "#FFFFFF",
+    "BulletPrefab": 5000,
+    "EnergyCost": 50.0
+  },
+  "Controller": {
+    "StartingVelocityModifier": 0.1
+  },
+  "Triggers": [],
+  "ImpactType": 1
+}

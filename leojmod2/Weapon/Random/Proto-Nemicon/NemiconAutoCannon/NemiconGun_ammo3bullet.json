@@ -3,9 +3,9 @@
   "Id": 5003,
   "Body": {
     "Size": 8.0,
-    "Range": 25.0,
     "Velocity": 200.0,
-    "BulletPrefab": 5200 
+    "Range": 25.0,
+    "BulletPrefab": 5200
   },
   "Controller": {
     "StartingVelocityModifier": 0.1
