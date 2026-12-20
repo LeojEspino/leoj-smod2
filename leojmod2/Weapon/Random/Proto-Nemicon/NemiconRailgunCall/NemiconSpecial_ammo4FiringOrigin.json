@@ -3,7 +3,7 @@
   "Id": 5034,
   "Body": {
     "Size": 2.0,
-    "Lifetime": 1.0,
+    "Lifetime": 0.2,
     "ParentVelocityEffect": 0.0,
     "Color": "#B0BAFF",
     "EnergyCost": 100.0
@@ -12,13 +12,6 @@
     "StartingVelocityModifier": 0.1
   },
   "Triggers": [
-    {
-      "Condition": 1,
-      "EffectType": 1,
-      "VisualEffect": 5006,
-      "Size": 3.0,
-      "Lifetime": 1.0
-    },
     {
       "Condition": 1,
       "EffectType": 2,
