@@ -1,0 +1,30 @@
+{
+  "ItemType": 25,
+  "Id": 5003,
+  "Body": {
+    "Size": 8.0,
+    "Range": 25.0,
+    "Velocity": 200.0,
+    "BulletPrefab": 5200 
+  },
+  "Controller": {
+    "StartingVelocityModifier": 0.1
+  },
+  "Triggers": [
+    {
+      "Condition": 1,
+      "EffectType": 1,
+      "AudioClip": "shot_light"
+    },
+    {
+      "Condition": 3,
+      "EffectType": 1,
+      "AudioClip": "hit_02"
+    }
+  ],
+  "Effects": [
+    {
+      "Power": 0.25
+    }
+  ]
+}
