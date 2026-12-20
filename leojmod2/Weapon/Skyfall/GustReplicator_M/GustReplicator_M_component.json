@@ -1,0 +1,22 @@
+{
+  "ItemType": 1,
+  "Id": 207100,
+  "Name": "\"Gust\" Attack Drone Replicator",
+  "DisplayCategory": 1,
+  "Availability": 3,
+  "ComponentStatsId": 1,
+  "Faction": 30000,
+  "Level": 300,
+  "Icon": "missile05.png",
+  "Color": "#7FC9FF",
+  "Layout": "111111111",
+  "CellType": "4",
+  "WeaponId": 207100,
+  "AmmunitionId": 207100,
+  "WeaponSlotType": "S",
+  "PossibleModifications": [
+    16,
+    5,
+    7
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "ItemType": 3,
+  "Id": 207100,
+  "FireRate": 0.1,
+  "Magazine": 1,
+  "ActivationType": 1,
+  "ShotSound": "dragonfire_dem_fire_01",
+  "ShotEffectPrefab": "FlashAdditive",
+  "VisualEffect": 207000,
+  "EffectSize": 3.0,
+  "ControlButtonIcon": "controls_shot"
+}
