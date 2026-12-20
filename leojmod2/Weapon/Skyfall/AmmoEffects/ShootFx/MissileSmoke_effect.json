@@ -6,20 +6,20 @@
       "Type": 3,
       "Image": "cloudWhite",
       "ColorMode": 1,
-      "Color": "#808080",
+      "Color": "#80404040",
       "Quantity": 2,
       "Size": 2.0,
       "Lifetime": 0.5,
-      "ParticleSize": 3.0
+      "ParticleSize": 0.001
     },
     {
       "Type": 3,
       "Image": "cloudWhite",
       "ColorMode": 1,
-      "Color": "#606060",
+      "Color": "#5A808080",
       "Quantity": 4,
       "Lifetime": 0.75,
-      "ParticleSize": 1.25
+      "ParticleSize": 0.001
     }
   ]
 }

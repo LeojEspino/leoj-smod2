@@ -31,17 +31,6 @@
     },
     {
       "Condition": 1,
-      "EffectType": 2,
-      "AudioClip": "dragonfire_dem_targeting_01",
-      "Ammunition": 2070002,
-      "Color": "#171616",
-      "Quantity": 1,
-      "Size": 1.0,
-      "Rotation": "0",
-      "OffsetX": "0"
-    },
-    {
-      "Condition": 1,
       "EffectType": 4,
       "VisualEffect": 207000,
       "Color": "#808080",
@@ -59,6 +48,23 @@
       "Size": 2.0,
       "Lifetime": 1.0,
       "OncePerCollision": true
+    },
+    {
+      "Condition": 1,
+      "EffectType": 2,
+      "Ammunition": 20700021,
+      "Color": "#00000000",
+      "Quantity": 1,
+      "Size": 1.0
+    },
+    {
+      "Condition": 1,
+      "EffectType": 2,
+      "AudioClip": "dragonfire_dem_targeting_01",
+      "Ammunition": 20700022,
+      "Color": "#00000000",
+      "Quantity": 1,
+      "Size": 1.0
     }
   ],
   "Effects": [

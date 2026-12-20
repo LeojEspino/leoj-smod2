@@ -11,7 +11,8 @@
     "Lifetime": 1E-05,
     "Color": "#00FF00",
     "BulletPrefab": 4,
-    "EnergyCost": 10.0
+    "EnergyCost": 10.0,
+    "FriendlyFire": true
   },
   "Triggers": [
     {

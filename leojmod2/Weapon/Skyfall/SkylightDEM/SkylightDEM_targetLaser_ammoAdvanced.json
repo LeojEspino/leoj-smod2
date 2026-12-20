@@ -6,7 +6,7 @@
     "ParentVelocityEffect": 0.0,
     "AttachedToParent": true,
     "Range": 25.0,
-    "Lifetime": 4.5,
+    "Lifetime": 6.5,
     "BulletPrefab": 200701,
     "AiBulletBehavior": 2
   },
