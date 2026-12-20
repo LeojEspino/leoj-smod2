@@ -1,0 +1,26 @@
+{
+  "ItemType": 25,
+  "Id": 5001,
+  "Body": {
+    "Size": 0.1,
+    "AttachedToParent": true,
+    "Lifetime": 99999.0,
+    "Range": 25.0,
+    "Velocity": 500.0
+  },
+  "Controller": {
+    "Type": 1,
+    "StartingVelocityModifier": 0.1
+  },
+  "Triggers": [
+    {
+      "Condition": 1,
+      "EffectType": 2,
+      "Ammunition": 5002,
+      "Quantity": 1
+    }
+  ],
+  "ImpactType": 1,
+  "Effects": [
+  ]
+}

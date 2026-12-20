@@ -1,0 +1,15 @@
+{
+  "ItemType": 1,
+  "Id": 5020,
+  "Name": "E-NM-C \"Rain\" Vertical Launch System",
+  "Description": "-- RESTRICTED INFORMATION --\n\n-- DO NOT DISTRIBUTE --\n\nDarius Engineering Experimental VLS. Designed for the Nemicon-Class Battlecruiser.\n\nSaturation Barrage. Designed to overwhelm defense systems.",
+  "DisplayCategory": 1,
+  "ComponentStatsId": 1,
+  "Icon": "vls.png",
+  "Color": "#B8B7FE",
+  "Layout": "1100110011001100",
+  "CellType": "4",
+  "WeaponId": 5020,
+  "AmmunitionId": 5020,
+  "WeaponSlotType": "M"
+}

@@ -1,0 +1,165 @@
+{
+  "ItemType": 6,
+  "Id": 5000,
+  "ShipType": 4,
+  "SizeClass": 4,
+  "Name": "Prototype: <color=#FFFFFF>N</color><color=#F1F1FF>e</color><color=#E4E4FF>m</color><color=#D7D7FF>i</color><color=#CACAFF>c</color><color=#BDBDFF>o</color><color=#B0B0FF>n</color>",
+  "Description": "JayVee Shipyard - Prototype 7701: <color=#FFFFFF>N</color><color=#F1F1FF>e</color><color=#E4E4FF>m</color><color=#D7D7FF>i</color><color=#CACAFF>c</color><color=#BDBDFF>o</color><color=#B0B0FF>n</color>\n\nDatabase: EMPTY. \nLogs: EMPTY. \nLatest Destination: I38KD-207 Spatial Wormhole.",
+  "IconImage": "ProtoNemiconicyc.png",
+  "IconScale": 1.0,
+  "ModelImage": "ProtoNemiconmcyc.png",
+  "ModelScale": 7.0,
+  "EngineColor": "#80B8B7FE",
+  "Engines": [
+    {
+      "Position": {
+        "x": -0.9,
+        "y": -0.2
+      },
+      "Size": 0.6
+    },
+    {
+      "Position": {
+        "x": -0.9,
+        "y": 0.2
+      },
+      "Size": 0.6
+    },
+    {
+      "Position": {
+        "x": -0.9,
+        "y": 0.2
+      },
+      "Size": 0.3
+    },
+    {
+      "Position": {
+        "x": -0.9,
+        "y": -0.2
+      },
+      "Size": 0.3
+    }
+  ],
+  "Layout": "0000000000000041400000000000000000000000000004140000000000000000000000000000414000000000000000000000000000043400000000000000000000000000001310000000000000000000000000000434000000000000000000000000000013100000000000000000000000000001310000000000000000000000000001131100000000000000000000000000143410000000000000000000000000011311000000000000000000000000001131100000000000000000000000000143410000000000000000000000000113431100000000000000000000000001333100000000000000000000000001322231000000000000000000000000132223100000000000000000000000442222244000000000000000000000044222224400000000000000000000004422222440000000000000000000000442222244000000000000000000000113322233110000000000000000000011332223311000000000000000000014133222331410000000000000000001155522255511000000000000000000115552225551100000000000000000014555222555410000000000000000000155522255510000000000000000000015552225551000000000000000000000055222550000000000000000000000000000000000000000000",
+  "Barrels": [
+    {
+      "Position": {
+        "x": 0.9,
+        "y": 0.06666667
+      },
+      "AutoAimingArc": 5.0,
+      "WeaponClass": "L"
+    },
+    {
+      "Position": {
+        "x": 0.9,
+        "y": -0.06666667
+      },
+      "AutoAimingArc": 5.0,
+      "WeaponClass": "L"
+    },
+    {
+      "Position": {
+        "x": 0.6666667,
+        "y": 0.06666667
+      },
+      "AutoAimingArc": 360.0,
+      "WeaponClass": "C"
+    },
+    {
+      "Position": {
+        "x": 0.6666667,
+        "y": -0.06666667
+      },
+      "AutoAimingArc": 360.0,
+      "WeaponClass": "C"
+    },
+    {
+      "Position": {
+        "x": 0.4,
+        "y": 0.06666667
+      },
+      "AutoAimingArc": 360.0,
+      "WeaponClass": "C"
+    },
+    {
+      "Position": {
+        "x": 0.4,
+        "y": -0.06666667
+      },
+      "AutoAimingArc": 360.0,
+      "WeaponClass": "C"
+    },
+    {
+      "Position": {
+        "x": 0.2,
+        "y": 0.06666667
+      },
+      "AutoAimingArc": 360.0,
+      "WeaponClass": "C"
+    },
+    {
+      "Position": {
+        "x": 0.2,
+        "y": -0.06666667
+      },
+      "AutoAimingArc": 360.0,
+      "WeaponClass": "C"
+    },
+    {
+      "Position": {
+        "x": 0.1333333
+      },
+      "WeaponClass": "B"
+    },
+    {
+      "Position": {
+        "x": -0.2333333,
+        "y": 0.2333333
+      },
+      "Rotation": 90.0,
+      "WeaponClass": "M"
+    },
+    {
+      "Position": {
+        "x": -0.2333333,
+        "y": -0.2333333
+      },
+      "Rotation": 270.0,
+      "WeaponClass": "M"
+    },
+    {
+      "Position": {
+        "x": -0.533333361,
+        "y": 0.333333343
+      },
+      "AutoAimingArc": 360.0,
+      "WeaponClass": "C"
+    },
+    {
+      "Position": {
+        "x": -0.533333361,
+        "y": -0.333333343
+      },
+      "AutoAimingArc": 360.0,
+      "WeaponClass": "C"
+    },
+    {
+      "Position": {
+        "x": -0.733333349,
+        "y": 0.333333343
+      },
+      "AutoAimingArc": 360.0,
+      "WeaponClass": "C"
+    },
+    {
+      "Position": {
+        "x": -0.733333349,
+        "y": -0.333333343
+      },
+      "AutoAimingArc": 360.0,
+      "WeaponClass": "C"
+    }
+  ],
+  "ColliderTolerance": 0.05
+}
