@@ -1,0 +1,36 @@
+{
+  "ItemType": 25,
+  "Id": 5023,
+  "Body": {
+    "Size": 0.3,
+    "Velocity": 50.0,
+    "ParentVelocityEffect": 0.0,
+    "Range": 140.0,
+    "HitPoints": 20,
+    "Color": "#B0BAFF",
+    "BulletPrefab": 5004,
+    "EnergyCost": 5.0,
+    "CanBeDisarmed": true,
+    "AiBulletBehavior": 1
+  },
+  "Controller": {
+    "Type": 1,
+    "StartingVelocityModifier": 0.1
+  },
+  "Triggers": [
+    {
+      "SyncLifetimeWithBullet": true,
+      "Condition": 1,
+      "EffectType": 1,
+      "VisualEffect": 5003,
+      "AudioClip": "shot_01",
+      "Size": 12.0
+    },
+    {
+      "Condition": 2,
+      "EffectType": 2,
+      "Ammunition": 5024,
+      "Quantity": 1
+    }
+  ]
+}

@@ -4,9 +4,9 @@
   "Body": {
     "Size": 25.0,
     "AttachedToParent": true,
+    "Range": 25.0,
     "Lifetime": 0.2,
     "Color": "#B0BAFF",
-    "Range": 25.0,
     "AiBulletBehavior": 3
   },
   "Controller": {
@@ -21,6 +21,5 @@
     }
   ],
   "ImpactType": 1,
-  "Effects": [
-  ]
+  "Effects": []
 }

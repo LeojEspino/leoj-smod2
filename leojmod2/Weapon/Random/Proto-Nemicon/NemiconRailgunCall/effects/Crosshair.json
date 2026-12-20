@@ -1,0 +1,18 @@
+{
+  "ItemType": 26,
+  "Id": 5006,
+  "Elements": [
+    {
+      "Type": 1,
+      "Image": "crosshair.png",
+      "Size": 0.4,
+      "TurnRate": 360.0
+    },
+    {
+      "Type": 1,
+      "Image": "sparkle.png",
+      "Size": 0.1,
+      "TurnRate": 360.0
+    }
+  ]
+}

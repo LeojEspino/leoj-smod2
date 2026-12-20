@@ -1,0 +1,15 @@
+{
+  "ItemType": 26,
+  "Id": 5003,
+  "Elements": [
+    {
+      "Type": 1,
+      "Image": "sparkle.png",
+      "ColorMode": 3,
+      "Color": "#10FFFFFF",
+      "TurnRate": 1800.0,
+      "Lifetime": 20.0,
+      "UseRealTime": true
+    }
+  ]
+}

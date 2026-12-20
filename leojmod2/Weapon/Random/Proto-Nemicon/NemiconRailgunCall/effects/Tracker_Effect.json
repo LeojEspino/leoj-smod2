@@ -1,0 +1,13 @@
+{
+  "ItemType": 26,
+  "Id": 5005,
+  "Elements": [
+    {
+      "Type": 1,
+      "Image": "circle_01.png",
+      "Size": 0.1,
+      "TurnRate": 360.0,
+      "GrowthRate": 3.0
+    }
+  ]
+}
