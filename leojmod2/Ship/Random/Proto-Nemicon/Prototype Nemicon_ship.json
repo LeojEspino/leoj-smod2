@@ -161,5 +161,10 @@
       "WeaponClass": "C"
     }
   ],
+  "Features": {
+    "ShipWeightBonus": -0.33,
+    "VelocityBonus": 0.4,
+    "EnergyBonus": 0.3
+  },
   "ColliderTolerance": 0.05
 }
