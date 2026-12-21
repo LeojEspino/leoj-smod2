@@ -3,8 +3,8 @@
   "Id": 5034,
   "Body": {
     "Size": 2.0,
-    "Lifetime": 0.2,
     "ParentVelocityEffect": 0.0,
+    "Lifetime": 0.2,
     "Color": "#B0BAFF",
     "EnergyCost": 100.0
   },
@@ -41,6 +41,5 @@
     }
   ],
   "ImpactType": 1,
-  "Effects": [
-  ]
+  "Effects": []
 }

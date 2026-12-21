@@ -19,8 +19,8 @@
       "EffectType": 2,
       "Ammunition": 5021,
       "Quantity": 1,
-      "OffsetY": "RANDOM(-0.3,0.4)",
-      "OffsetX": "RANDOM(-0.1,0.0)"
+      "OffsetX": "RANDOM(-0.1,0.0)",
+      "OffsetY": "RANDOM(-0.3,0.4)"
     }
   ],
   "ImpactType": 1,

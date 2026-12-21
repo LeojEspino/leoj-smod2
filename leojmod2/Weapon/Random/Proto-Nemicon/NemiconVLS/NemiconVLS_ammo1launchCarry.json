@@ -19,8 +19,8 @@
       "Condition": 1,
       "EffectType": 2,
       "Ammunition": 5022,
-      "RandomFactor": 1.0,
-      "Quantity": 1
+      "Quantity": 1,
+      "RandomFactor": 1.0
     }
   ],
   "ImpactType": 1

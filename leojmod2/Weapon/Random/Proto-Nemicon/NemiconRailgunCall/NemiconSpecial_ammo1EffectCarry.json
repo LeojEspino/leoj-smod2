@@ -3,8 +3,8 @@
   "Id": 5031,
   "Body": {
     "Size": 2.0,
-    "Lifetime": 1.0,
     "AttachedToParent": true,
+    "Lifetime": 1.0,
     "Color": "#B0BAFF",
     "EnergyCost": 100.0
   },
@@ -21,6 +21,5 @@
     }
   ],
   "ImpactType": 1,
-  "Effects": [
-  ]
+  "Effects": []
 }

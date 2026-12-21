@@ -5,9 +5,9 @@
     {
       "Type": 1,
       "Image": "lightbolt.png",
-      "Size": 4.0,
+      "ColorMode": 2,
       "Color": "2FFFFFF",
-      "ColorMode": 2
+      "Size": 4.0
     }
   ]
 }

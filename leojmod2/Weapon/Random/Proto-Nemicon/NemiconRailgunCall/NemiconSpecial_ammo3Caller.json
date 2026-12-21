@@ -3,8 +3,8 @@
   "Id": 5033,
   "Body": {
     "Size": 1.0,
-    "Lifetime": 2.0,
     "ParentVelocityEffect": 0.0,
+    "Lifetime": 2.0,
     "Color": "#B0BAFF",
     "EnergyCost": 100.0
   },
@@ -18,12 +18,11 @@
       "Ammunition": 5034,
       "Quantity": 1,
       "Cooldown": 0.1,
+      "Rotation": "RANDOM(-10,10)",
       "OffsetX": "RANDOM(-4,4)",
-      "OffsetY": "RANDOM(-4,4)",
-      "Rotation": "RANDOM(-10,10)"
+      "OffsetY": "RANDOM(-4,4)"
     }
   ],
   "ImpactType": 1,
-  "Effects": [
-  ]
+  "Effects": []
 }

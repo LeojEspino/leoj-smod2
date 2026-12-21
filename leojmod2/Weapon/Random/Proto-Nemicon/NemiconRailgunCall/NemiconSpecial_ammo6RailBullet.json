@@ -29,9 +29,9 @@
       "Condition": 3,
       "EffectType": 2,
       "Ammunition": 5038,
-      "RandomFactor": 1.0,
       "Quantity": 4,
       "Cooldown": 0.05,
+      "RandomFactor": 1.0,
       "Rotation": "RANDOM(-30,30)"
     },
     {

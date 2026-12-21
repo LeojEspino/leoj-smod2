@@ -3,9 +3,9 @@
   "Id": 5035,
   "Body": {
     "Size": 4.0,
+    "ParentVelocityEffect": 0.0,
     "Range": 200.0,
     "Lifetime": 1.0,
-    "ParentVelocityEffect": 0.0,
     "Color": "#B0BAFF",
     "BulletPrefab": 5000,
     "EnergyCost": 100.0
@@ -14,9 +14,7 @@
     "Type": 2,
     "StartingVelocityModifier": 0.1
   },
-  "Triggers": [
-  ],
+  "Triggers": [],
   "ImpactType": 1,
-  "Effects": [
-  ]
+  "Effects": []
 }
