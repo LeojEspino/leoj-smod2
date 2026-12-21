@@ -1,0 +1,9 @@
+{
+  "ItemType": 1,
+  "Id": 4000,
+  "Name": "AI 1k HP",
+  "ComponentStatsId": 4000,
+  "Icon": "star_circle.png",
+  "Layout": "1",
+  "CellType": "\u0000"
+}
