@@ -31,10 +31,11 @@
     }
   ],
   "Features": {
-    "EnergyResistance": 1.0,
-    "KineticResistance": 1.0,
-    "HeatResistance": 1.0,
-    "ArmorBonus": -0.5
+    "EnergyResistance": 1.2,
+    "KineticResistance": 1.2,
+    "HeatResistance": 1.2,
+    "ArmorBonus": -0.5,
+    "EnergyBonus": 0.3
   },
   "BuiltinDevices": []
 }

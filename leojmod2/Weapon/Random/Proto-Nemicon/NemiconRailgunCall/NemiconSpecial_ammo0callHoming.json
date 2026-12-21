@@ -6,8 +6,8 @@
     "Velocity": 20.0,
     "Range": 280.0,
     "Color": "#B0BAFF",
-    "EnergyCost": 200.0,
-    "BulletPrefab": 5005
+    "BulletPrefab": 5005,
+    "EnergyCost": 200.0
   },
   "Controller": {
     "Type": 1,
@@ -35,6 +35,5 @@
     }
   ],
   "ImpactType": 1,
-  "Effects": [
-  ]
+  "Effects": []
 }

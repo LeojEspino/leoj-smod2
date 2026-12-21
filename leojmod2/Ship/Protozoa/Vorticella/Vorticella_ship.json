@@ -75,7 +75,8 @@
     }
   ],
   "Features": {
-    "EnergyResistance": 4.0,
+    "EnergyResistance": 3.0,
+    "ArmorBonus": 0.25,
     "DroneBuildSpeedBonus": 1.0,
     "Regeneration": true,
     "BuiltinDevices": [

@@ -6,8 +6,8 @@
       "Type": 1,
       "Image": "circle_01.png",
       "Size": 0.1,
-      "TurnRate": 360.0,
-      "GrowthRate": 3.0
+      "GrowthRate": 3.0,
+      "TurnRate": 360.0
     }
   ]
 }
