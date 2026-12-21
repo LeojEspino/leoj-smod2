@@ -2,7 +2,7 @@
   "ItemType": 1,
   "Id": 5020,
   "Name": "E-NM-C \"Rain\" Vertical Launch System",
-  "Description": "-- RESTRICTED INFORMATION --\n\n-- DO NOT DISTRIBUTE --\n\nDarius Engineering Experimental VLS. Designed for the Nemicon-Class Battlecruiser.\n\nSaturation Barrage. Designed to overwhelm defense systems.",
+  "Description": "-- RESTRICTED INFORMATION --\n\n-- DO NOT DISTRIBUTE --\n\nDarius Engineering Experimental VLS. Designed for the Nemicon-Class Battlecruiser.\n\nSaturation Barrage. Designed to overwhelm defense systems.\n\nActual damage: 4.5 per missile.",
   "DisplayCategory": 1,
   "ComponentStatsId": 1,
   "Icon": "vls.png",

@@ -37,7 +37,7 @@
       "Y": 5,
       "BarrelId": 2,
       "Behaviour": 0,
-      "KeyBinding": 1
+      "KeyBinding": -1
     },
     {
       "ComponentId": 5000,
@@ -47,7 +47,7 @@
       "Y": 5,
       "BarrelId": 3,
       "Behaviour": 0,
-      "KeyBinding": 1
+      "KeyBinding": -1
     },
     {
       "ComponentId": 100094,
@@ -67,7 +67,7 @@
       "Y": 9,
       "BarrelId": 4,
       "Behaviour": 0,
-      "KeyBinding": 1
+      "KeyBinding": -1
     },
     {
       "ComponentId": 5000,
@@ -77,7 +77,7 @@
       "Y": 9,
       "BarrelId": 5,
       "Behaviour": 0,
-      "KeyBinding": 1
+      "KeyBinding": -1
     },
     {
       "ComponentId": 100093,
@@ -107,7 +107,7 @@
       "Y": 12,
       "BarrelId": 6,
       "Behaviour": 0,
-      "KeyBinding": 1
+      "KeyBinding": -1
     },
     {
       "ComponentId": 5000,
@@ -117,7 +117,7 @@
       "Y": 12,
       "BarrelId": 7,
       "Behaviour": 0,
-      "KeyBinding": 1
+      "KeyBinding": -1
     },
     {
       "ComponentId": 5030,
@@ -127,7 +127,7 @@
       "Y": 13,
       "BarrelId": 8,
       "Behaviour": 0,
-      "KeyBinding": 4
+      "KeyBinding": 0
     },
     {
       "ComponentId": 70,
@@ -207,7 +207,7 @@
       "Y": 23,
       "BarrelId": 11,
       "Behaviour": 0,
-      "KeyBinding": 1
+      "KeyBinding": -1
     },
     {
       "ComponentId": 5000,
@@ -217,7 +217,7 @@
       "Y": 23,
       "BarrelId": 12,
       "Behaviour": 0,
-      "KeyBinding": 1
+      "KeyBinding": -1
     },
     {
       "ComponentId": 100093,
@@ -267,7 +267,17 @@
       "Y": 26,
       "BarrelId": 13,
       "Behaviour": 0,
-      "KeyBinding": 1
+      "KeyBinding": -1
+    },
+    {
+      "ComponentId": 1000164,
+      "Modification": 9,
+      "Quality": 5,
+      "X": 18,
+      "Y": 26,
+      "BarrelId": -1,
+      "Behaviour": 0,
+      "KeyBinding": 0
     },
     {
       "ComponentId": 5000,
@@ -277,7 +287,17 @@
       "Y": 26,
       "BarrelId": 14,
       "Behaviour": 0,
-      "KeyBinding": 1
+      "KeyBinding": -1
+    },
+    {
+      "ComponentId": 1000164,
+      "Modification": 9,
+      "Quality": 5,
+      "X": 18,
+      "Y": 27,
+      "BarrelId": -1,
+      "Behaviour": 0,
+      "KeyBinding": 0
     }
   ],
   "NotAvailableInGame": false,

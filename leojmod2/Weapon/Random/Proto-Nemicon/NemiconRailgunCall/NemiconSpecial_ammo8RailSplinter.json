@@ -4,7 +4,7 @@
   "Body": {
     "Size": 1.0,
     "Velocity": 100.0,
-    "Range": 20.0,
+    "Range": 40.0,
     "BulletPrefab": 5006
   },
   "Controller": {
@@ -23,7 +23,7 @@
   "ImpactType": 1,
   "Effects": [
     {
-      "Power": 4.0
+      "Power": 5.0
     }
   ]
 }

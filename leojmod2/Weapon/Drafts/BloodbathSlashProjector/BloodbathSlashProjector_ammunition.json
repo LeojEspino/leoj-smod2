@@ -9,7 +9,7 @@
     "Weight": 0.1,
     "HitPoints": 999999999,
     "Color": "#FF3232",
-    "EnergyCost": 80.0,
+    "EnergyCost": 180.0,
     "AiBulletBehavior": 1
   },
   "Controller": {
