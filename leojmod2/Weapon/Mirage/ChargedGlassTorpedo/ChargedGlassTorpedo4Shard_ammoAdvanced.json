@@ -1,0 +1,37 @@
+{
+  "ItemType": 25,
+  "Id": 1000353,
+  "Body": {
+    "Size": 1.0,
+    "Velocity": 20.0,
+    "ParentVelocityEffect": 0.0,
+    "Lifetime": 0.5,
+    "BulletPrefab": 2010,
+    "CanBeDisarmed": true
+  },
+  "Triggers": [
+    {
+      "Condition": 2,
+      "EffectType": 2,
+      "AudioClip": "beam_hit_01",
+      "Ammunition": 1000348,
+      "Color": "#00000000",
+      "Quantity": 3,
+      "Rotation": "RANDOM(0, 360)"
+    },
+    {
+      "Condition": 2,
+      "EffectType": 1,
+      "VisualEffect": 10007,
+      "Color": "#00000000",
+      "Size": 2.0,
+      "Lifetime": 2.0
+    }
+  ],
+  "ImpactType": 1,
+  "Effects": [
+    {
+      "Power": 5.0
+    }
+  ]
+}

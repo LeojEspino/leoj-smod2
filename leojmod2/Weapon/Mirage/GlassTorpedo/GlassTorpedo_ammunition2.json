@@ -18,7 +18,7 @@
       "AudioClip": "beam_hit_01",
       "Color": "#00000000",
       "Size": 2.0,
-      "Lifetime": 0.5
+      "Lifetime": 2.0
     },
     {
       "Condition": 3,
@@ -27,7 +27,7 @@
       "AudioClip": "beam_hit_01",
       "Color": "#00000000",
       "Size": 2.0,
-      "Lifetime": 0.5
+      "Lifetime": 2.0
     }
   ],
   "Effects": [

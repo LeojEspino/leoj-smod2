@@ -5,7 +5,15 @@
     {
       "Image": "13explosion.png",
       "Color": "#00000000",
-      "GrowthRate": 1.0
+      "GrowthRate": 2.0,
+      "Lifetime": 0.5
+    },
+    {
+      "Image": "CloudWhite",
+      "Color": "#00000000",
+      "Size": 0.75,
+      "GrowthRate": 0.5,
+      "UseRealTime": true
     }
   ]
 }

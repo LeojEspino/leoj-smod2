@@ -1,0 +1,43 @@
+{
+  "ItemType": 25,
+  "Id": 1000351,
+  "Body": {
+    "Size": 2.0,
+    "Velocity": 10.0,
+    "Lifetime": 3.0,
+    "HitPoints": 40,
+    "BulletPrefab": 100022,
+    "CanBeDisarmed": true
+  },
+  "Controller": {
+    "Type": 1,
+    "IgnoreRotation": true
+  },
+  "Triggers": [
+    {
+      "Condition": 2,
+      "EffectType": 2,
+      "AudioClip": "hit_01",
+      "Ammunition": 101,
+      "Color": "#FF0000",
+      "ColorMode": 1,
+      "Size": 8.0,
+      "PowerMultiplier": 40.0
+    },
+    {
+      "Condition": 1,
+      "EffectType": 2,
+      "Ammunition": 1000352,
+      "ColorMode": 1
+    },
+    {
+      "Condition": 2,
+      "EffectType": 2,
+      "Ammunition": 1000353,
+      "ColorMode": 1,
+      "Quantity": 5,
+      "RandomFactor": 1.0,
+      "Rotation": "RANDOM(0, 360)"
+    }
+  ]
+}
