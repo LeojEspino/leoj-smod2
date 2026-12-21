@@ -1,7 +1,7 @@
 {
   "ItemType": 1,
   "Id": 5030,
-  "Name": "Nemicon \"Termination\" Fleet Targeting Protocol",
+  "Name": "Nemicon \"Termination\" Targeting Protocol",
   "Description": "-- RESTRICTED INFORMATION --\n\n-- DO NOT DISTRIBUTE --\n\nExperimental Radar System.\n\nProvides targeting and hyperspace positioning link for JayVee Shipyard's Bombardment Railgun Array, allowing the Nemicon to designate an area for total annihilation.",
   "DisplayCategory": 1,
   "ComponentStatsId": 1,

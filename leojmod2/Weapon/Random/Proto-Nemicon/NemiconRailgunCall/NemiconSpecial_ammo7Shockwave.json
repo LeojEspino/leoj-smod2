@@ -14,7 +14,7 @@
       "EffectType": 1,
       "VisualEffect": 5007,
       "Size": 8.0,
-      "Lifetime": 1.0
+      "Lifetime": 0.4
     },
     {
       "Condition": 1,
