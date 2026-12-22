@@ -1,0 +1,14 @@
+{
+  "ItemType": 1,
+  "Id": 1000367,
+  "Name": "Heavy Illusion Plate",
+  "DisplayCategory": 2,
+  "Availability": 1,
+  "ComponentStatsId": 1000367,
+  "Faction": 20004,
+  "Level": 90,
+  "Icon": "heavyillusionplate.png",
+  "Layout": "111111111",
+  "CellType": "1",
+  "DeviceId": 1000367
+}

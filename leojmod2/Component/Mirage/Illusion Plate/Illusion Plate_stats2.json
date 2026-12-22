@@ -1,0 +1,11 @@
+{
+  "ItemType": 11,
+  "Id": 1000367,
+  "ArmorPoints": 54.0,
+  "Weight": 540.0,
+  "EnergyAbsorption": 135.0,
+  "KineticResistance": 54.0,
+  "EnergyResistance": 13.5,
+  "ThermalResistance": 54.0,
+  "WeaponFireRateModifier": 0.135
+}

@@ -1,0 +1,14 @@
+{
+  "ItemType": 1,
+  "Id": 1000366,
+  "Name": "Illusion Plate",
+  "DisplayCategory": 2,
+  "Availability": 1,
+  "ComponentStatsId": 1000366,
+  "Faction": 20004,
+  "Level": 80,
+  "Icon": "illusionplate.png",
+  "Layout": "1111",
+  "CellType": "1",
+  "DeviceId": 1000366
+}

@@ -360,84 +360,84 @@
       "KeyBinding": 0
     },
     {
-      "ComponentId": 12,
+      "ComponentId": 1000365,
       "Modification": 0,
       "Quality": 0,
       "X": 2,
       "Y": 12,
       "BarrelId": -1,
       "Behaviour": 0,
-      "KeyBinding": 1
+      "KeyBinding": 0
     },
     {
-      "ComponentId": 12,
+      "ComponentId": 1000365,
       "Modification": 0,
       "Quality": 0,
       "X": 4,
       "Y": 12,
       "BarrelId": -1,
       "Behaviour": 0,
-      "KeyBinding": 1
+      "KeyBinding": 0
     },
     {
-      "ComponentId": 12,
+      "ComponentId": 1000365,
       "Modification": 0,
       "Quality": 0,
       "X": 11,
       "Y": 12,
       "BarrelId": -1,
       "Behaviour": 0,
-      "KeyBinding": 1
+      "KeyBinding": 0
     },
     {
-      "ComponentId": 12,
+      "ComponentId": 1000365,
       "Modification": 0,
       "Quality": 0,
       "X": 13,
       "Y": 12,
       "BarrelId": -1,
       "Behaviour": 0,
-      "KeyBinding": 1
+      "KeyBinding": 0
     },
     {
-      "ComponentId": 12,
+      "ComponentId": 1000365,
       "Modification": 0,
       "Quality": 0,
       "X": 4,
       "Y": 13,
       "BarrelId": -1,
       "Behaviour": 0,
-      "KeyBinding": 1
+      "KeyBinding": 0
     },
     {
-      "ComponentId": 12,
+      "ComponentId": 1000365,
       "Modification": 0,
       "Quality": 0,
       "X": 11,
       "Y": 13,
       "BarrelId": -1,
       "Behaviour": 0,
-      "KeyBinding": 1
+      "KeyBinding": 0
     },
     {
-      "ComponentId": 12,
+      "ComponentId": 1000365,
       "Modification": 0,
       "Quality": 0,
       "X": 4,
       "Y": 14,
       "BarrelId": -1,
       "Behaviour": 0,
-      "KeyBinding": 1
+      "KeyBinding": 0
     },
     {
-      "ComponentId": 12,
+      "ComponentId": 1000365,
       "Modification": 0,
       "Quality": 0,
       "X": 11,
       "Y": 14,
       "BarrelId": -1,
       "Behaviour": 0,
-      "KeyBinding": 1
+      "KeyBinding": 0
     }
   ],
   "NotAvailableInGame": false,
