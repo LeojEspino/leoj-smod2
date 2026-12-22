@@ -1,0 +1,51 @@
+{
+  "ItemType": 25,
+  "Id": 1000361,
+  "Body": {
+    "Size": 2.0,
+    "Velocity": 30.0,
+    "Range": 40.0,
+    "HitPoints": 20,
+    "BulletPrefab": 20001,
+    "EnergyCost": 10.0
+  },
+  "Triggers": [
+    {
+      "Condition": 1,
+      "EffectType": 1,
+      "AudioClip": "heavy_blaster_fire_01",
+      "Color": "#00000000"
+    },
+    {
+      "Condition": 6,
+      "EffectType": 2,
+      "AudioClip": "energy_hit_01",
+      "Ammunition": 101,
+      "Color": "#FF0000",
+      "ColorMode": 1,
+      "Size": 8.0,
+      "PowerMultiplier": 16.0
+    },
+    {
+      "Condition": 1,
+      "EffectType": 2,
+      "Ammunition": 1000362,
+      "Color": "#00000000"
+    },
+    {
+      "Condition": 1,
+      "EffectType": 2,
+      "Ammunition": 1000363,
+      "Color": "#00000000"
+    },
+    {
+      "Condition": 2,
+      "EffectType": 2,
+      "Ammunition": 1000353,
+      "Color": "#00000000",
+      "Quantity": 3,
+      "RandomFactor": 1.0,
+      "Rotation": "RANDOM(135, 225)"
+    }
+  ]
+}

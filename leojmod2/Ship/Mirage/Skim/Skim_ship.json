@@ -1,0 +1,77 @@
+{
+  "ItemType": 6,
+  "Id": 1000139,
+  "SizeClass": 3,
+  "Name": "Skim",
+  "Faction": 20004,
+  "IconImage": "skimicon.png",
+  "IconScale": 1.0,
+  "ModelImage": "skim.png",
+  "ModelScale": 2.0,
+  "EngineColor": "#40FF7A7A",
+  "Engines": [
+    {
+      "Position": {
+        "x": -0.9,
+        "y": -0.3
+      },
+      "Size": 0.375
+    },
+    {
+      "Position": {
+        "x": -0.9,
+        "y": 0.3
+      },
+      "Size": 0.375
+    }
+  ],
+  "Layout": "0000001100000000000111100000000441331440000004433334400000044322344000001133223311000011334433110000113244231100441132442311444411324423114444133244233144011332222331100115552255511000155500555100",
+  "Barrels": [
+    {
+      "Position": {
+        "x": 0.45,
+        "y": 0.4
+      },
+      "AutoAimingArc": 10.0,
+      "WeaponClass": "T",
+      "Image": "skimturret.png",
+      "Size": 0.25
+    },
+    {
+      "Position": {
+        "x": 0.45,
+        "y": -0.4
+      },
+      "AutoAimingArc": 10.0,
+      "WeaponClass": "T",
+      "Image": "skimturret.png",
+      "Size": 0.25
+    },
+    {
+      "Position": {
+        "x": -0.2
+      },
+      "AutoAimingArc": 120.0,
+      "WeaponClass": "T",
+      "Image": "skimturret.png",
+      "Size": 1.0
+    },
+    {
+      "Position": {
+        "x": -0.5,
+        "y": 0.7
+      },
+      "Rotation": 45.0,
+      "WeaponClass": "M"
+    },
+    {
+      "Position": {
+        "x": -0.5,
+        "y": -0.7
+      },
+      "Rotation": -45.0,
+      "WeaponClass": "M"
+    }
+  ],
+  "BuiltinDevices": []
+}

@@ -1,0 +1,15 @@
+{
+  "ItemType": 1,
+  "Id": 1000361,
+  "Name": "FastGlassTorpedo",
+  "DisplayCategory": 1,
+  "ComponentStatsId": 1,
+  "Faction": 20004,
+  "Level": 100,
+  "Icon": "cannon4.png",
+  "Layout": "1100011000110001100011000",
+  "CellType": "4",
+  "WeaponId": 1000361,
+  "AmmunitionId": 1000361,
+  "WeaponSlotType": "T"
+}

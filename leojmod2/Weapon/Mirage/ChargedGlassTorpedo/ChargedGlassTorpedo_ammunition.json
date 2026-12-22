@@ -4,7 +4,7 @@
   "Body": {
     "Size": 1.5,
     "Velocity": 5.0,
-    "Range": 30.0,
+    "Range": 45.0,
     "Lifetime": 3.0,
     "HitPoints": 30,
     "BulletPrefab": 4,

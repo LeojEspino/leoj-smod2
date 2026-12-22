@@ -1,0 +1,26 @@
+{
+  "ItemType": 25,
+  "Id": 1000362,
+  "Body": {
+    "Size": 1.0,
+    "AttachedToParent": true,
+    "Lifetime": 999.0,
+    "BulletPrefab": 2010
+  },
+  "Controller": {
+    "Type": 3,
+    "StartingVelocityModifier": 0.1,
+    "Y": "-SIN(8*t)"
+  },
+  "Triggers": [
+    {
+      "Condition": 1,
+      "EffectType": 2,
+      "Ammunition": 1000364,
+      "Color": "#40FF7A7A",
+      "ColorMode": 1,
+      "OffsetX": "-0.5"
+    }
+  ],
+  "ImpactType": 1
+}
