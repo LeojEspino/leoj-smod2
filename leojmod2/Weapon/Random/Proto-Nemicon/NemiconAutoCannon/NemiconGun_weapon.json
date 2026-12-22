@@ -1,8 +1,0 @@
-{
-  "ItemType": 3,
-  "Id": 5000,
-  "WeaponClass": 2,
-  "FireRate": 0.5,
-  "ActivationType": 2,
-  "ControlButtonIcon": "controls_shot"
-}
