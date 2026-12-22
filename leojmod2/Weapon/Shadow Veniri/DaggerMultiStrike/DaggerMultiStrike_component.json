@@ -2,7 +2,7 @@
   "ItemType": 1,
   "Id": 1000100,
   "Name": "Multi Striker",
-  "Description": "Teleports you forward and leave multiple slashes in your wake",
+  "Description": "Teleports you forward and does multiple strikes",
   "DisplayCategory": 1,
   "Availability": 1,
   "ComponentStatsId": 1,

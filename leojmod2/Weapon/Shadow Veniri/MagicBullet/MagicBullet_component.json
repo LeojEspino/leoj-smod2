@@ -2,7 +2,7 @@
   "ItemType": 1,
   "Id": 1000109,
   "Name": "Magic Bullet",
-  "Description": "Shoots a bullet near the enemy (kinda inaccurate).\n\n<i><size=20>\"This is a magic bullet that will miss.\"</size></i>",
+  "Description": "Shoots a bullet near the enemy (kinda inaccurate)",
   "DisplayCategory": 1,
   "Availability": 1,
   "ComponentStatsId": 1,

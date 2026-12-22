@@ -2,7 +2,7 @@
   "ItemType": 1,
   "Id": 1000148,
   "Name": "Dangerous Minelayer",
-  "Description": "Sets down a high-explosive mine that can friendly fire",
+  "Description": "Sets down a very explosive mine that can friendly fire",
   "DisplayCategory": 1,
   "ComponentStatsId": 1,
   "Faction": 10003,

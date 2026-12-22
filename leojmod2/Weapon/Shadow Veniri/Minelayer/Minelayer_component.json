@@ -2,7 +2,7 @@
   "ItemType": 1,
   "Id": 1000114,
   "Name": "Minelayer",
-  "Description": "Sets down a mine.",
+  "Description": "Sets down a mine",
   "DisplayCategory": 1,
   "Availability": 1,
   "ComponentStatsId": 1,
