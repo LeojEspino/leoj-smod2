@@ -1,0 +1,42 @@
+{
+  "ItemType": 25,
+  "Id": 1000360,
+  "Body": {
+    "Size": 1.0,
+    "Lifetime": 1.0,
+    "BulletPrefab": 100015
+  },
+  "Triggers": [
+    {
+      "Condition": 8,
+      "EffectType": 2,
+      "AudioClip": "hit_01",
+      "Ammunition": 101,
+      "Color": "#00000000",
+      "Quantity": 1,
+      "Size": 10.0,
+      "Cooldown": 0.05,
+      "PowerMultiplier": 20.0,
+      "OffsetX": "RANDOM(-10, 10)",
+      "OffsetY": "RANDOM(-10, 10)"
+    },
+    {
+      "Condition": 5,
+      "EffectType": 2,
+      "AudioClip": "Explosion_Wave",
+      "Ammunition": 101,
+      "Color": "#00000000",
+      "Size": 30.0,
+      "PowerMultiplier": 100.0
+    },
+    {
+      "Condition": 1,
+      "EffectType": 1,
+      "VisualEffect": 10002,
+      "Color": "#00000000",
+      "Size": 30.0,
+      "Lifetime": 1.0
+    }
+  ],
+  "ImpactType": 1
+}

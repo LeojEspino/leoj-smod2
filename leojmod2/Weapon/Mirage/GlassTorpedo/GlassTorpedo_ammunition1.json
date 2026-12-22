@@ -8,8 +8,7 @@
     "Range": 999.0,
     "Lifetime": 0.5,
     "BulletPrefab": 2010,
-    "CanBeDisarmed": true,
-    "FriendlyFire": true
+    "CanBeDisarmed": true
   },
   "Triggers": [
     {

@@ -1,0 +1,30 @@
+{
+  "ItemType": 25,
+  "Id": 1000354,
+  "Body": {
+    "Size": 1.0,
+    "AttachedToParent": true,
+    "Range": 100.0,
+    "Lifetime": 2.0,
+    "HitPoints": 25,
+    "EnergyCost": 20.0,
+    "AiBulletBehavior": 3
+  },
+  "Triggers": [
+    {
+      "Condition": 1,
+      "EffectType": 2,
+      "AudioClip": "energy_lash_fragment_volley",
+      "Ammunition": 1000355,
+      "Color": "#00000000"
+    },
+    {
+      "Condition": 5,
+      "EffectType": 2,
+      "AudioClip": "energy_lash_fire_01",
+      "Ammunition": 1000356,
+      "Color": "#00000000"
+    }
+  ],
+  "ImpactType": 1
+}

@@ -1,0 +1,47 @@
+{
+  "ItemType": 6,
+  "Id": 1000136,
+  "SizeClass": 2,
+  "Name": "Glance",
+  "Faction": 20004,
+  "IconImage": "glanceicon.png",
+  "IconScale": 1.0,
+  "ModelImage": "glance.png",
+  "ModelScale": 1.6,
+  "EngineColor": "#FF7A7A",
+  "Engines": [
+    {
+      "Position": {
+        "x": -0.95
+      },
+      "Size": 0.5
+    }
+  ],
+  "Layout": "0000011100000000001110000000001111100000000113110000000013231000000001323100000001344431000001134443110000132444231004132244422314413225552231400022555220000000055500000",
+  "Barrels": [
+    {
+      "Position": {
+        "x": -0.4
+      },
+      "AutoAimingArc": 120.0,
+      "WeaponClass": "T",
+      "Image": "glanceturret.png",
+      "Size": 1.0
+    },
+    {
+      "Position": {
+        "x": -0.4,
+        "y": 0.8
+      },
+      "WeaponClass": "M"
+    },
+    {
+      "Position": {
+        "x": -0.4,
+        "y": -0.8
+      },
+      "WeaponClass": "M"
+    }
+  ],
+  "BuiltinDevices": []
+}

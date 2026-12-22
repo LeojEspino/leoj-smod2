@@ -1,0 +1,16 @@
+{
+  "ItemType": 1,
+  "Id": 1000354,
+  "Name": "SuperchargedGlassTorpedo",
+  "DisplayCategory": 1,
+  "Availability": 2,
+  "ComponentStatsId": 1,
+  "Faction": 20004,
+  "Level": 100,
+  "Icon": "cannon4.png",
+  "Layout": "1110111011101110",
+  "CellType": "4",
+  "WeaponId": 1000354,
+  "AmmunitionId": 1000354,
+  "WeaponSlotType": "T"
+}

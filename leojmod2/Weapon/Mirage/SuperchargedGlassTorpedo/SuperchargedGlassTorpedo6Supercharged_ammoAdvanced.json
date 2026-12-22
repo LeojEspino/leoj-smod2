@@ -1,0 +1,52 @@
+{
+  "ItemType": 25,
+  "Id": 1000359,
+  "Body": {
+    "Size": 2.0,
+    "ParentVelocityEffect": 0.0,
+    "Lifetime": 5.0,
+    "HitPoints": 50,
+    "BulletPrefab": 100026
+  },
+  "Triggers": [
+    {
+      "Condition": 8,
+      "EffectType": 2,
+      "Ammunition": 1000358,
+      "Color": "#00000000",
+      "Quantity": 5,
+      "Size": 2.0,
+      "Cooldown": 0.25,
+      "RandomFactor": 1.0,
+      "Rotation": "RANDOM(0, 360)",
+      "OffsetX": "0"
+    },
+    {
+      "Condition": 8,
+      "EffectType": 2,
+      "Ammunition": 1000358,
+      "Color": "#00000000",
+      "Quantity": 2,
+      "Size": 4.0,
+      "Cooldown": 0.25,
+      "RandomFactor": 1.0,
+      "Rotation": "RANDOM(0, 360)",
+      "OffsetX": "0"
+    },
+    {
+      "Condition": 1,
+      "EffectType": 1,
+      "AudioClip": "RailcannonFull*",
+      "Color": "#00000000",
+      "Size": 0.1,
+      "Lifetime": 5.0
+    },
+    {
+      "Condition": 5,
+      "EffectType": 2,
+      "Ammunition": 1000360,
+      "Color": "#00000000"
+    }
+  ],
+  "ImpactType": 1
+}

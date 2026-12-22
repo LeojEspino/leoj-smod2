@@ -1,0 +1,83 @@
+{
+  "ItemType": 25,
+  "Id": 1000356,
+  "Body": {
+    "Size": 2.0,
+    "Velocity": 5.0,
+    "Lifetime": 5.0,
+    "HitPoints": 100,
+    "BulletPrefab": 100024
+  },
+  "Controller": {
+    "Type": 1,
+    "StartingVelocityModifier": 0.1,
+    "IgnoreRotation": true
+  },
+  "Triggers": [
+    {
+      "Condition": 2,
+      "EffectType": 2,
+      "AudioClip": "hit_01",
+      "Ammunition": 101,
+      "Color": "#FF0000",
+      "ColorMode": 1,
+      "Size": 10.0,
+      "PowerMultiplier": 50.0
+    },
+    {
+      "Condition": 8,
+      "EffectType": 2,
+      "Ammunition": 1000353,
+      "Color": "#00000000",
+      "Cooldown": 0.5,
+      "RandomFactor": 1.0,
+      "Rotation": "RANDOM(0, 360)",
+      "OffsetX": "1"
+    },
+    {
+      "Condition": 8,
+      "EffectType": 2,
+      "Ammunition": 1000348,
+      "Color": "#00000000",
+      "Cooldown": 0.25,
+      "RandomFactor": 1.0,
+      "Rotation": "RANDOM(0, 360)",
+      "OffsetX": "1"
+    },
+    {
+      "Condition": 1,
+      "EffectType": 2,
+      "Ammunition": 1000357,
+      "Color": "#FF0000",
+      "ColorMode": 1
+    },
+    {
+      "Condition": 8,
+      "EffectType": 2,
+      "Ammunition": 1000358,
+      "Color": "#FF0000",
+      "ColorMode": 1,
+      "Quantity": 2,
+      "Cooldown": 0.25,
+      "RandomFactor": 1.0,
+      "Rotation": "RANDOM(0, 360)"
+    },
+    {
+      "Condition": 2,
+      "EffectType": 2,
+      "Ammunition": 1000353,
+      "Color": "#00000000",
+      "Quantity": 10,
+      "RandomFactor": 1.0,
+      "Rotation": "RANDOM(0, 360)"
+    },
+    {
+      "Condition": 5,
+      "EffectType": 2,
+      "AudioClip": "energy_lash_incursion_mode",
+      "Ammunition": 1000359,
+      "Color": "#FF0000",
+      "ColorMode": 1
+    }
+  ]
+}
