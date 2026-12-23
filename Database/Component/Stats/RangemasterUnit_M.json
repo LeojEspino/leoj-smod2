@@ -3,6 +3,6 @@
   "Id": 160,
   "EnergyRechargeRate": -1.25,
   "Weight": 50.0,
-  "WeaponRangeModifier": 0.2,
+  "WeaponRangeModifier": 0.15,
   "WeaponEnergyCostModifier": 0.2
 }
