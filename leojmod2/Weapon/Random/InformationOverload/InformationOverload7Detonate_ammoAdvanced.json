@@ -1,0 +1,76 @@
+{
+  "ItemType": 25,
+  "Id": 1000374,
+  "Body": {
+    "Size": 200.0,
+    "ParentVelocityEffect": 0.0,
+    "Lifetime": 5.0,
+    "HitPoints": 999999999,
+    "FriendlyFire": true
+  },
+  "Triggers": [
+    {
+      "Condition": 1,
+      "EffectType": 1,
+      "VisualEffect": 100011,
+      "AudioClip": "mote_attractor_targeted_ship_02",
+      "Color": "#000000",
+      "ColorMode": 1,
+      "Size": 0.75,
+      "Lifetime": 5.0
+    },
+    {
+      "Condition": 8,
+      "EffectType": 2,
+      "Ammunition": 1000375,
+      "Color": "#00000000",
+      "Quantity": 5,
+      "Cooldown": 0.05,
+      "Rotation": "72*i"
+    },
+    {
+      "Condition": 1,
+      "EffectType": 2,
+      "Ammunition": 1000377,
+      "Color": "#00000000"
+    },
+    {
+      "Condition": 1,
+      "EffectType": 2,
+      "Ammunition": 1000378,
+      "Color": "#00000000"
+    },
+    {
+      "Condition": 1,
+      "EffectType": 2,
+      "Ammunition": 1000380,
+      "Color": "#00000000"
+    },
+    {
+      "Condition": 1,
+      "EffectType": 2,
+      "Ammunition": 1000382,
+      "Color": "#00000000"
+    },
+    {
+      "Condition": 5,
+      "EffectType": 2,
+      "AudioClip": "ability-interdiction_pulse_activate",
+      "Ammunition": 1000384,
+      "Color": "#00000000"
+    }
+  ],
+  "ImpactType": 2,
+  "Effects": [
+    {
+      "Type": 3,
+      "DamageType": 3,
+      "Power": 100000.0
+    },
+    {
+      "Type": 5,
+      "DamageType": 3,
+      "Power": 10.0
+    }
+  ]
+}

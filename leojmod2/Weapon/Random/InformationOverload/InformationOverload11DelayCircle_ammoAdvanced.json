@@ -1,0 +1,17 @@
+{
+  "ItemType": 25,
+  "Id": 1000378,
+  "Body": {
+    "Size": 1.0,
+    "Lifetime": 0.5
+  },
+  "Triggers": [
+    {
+      "Condition": 5,
+      "EffectType": 2,
+      "Ammunition": 1000379,
+      "Color": "#00000000"
+    }
+  ],
+  "ImpactType": 1
+}

@@ -1,0 +1,76 @@
+{
+  "ItemType": 25,
+  "Id": 1000370,
+  "Body": {
+    "Size": 5.0,
+    "Velocity": 5.0,
+    "ParentVelocityEffect": 0.0,
+    "Range": 1000.0,
+    "Lifetime": 30.0,
+    "HitPoints": 100000,
+    "BulletPrefab": 100015
+  },
+  "Controller": {
+    "Type": 1,
+    "StartingVelocityModifier": 0.1,
+    "SmartAim": true
+  },
+  "Triggers": [
+    {
+      "Condition": 1,
+      "EffectType": 1,
+      "VisualEffect": 10009,
+      "Color": "#00000000",
+      "Size": 2.0,
+      "Lifetime": 1.0
+    },
+    {
+      "Condition": 8,
+      "EffectType": 1,
+      "VisualEffect": 100010,
+      "AudioClip": "ui_radar_detect_vessel",
+      "Color": "#00000000",
+      "Size": 10.0,
+      "Lifetime": 1.0,
+      "Cooldown": 1.0
+    },
+    {
+      "Condition": 8,
+      "EffectType": 2,
+      "Ammunition": 1000371,
+      "Color": "#00000000",
+      "Quantity": 3,
+      "Cooldown": 0.25,
+      "OffsetX": "RANDOM(-2.5, 2.5)",
+      "OffsetY": "RANDOM(-2.5, 2.5)"
+    },
+    {
+      "Condition": 3,
+      "EffectType": 2,
+      "Ammunition": 1000372,
+      "Color": "#00000000",
+      "Cooldown": 0.05,
+      "Rotation": "RANDOM(0, 360)"
+    },
+    {
+      "Condition": 6,
+      "EffectType": 2,
+      "Ammunition": 1000374,
+      "Color": "#00000000"
+    },
+    {
+      "Condition": 6,
+      "EffectType": 4,
+      "VisualEffect": 100010,
+      "Color": "#00000000",
+      "Size": 100.0,
+      "Lifetime": 1.0
+    },
+    {
+      "Condition": 5,
+      "EffectType": 1,
+      "AudioClip": "mote_attractor_targeted_empty_space_02",
+      "Color": "#00000000"
+    }
+  ]
+}

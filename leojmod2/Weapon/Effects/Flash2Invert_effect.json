@@ -1,0 +1,11 @@
+{
+  "ItemType": 26,
+  "Id": 100011,
+  "Elements": [
+    {
+      "Image": "9flash_invert.png",
+      "Color": "#00000000",
+      "Inverse": true
+    }
+  ]
+}
