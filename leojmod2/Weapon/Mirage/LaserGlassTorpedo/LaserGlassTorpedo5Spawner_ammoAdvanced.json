@@ -1,0 +1,33 @@
+{
+  "ItemType": 25,
+  "Id": 1000389,
+  "Body": {
+    "Size": 1.0,
+    "ParentVelocityEffect": 0.0,
+    "Lifetime": 1.0
+  },
+  "Triggers": [
+    {
+      "Condition": 1,
+      "EffectType": 2,
+      "Ammunition": 1000390,
+      "Color": "#00000000",
+      "Rotation": "RANDOM(0, 360)"
+    },
+    {
+      "Condition": 1,
+      "EffectType": 2,
+      "Ammunition": 1000394,
+      "Color": "#00000000",
+      "Rotation": "RANDOM(0, 360)"
+    },
+    {
+      "Condition": 1,
+      "EffectType": 2,
+      "Ammunition": 1000396,
+      "Color": "#00000000",
+      "Rotation": "RANDOM(0, 360)"
+    }
+  ],
+  "ImpactType": 1
+}

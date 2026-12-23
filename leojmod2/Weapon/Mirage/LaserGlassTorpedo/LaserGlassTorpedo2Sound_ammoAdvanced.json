@@ -1,0 +1,21 @@
+{
+  "ItemType": 25,
+  "Id": 1000386,
+  "Body": {
+    "Size": 2.0,
+    "AttachedToParent": true,
+    "Lifetime": 3.0
+  },
+  "Triggers": [
+    {
+      "Condition": 5,
+      "EffectType": 1,
+      "VisualEffect": 10002,
+      "AudioClip": "gigacannon_charge_01",
+      "Color": "#00000000",
+      "Size": 5.0,
+      "Lifetime": 1.0
+    }
+  ],
+  "ImpactType": 1
+}

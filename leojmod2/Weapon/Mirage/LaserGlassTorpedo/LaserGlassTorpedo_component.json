@@ -1,0 +1,16 @@
+{
+  "ItemType": 1,
+  "Id": 1000385,
+  "Name": "LaserGlassTorpedo",
+  "DisplayCategory": 1,
+  "Availability": 2,
+  "ComponentStatsId": 1,
+  "Faction": 20004,
+  "Level": 110,
+  "Icon": "cannon4.png",
+  "Layout": "1110011100111001110011100",
+  "CellType": "4",
+  "WeaponId": 1000385,
+  "AmmunitionId": 1000385,
+  "WeaponSlotType": "T"
+}
