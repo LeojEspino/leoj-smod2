@@ -1,0 +1,28 @@
+{
+  "ItemType": 25,
+  "Id": 1000392,
+  "Body": {
+    "Size": 1.0,
+    "Velocity": 600.0,
+    "AttachedToParent": true,
+    "Range": 9999.0,
+    "Lifetime": 0.5
+  },
+  "Controller": {
+    "Type": 1,
+    "StartingVelocityModifier": 1.0
+  },
+  "Triggers": [
+    {
+      "Condition": 5,
+      "EffectType": 2,
+      "AudioClip": "antimatter_blaster_fire_01",
+      "Ammunition": 1000393,
+      "Color": "#FF7A7A",
+      "ColorMode": 1,
+      "Quantity": 1,
+      "Rotation": "RANDOM(-7.5, 7.5)"
+    }
+  ],
+  "ImpactType": 1
+}

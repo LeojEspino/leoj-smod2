@@ -1,0 +1,39 @@
+{
+  "ItemType": 25,
+  "Id": 1000387,
+  "Body": {
+    "Size": 2.0,
+    "Velocity": 40.0,
+    "Range": 60.0,
+    "HitPoints": 200,
+    "BulletPrefab": 2010
+  },
+  "Triggers": [
+    {
+      "Condition": 1,
+      "EffectType": 2,
+      "Ammunition": 1000388,
+      "Color": "#FF0000",
+      "ColorMode": 1,
+      "OffsetX": "-1"
+    },
+    {
+      "Condition": 2,
+      "EffectType": 2,
+      "Ammunition": 1000353,
+      "Color": "#00000000",
+      "Quantity": 3,
+      "RandomFactor": 1.0,
+      "Rotation": "RANDOM(0, 360)"
+    },
+    {
+      "Condition": 6,
+      "EffectType": 2,
+      "Ammunition": 1000389,
+      "Color": "#00000000",
+      "Quantity": 9,
+      "OffsetX": "RANDOM(-2, 2)",
+      "OffsetY": "RANDOM(-2, 2)"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "ItemType": 25,
+  "Id": 1000385,
+  "Body": {
+    "Size": 2.0,
+    "Velocity": 40.0,
+    "AttachedToParent": true,
+    "Range": 60.0,
+    "Lifetime": 4.0,
+    "BulletPrefab": 100027,
+    "EnergyCost": 30.0
+  },
+  "Controller": {
+    "Type": 3,
+    "StartingVelocityModifier": 0.1,
+    "Size": "t/4"
+  },
+  "Triggers": [
+    {
+      "Condition": 1,
+      "EffectType": 2,
+      "Ammunition": 1000386,
+      "Color": "#FF0000",
+      "ColorMode": 1
+    },
+    {
+      "Condition": 5,
+      "EffectType": 2,
+      "AudioClip": "gigacannon_fire_01",
+      "Ammunition": 1000387,
+      "Color": "#00000000"
+    }
+  ],
+  "ImpactType": 1
+}
