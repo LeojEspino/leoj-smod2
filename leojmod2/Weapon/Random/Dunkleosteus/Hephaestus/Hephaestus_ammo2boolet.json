@@ -1,0 +1,59 @@
+{
+  "ItemType": 25,
+  "Id": 10202,
+  "Body": {
+    "Size": 5.0,
+    "Range": 50.0,
+    "Velocity": 15.0,
+    "BulletPrefab": 10200,
+    "Color": "#FFD230"
+  },
+  "Controller": {
+    "StartingVelocityModifier": 0.1
+  },
+  "Triggers": [
+    {
+      "SyncLifetimeWithBullet": true,
+      "Condition": 1,
+      "EffectType": 1,
+      "AudioClip": "shot_07",
+      "VisualEffect": 10201,
+      "Size": 0.5
+    },
+    {
+      "Condition": 8,
+      "EffectType": 2,
+      "Ammunition": 10203,
+      "Quantity": 1,
+      "Cooldown": 0.1
+    },
+    {
+      "Condition": 3,
+      "EffectType": 2,
+      "Ammunition": 10204,
+      "Quantity": 1,
+      "Cooldown": 0.1
+    },
+    {
+      "Condition": 3,
+      "EffectType": 2,
+      "Ammunition": 10206,
+      "Quantity": 5,
+      "Cooldown": 0.1,
+      "RandomFactor": 1.0,
+      "Rotation": "RANDOM(-40,40)"
+    },
+    {
+      "Condition": 3,
+      "EffectType": 2,
+      "Ammunition": 10207,
+      "Quantity": 1,
+      "Cooldown": 0.1
+    }
+  ],
+  "Effects": [
+    {
+      "Power": 40.0
+    }
+  ]
+}

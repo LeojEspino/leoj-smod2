@@ -1,0 +1,112 @@
+{
+  "ItemType": 6,
+  "Id": 1404,
+  "VisualEffects": {
+    "LeaveWreck": 1,
+    "CustomExplosionEffect": 14451,
+    "CustomExplosionSound": "ded"
+  },
+  "ShipRarity": 3,
+  "SizeClass": 4,
+  "Name": "Dunkleosteus",
+  "Description": "An ancient model built by Old Bushrak Hegemony before the technological decay that throw Bushrak Hegemony back to where they are now\n\nIt has seen countless of bloodshed and slaughter, but it defy, and fight against all odd, carrying flag of the hegemony for long\n\nIt has mysteriously disappeared for who know how long, and its disappearance become a myth, leading to creation of Megalodon that are an imitation to the legend, but who know, that its still here, and found its new master\n[+50% armor, +30% energy, +1% regeneration]",
+  "Faction": 2,
+  "IconImage": "midori.png",
+  "IconScale": 1.0,
+  "ModelImage": "dunkleosteus.png",
+  "ModelScale": 7.0,
+  "EngineColor": "#9642FEFE",
+  "Engines": [
+    {
+      "Position": {
+        "x": -1.0
+      },
+      "Size": 1.0
+    },
+    {
+      "Position": {
+        "x": -1.0,
+        "y": -0.2
+      },
+      "Size": 0.3
+    },
+    {
+      "Position": {
+        "x": -1.0,
+        "y": 0.2
+      },
+      "Size": 0.3
+    }
+  ],
+  "Layout": "0000000000000000000000000000000000000000110001100000000000000000000001100011000000000000000000000111000111000000000000000000001114441110000000000000000004411144411144000000000000000044111444111440000000000000000441114441114400000000000000011111144411111100000000000000111111222111111000000000000011111132223111111000000000000111111322231111110000000000001111113222311111100000000004411111132223111111440000000044111111322231111114400000001441111113333311111144100000011111111322222311111111000000111111132222222311111110000001111113222222222311111100004441111232222222223211114440044411112322222222232111144400444111123222222222321111444011111111232222222223211111111111111112232222222322111111110111111122232222232221111111000111111225533333552211111100000011112255555555522111100000000001122555555555221100000000000000025555555552000000000",
+  "Barrels": [
+    {
+      "Position": {
+        "x": 0.7142857
+      },
+      "AutoAimingArc": 25.0,
+      "RotationSpeed": 180.0,
+      "WeaponClass": "CML"
+    },
+    {
+      "Position": {
+        "x": 0.6428571,
+        "y": 0.3928571
+      },
+      "AutoAimingArc": 20.0,
+      "RotationSpeed": 180.0,
+      "WeaponClass": "CM"
+    },
+    {
+      "Position": {
+        "x": 0.642857134,
+        "y": -0.392857134
+      },
+      "AutoAimingArc": 20.0,
+      "RotationSpeed": 180.0,
+      "WeaponClass": "CM"
+    },
+    {
+      "Position": {
+        "x": 0.1428571,
+        "y": 0.632
+      },
+      "AutoAimingArc": 15.0,
+      "RotationSpeed": 180.0,
+      "WeaponClass": "MT"
+    },
+    {
+      "Position": {
+        "x": 0.1428571,
+        "y": -0.632
+      },
+      "AutoAimingArc": 15.0,
+      "RotationSpeed": 180.0,
+      "WeaponClass": "MT"
+    },
+    {
+      "Position": {
+        "x": -0.3571429,
+        "y": 0.882
+      },
+      "AutoAimingArc": 15.0,
+      "RotationSpeed": 180.0,
+      "WeaponClass": "MS"
+    },
+    {
+      "Position": {
+        "x": -0.3571429,
+        "y": -0.882
+      },
+      "AutoAimingArc": 15.0,
+      "RotationSpeed": 180.0,
+      "WeaponClass": "MS"
+    }
+  ],
+  "Features": {
+    "ShipWeightBonus": -0.2,
+    "EquipmentWeightBonus": -0.2,
+    "Regeneration": true
+  },
+  "BuiltinDevices": []
+}

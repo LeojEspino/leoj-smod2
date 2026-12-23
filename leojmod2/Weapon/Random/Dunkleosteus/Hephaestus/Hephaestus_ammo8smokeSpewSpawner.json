@@ -1,0 +1,29 @@
+{
+  "ItemType": 25,
+  "Id": 10208,
+  "Body": {
+    "Size": 0.01,
+    "Range": 0.3,
+    "AttachedToParent": true,
+    "Lifetime": 2.0,
+    "Color": "#FFD230"
+  },
+  "Controller": {
+    "Type": 3,
+    "StartingVelocityModifier": 0.0,
+    "X": "IF(t<1.6, 4000, 0)"
+  },
+  "Triggers": [
+    {
+      "Condition": 8,
+      "EffectType": 2,
+      "Ammunition": 10209,
+      "Quantity": 3,
+      "RandomFactor": 1.0,
+      "Cooldown": 0.05,
+      "Rotation": "RANDOM(-14,14)"
+    }
+  ],
+  "ImpactType": 1,
+  "Effects": []
+}

@@ -2,6 +2,6 @@
   "ItemType": 11,
   "Id": 1000161,
   "EnergyRechargeRate": -30.0,
-  "WeaponDamageModifier": 1.6,
+  "WeaponDamageModifier": 1.0,
   "WeaponEnergyCostModifier": 0.4
 }

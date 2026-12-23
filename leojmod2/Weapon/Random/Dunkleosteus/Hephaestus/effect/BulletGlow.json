@@ -1,0 +1,13 @@
+{
+  "ItemType": 26,
+  "Id": 10201,
+  "Elements": [
+    {
+      "Type": 1,
+      "Image": "hephaestus_shot.png",
+      "ColorMode": 2,
+      "Color": "2FFFFFF",
+      "Size": 1.0
+    }
+  ]
+}
