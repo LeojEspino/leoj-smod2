@@ -1,0 +1,27 @@
+{
+  "ItemType": 25,
+  "Id": 10204,
+  "Body": {
+    "Size": 2.0,
+    "Range": 15.0,
+    "ParentVelocityEffect": 0.0,
+    "Velocity": 15.0,
+    "Color": "#FFD230"
+  },
+  "Controller": {
+    "StartingVelocityModifier": 0.1
+  },
+  "Triggers": [
+    {
+      "Condition": 8,
+      "EffectType": 2,
+      "Ammunition": 10205,
+      "Quantity": 1,
+      "Cooldown": 0.1,
+      "OffsetX": 3.0
+    }
+  ],
+  "ImpactType": 1,
+  "Effects": [
+  ]
+}

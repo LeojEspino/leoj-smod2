@@ -1,7 +1,8 @@
 {
   "ItemType": 11,
   "Id": 10220,
-  "Type": 1,
-  "EnergyRechargeRate": 10.0,
-  "Weight": 200.0
+  "ArmorPoints": -400.0,
+  "EnergyPoints": 400.0,
+  "EnergyRechargeRate": 320.0,
+  "Weight": 6000.0
 }

@@ -1,0 +1,13 @@
+{
+  "ItemType": 26,
+  "Id": 10200,
+  "Elements": [
+    {
+      "Type": 1,
+      "Image": "long_bullet.png",
+      "ColorMode": 2,
+      "Color": "2FFFFFF",
+      "Size": 4.0
+    }
+  ]
+}

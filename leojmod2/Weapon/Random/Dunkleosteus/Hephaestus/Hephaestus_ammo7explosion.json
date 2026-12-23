@@ -1,0 +1,31 @@
+{
+  "ItemType": 25,
+  "Id": 10207,
+  "Body": {
+    "Size": 12.0,
+    "ParentVelocityEffect": 0.0,
+    "Lifetime": 0.6,
+    "Color": "#B0BAFF",
+    "EnergyCost": 5.0
+  },
+  "Controller": {
+    "StartingVelocityModifier": 0.1
+  },
+  "Triggers": [
+    {
+      "Condition": 1,
+      "EffectType": 1,
+      "VisualEffect": 10202,
+      "AudioClip": "explosion_03",
+      "Size": 1.0,
+      "Lifetime": 0.6
+    }
+  ],
+  "ImpactType": 1,
+  "Effects": [
+    {
+      "DamageType": 3,
+      "Power": 20.0
+    }
+  ]
+}

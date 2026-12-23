@@ -1,0 +1,28 @@
+{
+  "ItemType": 25,
+  "Id": 10201,
+  "Body": {
+    "Size": 0.01,
+    "AttachedToParent": true,
+    "Range": 0.3,
+    "Lifetime": 1.0,
+    "BulletPrefab": 5000,
+    "Color": "#FFD230"
+  },
+  "Controller": {
+    "Type": 2,
+    "StartingVelocityModifier": 0.0
+  },
+  "Triggers": [
+    {
+      "Condition": 8,
+      "EffectType": 2,
+      "Ammunition": 10202,
+      "Quantity": 1,
+      "Cooldown": 0.45,
+      "Rotation": "RANDOM(-12,12)"
+    }
+  ],
+  "ImpactType": 1,
+  "Effects": []
+}

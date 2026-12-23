@@ -1,0 +1,15 @@
+{
+  "ItemType": 1,
+  "Id": 10200,
+  "Name": "Hephaestus SpHv Plasma Accelerator",
+  "Description": "This gigantic plasma accelerator fires a burst of three superheated rounds that tears through any armors to get hit by it. Takes a long time to cool down after each shot, though it is already a miracle that the barrel could withstand firing a volley without melting away.",
+  "DisplayCategory": 1,
+  "ComponentStatsId": 1,
+  "Icon": "firework",
+  "Color": "#FFD230",
+  "Layout": "1110011100111001110011100",
+  "CellType": "4",
+  "WeaponId": 10200,
+  "AmmunitionId": 10200,
+  "WeaponSlotType": "C"
+}
