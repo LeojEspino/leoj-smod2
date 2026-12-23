@@ -1,0 +1,15 @@
+{
+  "ItemType": 26,
+  "Id": 10203,
+  "Elements": [
+    {
+      "Type": 1,
+      "Image": "CloudWhite",
+      "ColorMode": 1,
+      "Color": "2FFFFFFF",
+      "Size": 0.3,
+      "GrowthRate": 3.0,
+      "ParticleSize": 0.0
+    }
+  ]
+}
