@@ -1,0 +1,9 @@
+{
+  "ItemType": 3,
+  "Id": 654000,
+  "FireRate": 0.2,
+  "ActivationType": 1,
+  "ShotSound": "SlowPGun",
+  "ShotEffectPrefab": "FlashAdditive",
+  "ControlButtonIcon": "controls_shot"
+}

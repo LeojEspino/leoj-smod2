@@ -1,0 +1,29 @@
+{
+  "ItemType": 1,
+  "Id": 651000,
+  "Name": "<SENTINEL> Bolter",
+  "Description": "This is a good multi-purpose cannon which can be used on both ships, drones, and maybe missiles.",
+  "DisplayCategory": 1,
+  "Availability": 2,
+  "ComponentStatsId": 1,
+  "Faction": 10001,
+  "Icon": "ion_cannon1",
+  "Color": "#FFE97F",
+  "Layout": "0110011001100110",
+  "CellType": "4",
+  "WeaponId": 651000,
+  "AmmunitionId": 651000,
+  "WeaponSlotType": "C",
+  "PossibleModifications": [
+    14,
+    13,
+    8,
+    21,
+    16,
+    5,
+    2,
+    7,
+    1,
+    66
+  ]
+}

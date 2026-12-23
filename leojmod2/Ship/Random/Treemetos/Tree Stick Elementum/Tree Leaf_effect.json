@@ -1,0 +1,12 @@
+{
+  "ItemType": 26,
+  "Id": 750006,
+  "Elements": [
+    {
+      "Image": "leaf drop.png",
+      "Color": "#00000000",
+      "Quantity": 4,
+      "TurnRate": 30.0
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "ItemType": 1,
+  "Id": 750007,
+  "Name": "Ornament Launcher",
+  "DisplayCategory": 1,
+  "Availability": 1,
+  "ComponentStatsId": 1,
+  "Icon": "shotgun1",
+  "Color": "#FFD800",
+  "Layout": "111111111",
+  "CellType": "4",
+  "WeaponId": 750007,
+  "AmmunitionId": 750007,
+  "WeaponSlotType": "C",
+  "PossibleModifications": [
+    14,
+    13,
+    8,
+    21,
+    16,
+    5,
+    2,
+    7,
+    1,
+    66
+  ]
+}

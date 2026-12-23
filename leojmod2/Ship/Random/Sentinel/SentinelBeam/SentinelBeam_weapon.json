@@ -1,0 +1,9 @@
+{
+  "ItemType": 3,
+  "Id": 653000,
+  "WeaponClass": 2,
+  "ActivationType": 1,
+  "ShotSound": "*flux_04",
+  "ShotEffectPrefab": "FlashAdditive",
+  "ControlButtonIcon": "controls_laser"
+}

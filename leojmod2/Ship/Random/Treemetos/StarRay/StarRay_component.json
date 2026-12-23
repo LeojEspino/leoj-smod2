@@ -1,0 +1,15 @@
+{
+  "ItemType": 1,
+  "Id": 750010,
+  "Name": "Star Ray",
+  "DisplayCategory": 1,
+  "Availability": 4,
+  "ComponentStatsId": 1,
+  "Icon": "star_icon.png",
+  "Color": "#FFD800",
+  "Layout": "1",
+  "CellType": "4",
+  "WeaponId": 750010,
+  "AmmunitionId": 750010,
+  "WeaponSlotType": "B"
+}

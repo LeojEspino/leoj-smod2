@@ -1,0 +1,12 @@
+{
+  "ItemType": 3,
+  "Id": 750007,
+  "WeaponClass": 4,
+  "FireRate": 0.5,
+  "Spread": 30.0,
+  "Magazine": 3,
+  "ActivationType": 1,
+  "ShotSound": "se_kira00",
+  "ShotEffectPrefab": "FlashAdditive",
+  "ControlButtonIcon": "controls_shot"
+}

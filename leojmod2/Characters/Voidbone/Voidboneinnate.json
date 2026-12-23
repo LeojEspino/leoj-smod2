@@ -1,0 +1,88 @@
+{
+  "ItemType": 15,
+  "Id": 67502,
+  "StartCondition": 6,
+  "Weight": 1000.0,
+  "Requirement": {
+    "Type": 3,
+    "Requirements": [
+      {
+        "Type": 25,
+        "ItemId": 67501,
+        "MinValue": 1
+      }
+    ]
+  },
+  "Nodes": [
+    {
+      "Id": 1,
+      "Type": 10,
+      "Message": "hello bro",
+      "Character": 67500,
+      "Actions": [
+        {
+          "TargetNode": 2,
+          "ButtonText": "What have you worked on for the mod and other mods ?"
+        },
+        {
+          "TargetNode": 3,
+          "ButtonText": "Is there something I should know?"
+        },
+        {
+          "TargetNode": 4,
+          "ButtonText": "It's nothing ..."
+        }
+      ]
+    },
+    {
+      "Id": 2,
+      "Type": 10,
+      "Message": "ouhhh !!! i used to work on Unbeatable Mod ,,, that was my first mod which was discontinued and removed because it was all slop ,,, I have worked on other mods though ,,, like Defragmented Space by Brawocoll , and this mod as well ! I created the Sentinel and the christmas quest which u can get a christmas tree for ! Also ,,, I am also slowly working on a new successor to Unbeatable which doesn't have a good name so far ,,, so some suggestions would be nice ,,, tank you !",
+      "Character": 67500,
+      "Actions": [
+        {
+          "TargetNode": 1,
+          "ButtonText": "Cool."
+        }
+      ]
+    },
+    {
+      "Id": 3,
+      "Type": 10,
+      "Message": "nothing really , though i do know a ship out there u can obtain ,,, be careful tho ,,, its technology is not from this universe at ALL ,",
+      "Character": 67500,
+      "Actions": [
+        {
+          "TargetNode": 1,
+          "ButtonText": "Interesting."
+        },
+        {
+          "TargetNode": 4,
+          "ButtonText": "Nice ,,, though see ya later !"
+        }
+      ]
+    },
+    {
+      "Id": 4,
+      "Type": 10,
+      "Message": "ok bro ,,, see u later , stay safe !",
+      "Character": 67500,
+      "Actions": [
+        {
+          "TargetNode": 999,
+          "ButtonText": "Thanks!"
+        }
+      ]
+    },
+    {
+      "Id": 999,
+      "Type": 35,
+      "DefaultTransition": 500,
+      "Loot": 67503
+    },
+    {
+      "Id": 500,
+      "Type": 40
+    }
+  ]
+}

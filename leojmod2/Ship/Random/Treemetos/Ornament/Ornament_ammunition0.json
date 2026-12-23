@@ -1,0 +1,29 @@
+{
+  "ItemType": 25,
+  "Id": 750007,
+  "Body": {
+    "Size": 2.0,
+    "Velocity": 30.0,
+    "ParentVelocityEffect": 0.0,
+    "Range": 75.0,
+    "BulletPrefab": 750007,
+    "EnergyCost": 5.0,
+    "CanBeDisarmed": true
+  },
+  "Triggers": [
+    {
+      "Condition": 2,
+      "EffectType": 2,
+      "Ammunition": 750008,
+      "Color": "#FFD800",
+      "ColorMode": 1,
+      "Size": 20.0,
+      "PowerMultiplier": 1.0
+    }
+  ],
+  "Effects": [
+    {
+      "Power": 10.0
+    }
+  ]
+}

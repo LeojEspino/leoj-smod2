@@ -1,0 +1,21 @@
+{
+  "ItemType": 25,
+  "Id": 750015,
+  "Body": {
+    "Size": 1.0,
+    "Velocity": 10.0,
+    "Range": 5.0,
+    "Lifetime": 0.1,
+    "Weight": 0.05,
+    "BulletPrefab": 750015,
+    "CanBeDisarmed": true
+  },
+  "Controller": {
+    "StartingVelocityModifier": 0.1
+  },
+  "Effects": [
+    {
+      "Power": 5.0
+    }
+  ]
+}

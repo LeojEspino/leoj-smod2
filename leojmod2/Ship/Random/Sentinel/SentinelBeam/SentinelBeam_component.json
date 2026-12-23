@@ -1,0 +1,24 @@
+{
+  "ItemType": 1,
+  "Id": 653000,
+  "Name": "Hypergen Lance",
+  "Description": "A decent corrosive cutting beam",
+  "DisplayCategory": 1,
+  "Availability": 2,
+  "ComponentStatsId": 1,
+  "Faction": 10001,
+  "Level": 115,
+  "Icon": "laser1",
+  "Color": "#FFFFC0",
+  "Layout": "110110110",
+  "CellType": "4",
+  "WeaponId": 653000,
+  "AmmunitionId": 653000,
+  "WeaponSlotType": "L",
+  "PossibleModifications": [
+    5,
+    2,
+    7,
+    1
+  ]
+}

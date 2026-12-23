@@ -1,0 +1,54 @@
+{
+  "ItemType": 25,
+  "Id": 654000,
+  "Body": {
+    "Size": 2.0,
+    "Length": 5.0,
+    "Velocity": 150.0,
+    "ParentVelocityEffect": 0.0,
+    "Range": 200.0,
+    "Weight": 0.5,
+    "Color": "#FFE97F",
+    "BulletPrefab": 20001,
+    "EnergyCost": 750.0
+  },
+  "Controller": {
+    "StartingVelocityModifier": 0.1
+  },
+  "Triggers": [
+    {
+      "Condition": 3,
+      "EffectType": 2,
+      "Ammunition": 654001,
+      "Color": "#00000000",
+      "Size": 5.0,
+      "PowerMultiplier": 1.0
+    },
+    {
+      "Condition": 8,
+      "EffectType": 4,
+      "VisualEffect": 10,
+      "Color": "#00000000",
+      "Size": 2.0,
+      "Lifetime": 2.0,
+      "Cooldown": 1E-05
+    },
+    {
+      "Condition": 1,
+      "EffectType": 2,
+      "Ammunition": 654002,
+      "Color": "#00000000",
+      "Size": 5.0,
+      "PowerMultiplier": 2.0,
+      "Rotation": "0",
+      "OffsetX": "0"
+    }
+  ],
+  "Effects": [
+    {
+      "DamageType": 3,
+      "Power": 1000.0,
+      "Factor": 1.0
+    }
+  ]
+}

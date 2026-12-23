@@ -1,0 +1,12 @@
+{
+  "ItemType": 26,
+  "Id": 654000,
+  "Elements": [
+    {
+      "Type": 6,
+      "Image": "star",
+      "Quantity": 20,
+      "ParticleSize": 0.02
+    }
+  ]
+}
