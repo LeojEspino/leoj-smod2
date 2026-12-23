@@ -1,0 +1,41 @@
+{
+  "ItemType": 25,
+  "Id": 1000372,
+  "Body": {
+    "Size": 1.0,
+    "Velocity": 20.0,
+    "ParentVelocityEffect": 0.0,
+    "Range": 1000.0,
+    "Lifetime": 10.0,
+    "BulletPrefab": 100027
+  },
+  "Controller": {
+    "Type": 1,
+    "StartingVelocityModifier": 0.1,
+    "SmartAim": true
+  },
+  "Triggers": [
+    {
+      "Condition": 1,
+      "EffectType": 2,
+      "AudioClip": "mote_attractor_spawn_01",
+      "Ammunition": 1000373,
+      "Color": "#00000000"
+    },
+    {
+      "Condition": 3,
+      "EffectType": 1,
+      "VisualEffect": 1,
+      "AudioClip": "mote_attractor_impact_heavy_01",
+      "Color": "#00000000",
+      "Size": 1.0,
+      "Lifetime": 1.0
+    }
+  ],
+  "Effects": [
+    {
+      "DamageType": 3,
+      "Power": 10.0
+    }
+  ]
+}

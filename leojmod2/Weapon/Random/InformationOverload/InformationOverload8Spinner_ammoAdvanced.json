@@ -1,0 +1,24 @@
+{
+  "ItemType": 25,
+  "Id": 1000375,
+  "Body": {
+    "Size": 1.0,
+    "AttachedToParent": true,
+    "Lifetime": 2.0
+  },
+  "Controller": {
+    "Type": 3,
+    "StartingVelocityModifier": 0.1,
+    "Rotation": "180*t"
+  },
+  "Triggers": [
+    {
+      "Condition": 1,
+      "EffectType": 2,
+      "Ammunition": 1000376,
+      "Color": "#00000000",
+      "Rotation": "RANDOM(-7.5, 7.5)"
+    }
+  ],
+  "ImpactType": 1
+}

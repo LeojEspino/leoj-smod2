@@ -1,0 +1,24 @@
+{
+  "ItemType": 25,
+  "Id": 1000383,
+  "Body": {
+    "Size": 60.0,
+    "Lifetime": 3.5
+  },
+  "Controller": {
+    "Type": 3,
+    "StartingVelocityModifier": 0.1,
+    "Rotation": "t*90"
+  },
+  "Triggers": [
+    {
+      "Condition": 1,
+      "EffectType": 1,
+      "VisualEffect": 100012,
+      "Color": "#00000000",
+      "Size": 1.0,
+      "Lifetime": 4.0
+    }
+  ],
+  "ImpactType": 1
+}

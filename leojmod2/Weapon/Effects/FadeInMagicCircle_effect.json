@@ -1,0 +1,11 @@
+{
+  "ItemType": 26,
+  "Id": 100012,
+  "Elements": [
+    {
+      "Image": "magic_02.png",
+      "Color": "#00000000",
+      "Inverse": true
+    }
+  ]
+}

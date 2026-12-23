@@ -1,0 +1,25 @@
+{
+  "ItemType": 25,
+  "Id": 1000377,
+  "Body": {
+    "Size": 20.0,
+    "AttachedToParent": true,
+    "Lifetime": 5.0,
+    "BulletPrefab": 100015
+  },
+  "Controller": {
+    "Type": 3,
+    "StartingVelocityModifier": 0.1,
+    "Size": "t/5"
+  },
+  "Triggers": [
+    {
+      "Condition": 1,
+      "EffectType": 1,
+      "AudioClip": "ability-interdiction_pulse_charge*",
+      "Color": "#00000000",
+      "Lifetime": 5.0
+    }
+  ],
+  "ImpactType": 1
+}
