@@ -29,11 +29,17 @@
     },
     {
       "Type": 1,
+      "Image": "circle_01.png",
+      "Size": 0.3,
+      "GrowthRate": 1.0
+    },
+    {
+      "Type": 1,
       "Image": "extend.png",
       "ColorMode": 3,
       "Color": "#0FFFFFFF",
       "Size": 0.3,
-      "GrowthRate": 8.0
+      "GrowthRate": 5.0
     },
     {
       "Type": 5

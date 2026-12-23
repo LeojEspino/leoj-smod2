@@ -16,7 +16,7 @@
       "Condition": 1,
       "EffectType": 1,
       "VisualEffect": 10202,
-      "AudioClip": "explosion_03",
+      "AudioClip": "explosion_04",
       "Size": 1.0,
       "Lifetime": 0.6
     }
