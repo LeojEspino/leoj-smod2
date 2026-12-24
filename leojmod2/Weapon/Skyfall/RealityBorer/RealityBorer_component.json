@@ -2,7 +2,7 @@
   "ItemType": 1,
   "Id": 207400,
   "Name": "Temporal Reality Borer",
-  "Description": "<i>\"What the actual hell is THIS!? How does it even breach spacetime itself just to get another damn point!? God damm, the resulting instability from moving turns it into a actual f##king weapon!\"</i>",
+  "Description": "<i>\"What the actual hell is THIS!? How does it even breach spacetime itself just to get another damn point!? God damn, the resulting instability from moving turns it into a actual f##king weapon!\"</i>",
   "DisplayCategory": 1,
   "Availability": 3,
   "ComponentStatsId": 207400,
@@ -21,7 +21,8 @@
       3,
       4,
       5
-    ]
+    ],
+    "ComponentGroupTag": 207400
   },
   "PossibleModifications": [
     16,

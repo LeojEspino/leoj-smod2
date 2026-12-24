@@ -1,0 +1,17 @@
+{
+  "ItemType": 1,
+  "Id": 2074001,
+  "Name": "Temporal Reality Borer",
+  "Description": "<i>\"What the actual hell is THIS!? How does it even breach spacetime itself just to get another damn point!? God damn, the resulting instability from moving turns it into a actual f##king weapon!\"</i>",
+  "DisplayCategory": 1,
+  "ComponentStatsId": 1,
+  "Icon": "cirroshield.png",
+  "Layout": "1",
+  "CellType": "4",
+  "WeaponId": 207400,
+  "AmmunitionId": 207400,
+  "WeaponSlotType": "S",
+  "Restrictions": {
+    "ComponentGroupTag": 207400
+  }
+}

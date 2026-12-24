@@ -1,0 +1,18 @@
+{
+  "ItemType": 1,
+  "Id": 207500,
+  "Name": "\"Wind Shear\"",
+  "Description": "<i>\"The spacetime shearing effect appears to propagate superluminal, effects devastating to exposed hull and armor. Theoretical range seems to be factored by how far the system can focus into normal space, in this case, it can't focus properly by itself. Damage is around eight times more powerful than automated analysis says, ruled out sensor miscalibration for that one.\"</i>",
+  "DisplayCategory": 1,
+  "Availability": 2,
+  "ComponentStatsId": 1,
+  "Faction": 30000,
+  "Level": 380,
+  "Icon": "laser4_2.png",
+  "Color": "#7FFFFF",
+  "Layout": "110110110",
+  "CellType": "4",
+  "WeaponId": 207500,
+  "AmmunitionId": 207500,
+  "WeaponSlotType": "T"
+}

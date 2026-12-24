@@ -1,0 +1,49 @@
+{
+  "ItemType": 25,
+  "Id": 207500,
+  "Body": {
+    "Size": 1.0,
+    "Range": 13.0,
+    "Lifetime": 0.1,
+    "Color": "#7FFFFF",
+    "BulletPrefab": 2021,
+    "EnergyCost": 3.5,
+    "AiBulletBehavior": 2
+  },
+  "Controller": {
+    "Type": 2,
+    "StartingVelocityModifier": 0.1
+  },
+  "Triggers": [
+    {
+      "Condition": 2,
+      "EffectType": 2,
+      "Ammunition": 207501,
+      "Color": "#00000000",
+      "Quantity": 8,
+      "Size": 0.5,
+      "PowerMultiplier": 2.0,
+      "Rotation": "RANDOM(-180,180)"
+    },
+    {
+      "Condition": 2,
+      "EffectType": 4,
+      "VisualEffect": 270000,
+      "AudioClip": "rift_torpedo_exp_01",
+      "Color": "#7FFFFF",
+      "Size": 4.5,
+      "Lifetime": 0.45
+    },
+    {
+      "Condition": 2,
+      "EffectType": 2,
+      "Ammunition": 300001,
+      "Color": "#00000000",
+      "Quantity": 7,
+      "Size": 0.55,
+      "OffsetX": "RANDOM(1,2)",
+      "OffsetY": "RANDOM(1,2)"
+    }
+  ],
+  "ImpactType": 2
+}
