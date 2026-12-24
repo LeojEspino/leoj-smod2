@@ -16,20 +16,18 @@
       "ColorMode": 2,
       "Size": 0.1,
       "GrowthRate": 15.0,
-      "Lifetime": 2
+      "Lifetime": 2.0
     },
     {
       "Type": 1,
       "Image": "star",
       "Color": "#7FFFFF",
-      "Size": 0.85,
-      "Lifetime": 1
+      "Size": 0.85
     },
     {
       "Type": 1,
       "Image": "hotspot1",
       "Color": "#7FFFFF",
-      "Size": 1,
       "Lifetime": 1.25
     },
     {
@@ -37,7 +35,7 @@
       "Image": "wave",
       "Color": "#00000000",
       "Size": 0.5,
-      "Lifetime": 2
+      "Lifetime": 2.0
     },
     {
       "Type": 2,
@@ -53,7 +51,6 @@
       "Color": "#7FFFFF",
       "Quantity": 4,
       "Size": 0.7,
-      "Lifetime": 1.0,
       "ParticleSize": 4.5
     },
     {

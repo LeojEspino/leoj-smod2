@@ -4,10 +4,10 @@
   "Body": {
     "Size": 27.0,
     "Range": 27.0,
-    "Lifetime": 1,
+    "Lifetime": 1.0,
     "Color": "#7FFFFF",
-    "AiBulletBehavior": 1,
-    "EnergyCost": 25
+    "EnergyCost": 25.0,
+    "AiBulletBehavior": 1
   },
   "Triggers": [
     {
@@ -17,11 +17,10 @@
       "Color": "#00000000",
       "ColorMode": 1,
       "Quantity": 12,
-      "OffsetX": "RANDOM(2,5)",
-      "OffsetY": "RANDOM(2,5)",
-      "Rotation": "RANDOM(-180,180)",
       "Size": 1.0,
-      "Lifetime": 1.0
+      "Rotation": "RANDOM(-180,180)",
+      "OffsetX": "RANDOM(2,5)",
+      "OffsetY": "RANDOM(2,5)"
     },
     {
       "Condition": 1,
@@ -29,19 +28,17 @@
       "Ammunition": 207301,
       "Color": "#00000000",
       "Quantity": 8,
-      "OffsetX": 5,
-      "OffsetY": 5,
-      "Rotation": "i*(360/Quantity)",
       "Size": 0.8,
-      "Lifetime": 1.0
+      "Rotation": "i*(360/Quantity)",
+      "OffsetX": "5",
+      "OffsetY": "5"
     },
     {
       "Condition": 1,
       "EffectType": 4,
       "VisualEffect": 270000,
       "Color": "#00000000",
-      "Quantity": 1,
-      "Size": 1,
+      "Size": 1.0,
       "Lifetime": 0.75
     }
   ],

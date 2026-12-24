@@ -3,7 +3,6 @@
   "Id": 207404,
   "Body": {
     "Size": 7.5,
-    "Length": 0.0,
     "ParentVelocityEffect": 0.0,
     "Range": 42.0,
     "Lifetime": 1.15,
@@ -15,7 +14,5 @@
     "Type": 2,
     "StartingVelocityModifier": 0.1
   },
-  "ImpactType": 2,
-  "Effects": [
-  ]
+  "ImpactType": 2
 }

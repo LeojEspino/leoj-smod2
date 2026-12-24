@@ -4,7 +4,7 @@
   "DeviceClass": 2,
   "EnergyConsumption": 17.0,
   "PassiveEnergyConsumption": 17.0,
-  "Power": 1,
+  "Power": 1.0,
   "Size": 1.25,
   "Cooldown": 1.0,
   "ActivationType": 2,

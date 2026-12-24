@@ -34,15 +34,15 @@
   "ImpactType": 1,
   "Effects": [
     {
-      "Power": 15.0
+      "Power": 10.0
     },
     {
       "DamageType": 1,
-      "Power": 15.0
+      "Power": 10.0
     },
     {
       "DamageType": 2,
-      "Power": 15.0
+      "Power": 10.0
     }
   ]
 }

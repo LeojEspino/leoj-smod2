@@ -27,24 +27,22 @@
     },
     {
       "Condition": 8,
-      "Cooldown": 1.0,
       "EffectType": 1,
       "VisualEffect": 22,
       "Color": "#00000000",
       "Size": 1.0,
-      "Lifetime": 1.0
+      "Lifetime": 1.0,
+      "Cooldown": 1.0
     },
     {
       "Condition": 8,
-      "Cooldown": 1.0,
       "EffectType": 1,
       "VisualEffect": 300001,
       "Color": "#00000000",
       "Size": 1.0,
-      "Lifetime": 1.0
+      "Lifetime": 1.0,
+      "Cooldown": 1.0
     }
   ],
-  "ImpactType": 0,
-  "Effects": [
-  ]
+  "Effects": []
 }

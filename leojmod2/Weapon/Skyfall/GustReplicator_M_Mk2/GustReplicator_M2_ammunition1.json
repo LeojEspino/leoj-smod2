@@ -18,7 +18,7 @@
       "VisualEffect": 200700,
       "AudioClip": "hit_01",
       "Color": "#00000000",
-      "Size": 1,
+      "Size": 1.0,
       "Lifetime": 0.45,
       "OncePerCollision": true
     },
@@ -45,7 +45,7 @@
       "Power": 5.0
     },
     {
-      "Power": 3
+      "Power": 3.0
     }
   ]
 }

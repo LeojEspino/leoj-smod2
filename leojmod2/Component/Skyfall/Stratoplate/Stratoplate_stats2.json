@@ -4,9 +4,7 @@
   "Type": 1,
   "ArmorPoints": 1.11,
   "EnergyPoints": 3.33,
-  "Weight": 111,
+  "Weight": 111.0,
   "EnergyAbsorption": 2.222,
-  "KineticResistance": 0,
-  "EnergyResistance": 33.3,
-  "ThermalResistance": 0
+  "EnergyResistance": 33.3
 }

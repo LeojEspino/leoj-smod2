@@ -8,8 +8,6 @@
       "ColorMode": 1,
       "Color": "#7FFFFF",
       "Quantity": 2,
-      "Size": 1.0,
-      "Lifetime": 1.0,
       "ParticleSize": 7.5
     },
     {
@@ -17,7 +15,6 @@
       "Image": "laserthin.png",
       "ColorMode": 1,
       "Color": "#7FFFFF",
-      "Quantity": 1,
       "Size": 2.0,
       "Lifetime": 0.5,
       "ParticleSize": 9.5

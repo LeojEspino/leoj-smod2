@@ -2,9 +2,9 @@
   "ItemType": 11,
   "Id": 1000810,
   "ArmorPoints": -20.0,
-  "EnergyRechargeRate": -27.5,
   "EnergyPoints": -25.0,
-  "WeaponDamageModifier": 0.6,
+  "EnergyRechargeRate": -27.5,
   "EnginePower": 7.5,
-  "TurnRate": 7.5  
+  "TurnRate": 7.5,
+  "WeaponDamageModifier": 0.6
 }

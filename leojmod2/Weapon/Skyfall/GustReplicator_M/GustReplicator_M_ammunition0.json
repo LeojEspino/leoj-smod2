@@ -10,8 +10,8 @@
     "HitPoints": 100,
     "Color": "#7FFFFF",
     "BulletPrefab": 207100,
-    "AiBulletBehavior": 1,
-    "EnergyCost": 10
+    "EnergyCost": 10.0,
+    "AiBulletBehavior": 1
   },
   "Controller": {
     "Type": 1,

@@ -19,8 +19,8 @@
       "Color": "#00000000",
       "Quantity": 1,
       "Size": 7.5,
-      "Rotation": "RANDOM(-180,180)",
-      "PowerMultiplier": 25.0
+      "PowerMultiplier": 25.0,
+      "Rotation": "RANDOM(-180,180)"
     }
   ],
   "Effects": [
