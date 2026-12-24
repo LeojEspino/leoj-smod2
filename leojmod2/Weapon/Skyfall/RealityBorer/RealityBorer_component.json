@@ -22,6 +22,8 @@
       4,
       5
     ],
+    "NotForOrganicShips": true,
+    "MaxComponentAmount": 1,
     "ComponentGroupTag": 207400
   },
   "PossibleModifications": [

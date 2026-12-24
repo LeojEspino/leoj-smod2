@@ -18,6 +18,7 @@
     {
       "Condition": 6,
       "EffectType": 2,
+      "AudioClip": "mote_attractor_impact_heavy_01",
       "Ammunition": 300000,
       "Color": "#00000000",
       "ColorMode": 1,
@@ -43,6 +44,5 @@
       "Lifetime": 1.0,
       "Cooldown": 1.0
     }
-  ],
-  "Effects": []
+  ]
 }

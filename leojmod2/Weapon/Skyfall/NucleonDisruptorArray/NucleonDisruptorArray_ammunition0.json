@@ -1,0 +1,45 @@
+{
+  "ItemType": 25,
+  "Id": 207600,
+  "Body": {
+    "Size": 1.0,
+    "Velocity": 1.0,
+    "Range": 30.0,
+    "Lifetime": 0.001,
+    "Color": "#B7FEFE",
+    "EnergyCost": 3.0,
+    "AiBulletBehavior": 2
+  },
+  "Triggers": [
+    {
+      "Condition": 1,
+      "EffectType": 2,
+      "Ammunition": 207602,
+      "Color": "#00000000",
+      "Quantity": 1,
+      "Size": 1.0,
+      "PowerMultiplier": 1.0,
+      "OffsetX": "-0.1",
+      "OffsetY": "-0.2"
+    },
+    {
+      "Condition": 1,
+      "EffectType": 2,
+      "Ammunition": 207602,
+      "Color": "#00000000",
+      "Quantity": 1,
+      "Size": 1.0,
+      "PowerMultiplier": 1.0,
+      "OffsetX": "-0.1",
+      "OffsetY": "0.2"
+    },
+    {
+      "Condition": 1,
+      "EffectType": 2,
+      "Ammunition": 207602,
+      "Color": "#00000000",
+      "Size": 1.0,
+      "PowerMultiplier": 1.0
+    }
+  ]
+}

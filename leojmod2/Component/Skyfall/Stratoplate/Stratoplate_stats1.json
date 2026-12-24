@@ -5,6 +5,6 @@
   "ArmorPoints": 1.25,
   "EnergyPoints": 3.75,
   "Weight": 125.0,
-  "EnergyAbsorption": 2.0,
-  "EnergyResistance": 37.5
+  "EnergyAbsorption": 40.0,
+  "EnergyResistance": 40.0
 }

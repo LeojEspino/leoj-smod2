@@ -105,8 +105,8 @@
     "HeatResistance": 0.75,
     "ShipWeightBonus": -0.3,
     "EquipmentWeightBonus": -0.3,
-    "VelocityBonus": 0.2,
-    "TurnRateBonus": 0.2,
+    "VelocityBonus": 0.4,
+    "TurnRateBonus": 0.4,
     "ArmorBonus": -0.1,
     "EnergyBonus": 0.4
   },

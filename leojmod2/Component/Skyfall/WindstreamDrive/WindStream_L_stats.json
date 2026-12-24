@@ -4,6 +4,6 @@
   "ArmorPoints": -25.0,
   "EnergyRechargeRate": -30.0,
   "Weight": -125.0,
-  "EnginePower": 16.25,
-  "TurnRate": 16.25
+  "EnginePower": 24.0,
+  "TurnRate": 24.0
 }

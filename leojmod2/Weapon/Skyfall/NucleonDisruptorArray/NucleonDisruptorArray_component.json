@@ -1,0 +1,18 @@
+{
+  "ItemType": 1,
+  "Id": 207600,
+  "Name": "Nucleon Disruptor Array",
+  "Description": "<i>\"The implications that the weapon can and * needs*  to suppress nuclear fission terrifies me, lest it causes nuclear explosions in a single shot.\"</i>",
+  "DisplayCategory": 1,
+  "Availability": 2,
+  "ComponentStatsId": 1,
+  "Faction": 30000,
+  "Level": 370,
+  "Icon": "gun14.png",
+  "Color": "#7FFFFF",
+  "Layout": "110110110",
+  "CellType": "4",
+  "WeaponId": 207600,
+  "AmmunitionId": 207600,
+  "WeaponSlotType": "L"
+}
