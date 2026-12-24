@@ -1,0 +1,23 @@
+{
+  "ItemType": 1,
+  "Id": 207200,
+  "Name": "\"Gust\" Attack Drone Replicator M2",
+  "Description": "<i>\"These ones seem noticeably more purple. Much faster and more armed too, but rather fragile. Interesting.\"</i>",
+  "DisplayCategory": 1,
+  "Availability": 3,
+  "ComponentStatsId": 1,
+  "Faction": 30000,
+  "Level": 350,
+  "Icon": "missile05.png",
+  "Color": "#C08DFF",
+  "Layout": "111111111",
+  "CellType": "4",
+  "WeaponId": 207200,
+  "AmmunitionId": 207200,
+  "WeaponSlotType": "S",
+  "PossibleModifications": [
+    16,
+    5,
+    7
+  ]
+}

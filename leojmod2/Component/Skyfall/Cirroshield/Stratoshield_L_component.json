@@ -1,0 +1,23 @@
+{
+  "ItemType": 1,
+  "Id": 1000801,
+  "Name": "\"Altostratus\" Heavy Shield Projector",
+  "Description": "<i>\"Oh jesus, this thing is invincible to ABSOLUTELY anything! This is gonna be a great defensive module! I don't think I'll even need to do damage control now!\"\n\"OI! DAMAGE CONTROL! WHERE DID ALL OUR POWER RESERVES GO!?\"\n\"Oh. We're dead to the tech guy.\"</i>",
+  "DisplayCategory": 2,
+  "Availability": 1,
+  "ComponentStatsId": 1000800,
+  "Faction": 30000,
+  "Level": 400,
+  "Icon": "cirroshield.png",
+  "Layout": "111111",
+  "CellType": "2",
+  "DeviceId": 101,
+  "Restrictions": {
+    "ComponentGroupTag": 7
+  },
+  "PossibleModifications": [
+    15,
+    1,
+    2
+  ]
+}

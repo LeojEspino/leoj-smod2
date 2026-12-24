@@ -1,0 +1,32 @@
+{
+  "ItemType": 25,
+  "Id": 207401,
+  "Body": {
+    "Size": 1.0,
+    "Length": 1.0,
+    "Velocity": 1.0,
+    "AttachedToParent": true,
+    "Range": 1.0,
+    "Lifetime": 1.0,
+    "BulletPrefab": 4,
+    "FriendlyFire": true
+  },
+  "Triggers": [
+    {
+      "Condition": 1,
+      "EffectType": 2,
+      "Ammunition": 300001,
+      "Color": "#00000000",
+      "Quantity": 1,
+      "Size": 7.5,
+      "Rotation": "RANDOM(-180,180)",
+      "PowerMultiplier": 25.0
+    }
+  ],
+  "Effects": [
+    {
+      "Type": 10,
+      "Power": 50.0
+    }
+  ]
+}

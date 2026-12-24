@@ -1,0 +1,19 @@
+{
+  "ItemType": 1,
+  "Id": 1000812,
+  "Name": "AI Circuit \"Support Mode\"",
+  "Description": "<i>\"A chock full of repair nanites, extra bulk, advanevd energy generation protocols, and.... redundant drone support packages? I don't know why they're there. That's weird. They didn't even have proper drones beyond  simple combat swarmers that can't utilize specialized drone support systems.\"</i>\n\nIncreases repair speed, armor, EN generation, and drone stats. Reduces damage, thrust power, and range.",
+  "DisplayCategory": 6,
+  "Availability": 2,
+  "ComponentStatsId": 1000812,
+  "Faction": 30000,
+  "Level": 380,
+  "Icon": "chip_support.png",
+  "Layout": "1111",
+  "CellType": "2",
+  "Restrictions": {
+    "ComponentGroupTag": 810
+  },
+  "PossibleModifications": [
+  ]
+}

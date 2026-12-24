@@ -1,0 +1,18 @@
+{
+  "ItemType": 1,
+  "Id": 1000705,
+  "Name": "Heavy Stratacore Cell",
+  "Description": "MAINTENANCE LOG\n\n<i>\"Hey, can someone get the captain to switch power sources? Working around this thing makes me incredibly dizzy, and some weird stuff happens around it. Space and time bending? Or is it our hallucinations from our sleepless maintenance shifts?\"</i>",
+  "DisplayCategory": 3,
+  "Availability": 1,
+  "ComponentStatsId": 1000705,
+  "Faction": 30000,
+  "Level": 360,
+  "Icon": "stratacore_l.png",
+  "Layout": "111111111",
+  "CellType": "2",
+  "PossibleModifications": [
+    12,
+    1
+  ]
+}

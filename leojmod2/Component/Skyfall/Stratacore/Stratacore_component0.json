@@ -1,0 +1,18 @@
+{
+  "ItemType": 1,
+  "Id": 1000703,
+  "Name": "Light Stratacore Cell",
+  "Description": "<i>\"Thing appears to make energy from empty vacuum, i don't even know how it does. Every time we try to dismantle a sample, the damn thing suddenly stops working some way or another.\"</i>",
+  "DisplayCategory": 3,
+  "Availability": 1,
+  "ComponentStatsId": 1000703,
+  "Faction": 30000,
+  "Level": 325,
+  "Icon": "stratacore_s.png",
+  "Layout": "1",
+  "CellType": "2",
+  "PossibleModifications": [
+    12,
+    1
+  ]
+}

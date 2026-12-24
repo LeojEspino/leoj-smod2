@@ -7,10 +7,11 @@
     "Range": 100.0,
     "Lifetime": 30.0,
     "Weight": 0.5,
-    "HitPoints": 115,
+    "HitPoints": 100,
     "Color": "#7FFFFF",
     "BulletPrefab": 207100,
-    "AiBulletBehavior": 1
+    "AiBulletBehavior": 1,
+    "EnergyCost": 10
   },
   "Controller": {
     "Type": 1,

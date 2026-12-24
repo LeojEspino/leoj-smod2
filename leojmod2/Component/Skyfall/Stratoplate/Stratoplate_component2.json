@@ -1,0 +1,20 @@
+{
+  "ItemType": 1,
+  "ItemType": 1,
+  "Id": 1000702,
+  "Name": "Heavy Stratoplate Nanocomposite",
+  "Description": "<i>\"This thing is freaking invincible to any energy based weapons. Hell, thermals and kinetics can damage it, but those? Not even a nanoscratch.\"</i>",
+  "DisplayCategory": 2,
+  "Availability": 1,
+  "ComponentStatsId": 1000702,
+  "Faction": 30000,
+  "Level": 325,
+  "Icon": "stratoplate_nanocomposite_l.png",
+  "Layout": "111111111",
+  "CellType": "\u0000",
+  "PossibleModifications": [
+    3,
+    12,
+    1
+  ]
+}

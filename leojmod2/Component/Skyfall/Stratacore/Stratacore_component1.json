@@ -1,0 +1,18 @@
+{
+  "ItemType": 1,
+  "Id": 1000704,
+  "Name": "Stratacore Cell",
+  "Description": "<i>\"It's quite a powerful reactor for it's size, and even fulfills the role of energy storage, i guess. But for us gunnery crew, these things are disruptive to our weapons power grid!\"</i>",
+  "DisplayCategory": 3,
+  "Availability": 1,
+  "ComponentStatsId": 1000704,
+  "Faction": 30000,
+  "Level": 340,
+  "Icon": "stratacore_m.png",
+  "Layout": "1111",
+  "CellType": "2",
+  "PossibleModifications": [
+    12,
+    1
+  ]
+}

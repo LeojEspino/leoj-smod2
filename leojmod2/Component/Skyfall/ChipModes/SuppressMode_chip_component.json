@@ -1,0 +1,19 @@
+{
+  "ItemType": 1,
+  "Id": 1000811,
+  "Name": "AI Circuit \"Suppression Mode\"",
+  "Description": "<i>\"Seems to be a guidance system for long-range combat suppression.\"</i>\n\nIncreases turn rate, range, and EN capacity. Reduces damage and thrust power.",
+  "DisplayCategory": 6,
+  "Availability": 2,
+  "ComponentStatsId": 1000811,
+  "Faction": 30000,
+  "Level": 380,
+  "Icon": "chip_suppression.png",
+  "Layout": "1111",
+  "CellType": "2",
+  "Restrictions": {
+    "ComponentGroupTag": 810
+  },
+  "PossibleModifications": [
+  ]
+}

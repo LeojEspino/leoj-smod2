@@ -1,0 +1,33 @@
+{
+  "ItemType": 1,
+  "Id": 207400,
+  "Name": "Temporal Reality Borer",
+  "Description": "<i>\"What the actual hell is THIS!? How does it even breach spacetime itself just to get another damn point!? God damm, the resulting instability from moving turns it into a actual f##king weapon!\"</i>",
+  "DisplayCategory": 1,
+  "Availability": 3,
+  "ComponentStatsId": 207400,
+  "Faction": 30000,
+  "Level": 400,
+  "Icon": "eldritch_cannon.png",
+  "Color": "#7FC9FF",
+  "Layout": "0111011101110111",
+  "CellType": "4",
+  "WeaponId": 207400,
+  "AmmunitionId": 207400,
+  "WeaponSlotType": "S",
+  "Restrictions": {
+    "ShipSizes": [
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "PossibleModifications": [
+    16,
+    5,
+    2,
+    1,
+    66
+  ]
+}

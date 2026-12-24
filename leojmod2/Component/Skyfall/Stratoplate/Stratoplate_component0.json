@@ -1,0 +1,19 @@
+{
+  "ItemType": 1,
+  "Id": 1000700,
+  "Name": "Light Stratoplate Nanocomposite",
+  "Description": "<i>\"Well god damn, these nanolattices are unbelievably rigid! Cant cut off a part of them to get a proper sample beyond this block of armor...\"</i>",
+  "DisplayCategory": 2,
+  "Availability": 1,
+  "ComponentStatsId": 1000700,
+  "Faction": 30000,
+  "Level": 325,
+  "Icon": "stratoplate_nanocomposite_s.png",
+  "Layout": "1",
+  "CellType": "1",
+  "PossibleModifications": [
+    3,
+    12,
+    1
+  ]
+}

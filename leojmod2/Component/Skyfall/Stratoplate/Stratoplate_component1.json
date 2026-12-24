@@ -1,0 +1,19 @@
+{
+  "ItemType": 1,
+  "Id": 1000701,
+  "Name": "Stratoplate Nanocomposite",
+  "Description": "<i>\"Engineer here, didn't think these things could also conduct and store energy, much less an amount nearly equal to standard fuel cells. Maybe the material itself can store energy? Some hidden microcells? I don't know. It's too complex for any of the research teams to figure out.\"</i>",
+  "DisplayCategory": 2,
+  "Availability": 1,
+  "ComponentStatsId": 1000701,
+  "Faction": 30000,
+  "Level": 325,
+  "Icon": "stratoplate_nanocomposite_m.png",
+  "Layout": "1111",
+  "CellType": "\u0000",
+  "PossibleModifications": [
+    3,
+    12,
+    1
+  ]
+}

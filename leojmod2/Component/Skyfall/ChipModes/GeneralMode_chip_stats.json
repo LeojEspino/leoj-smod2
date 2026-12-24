@@ -1,0 +1,11 @@
+{
+  "ItemType": 11,
+  "Id": 1000813,
+  "EnergyRechargeRate": 18,
+  "EnergyPoints": 50.0,
+  "WeaponDamageModifier": 0.22,
+  "WeaponRangeModifier": 0.3,
+  "WeaponFireRateModifier": 0.22,
+  "EnginePower": 5,
+  "TurnRate": 5
+}

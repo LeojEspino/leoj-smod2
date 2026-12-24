@@ -1,0 +1,18 @@
+{
+  "ItemType": 1,
+  "Id": 1000707,
+  "Name": "Large Windstream Drive",
+  "Description": "<i>\"It's ability to ride ambient waves is incredible. Haven't seen much like it. Don't know how it works for sure.\"</i>",
+  "DisplayCategory": 4,
+  "Availability": 1,
+  "ComponentStatsId": 1000707,
+  "Faction": 1000707,
+  "Level": 350,
+  "Icon": "windstream_drive.png",
+  "Layout": "111111111",
+  "CellType": "5",
+  "PossibleModifications": [
+    2,
+    11
+  ]
+}

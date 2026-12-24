@@ -8,5 +8,5 @@
   "ShotEffectPrefab": "FlashAdditive",
   "VisualEffect": 207000,
   "EffectSize": 3.0,
-  "ControlButtonIcon": "controls_shot"
+  "ControlButtonIcon": "controls_drone_launch.png"
 }

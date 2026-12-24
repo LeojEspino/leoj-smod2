@@ -1,0 +1,19 @@
+{
+  "ItemType": 1,
+  "Id": 1000813,
+  "Name": "AI Circuit \"General Systems\"",
+  "Description": "<i>\"Can't pry into this combat intelligence, thing got godlike security measures and firewalls shoved into it. Im scared that it might even be half-sentient.\"</i>\n\nIncreases general stats generously.",
+  "DisplayCategory": 6,
+  "Availability": 2,
+  "ComponentStatsId": 1000813,
+  "Faction": 30000,
+  "Level": 380,
+  "Icon": "chip_general.png",
+  "Layout": "1111",
+  "CellType": "2",
+  "Restrictions": {
+    "ComponentGroupTag": 810
+  },
+  "PossibleModifications": [
+  ]
+}

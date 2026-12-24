@@ -1,0 +1,23 @@
+{
+  "ItemType": 1,
+  "Id": 207300,
+  "Name": "\"Cyclone\" EM Pulse Projector",
+  "Description": "<i>\"Some sort of exotic particle spray, can't find out what it exactly is, blasting waves of ionized elementary particles that fry electronics. Thing even creates energy balls out of nothing that are somehow attracted to ships.\"\n\n\"It's a absolute anomaly, and probably a danger to everyone because of it's effects too, but i know the Captain will be real damn excited about this.\"</i>",
+  "DisplayCategory": 1,
+  "Availability": 3,
+  "ComponentStatsId": 1,
+  "Faction": 30000,
+  "Level": 360,
+  "Icon": "doom11.png",
+  "Color": "#7FC9FF",
+  "Layout": "111111111",
+  "CellType": "4",
+  "WeaponId": 207300,
+  "AmmunitionId": 207300,
+  "WeaponSlotType": "S",
+  "PossibleModifications": [
+    16,
+    5,
+    7
+  ]
+}

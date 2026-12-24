@@ -1,0 +1,48 @@
+{
+  "ItemType": 25,
+  "Id": 207403,
+  "Body": {
+    "Size": 1.0,
+    "Lifetime": 0.5,
+    "BulletPrefab": 20024
+  },
+  "Controller": {
+    "Type": 3,
+    "StartingVelocityModifier": 0.1,
+    "Rotation": "RANDOM(-1,1) * 6",
+    "Size": "24-t*60",
+    "Length": "0"
+  },
+  "Triggers": [
+    {
+      "Condition": 1,
+      "EffectType": 4,
+      "VisualEffect": 2004,
+      "ColorMode": 1,
+      "Size": 24.0,
+      "Lifetime": 0.1
+    },
+    {
+      "Condition": 1,
+      "EffectType": 4,
+      "VisualEffect": 1,
+      "ColorMode": 1,
+      "Size": 4.0,
+      "Lifetime": 0.1
+    }
+  ],
+  "ImpactType": 1,
+  "Effects": [
+    {
+      "Power": 15.0
+    },
+    {
+      "DamageType": 1,
+      "Power": 15.0
+    },
+    {
+      "DamageType": 2,
+      "Power": 15.0
+    }
+  ]
+}

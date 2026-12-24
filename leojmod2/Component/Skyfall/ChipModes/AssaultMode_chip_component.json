@@ -1,0 +1,19 @@
+{
+  "ItemType": 1,
+  "Id": 1000810,
+  "Name": "AI Circuit \"Assault Mode\"",
+  "Description": "<i>\"Well, did it do anything?\"\n\"...It just manually rewired all power and diverted them into weapons and engines.\"\n\"Oh.\"</i>\n\nIncreases engine power and damage. Reduces health, EN generation, and EN capacity.",
+  "DisplayCategory": 6,
+  "Availability": 2,
+  "ComponentStatsId": 1000810,
+  "Faction": 30000,
+  "Level": 380,
+  "Icon": "chip_assault.png",
+  "Layout": "1111",
+  "CellType": "2",
+  "Restrictions": {
+    "ComponentGroupTag": 810
+  },
+  "PossibleModifications": [
+  ]
+}

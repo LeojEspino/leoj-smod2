@@ -1,0 +1,12 @@
+{
+  "ItemType": 11,
+  "Id": 1000700,
+  "Type": 1,
+  "ArmorPoints": 1,
+  "EnergyPoints": 3,
+  "Weight": 100.0,
+  "EnergyAbsorption": 2.0,
+  "KineticResistance": 0,
+  "EnergyResistance": 30.0,
+  "ThermalResistance": 0
+}

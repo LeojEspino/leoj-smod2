@@ -2,6 +2,7 @@
   "ItemType": 1,
   "Id": 207100,
   "Name": "\"Gust\" Attack Drone Replicator",
+  "Description": "<i>\"...I find it insane that these vessels can create attack drones endlessly from thin air. Where do they even get the material?\"</i>",
   "DisplayCategory": 1,
   "Availability": 3,
   "ComponentStatsId": 1,

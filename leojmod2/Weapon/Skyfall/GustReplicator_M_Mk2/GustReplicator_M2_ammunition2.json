@@ -1,0 +1,48 @@
+{
+  "ItemType": 25,
+  "Id": 207202,
+  "Body": {
+    "Size": 0.5,
+    "Velocity": 20.0,
+    "Range": 40.0,
+    "Weight": 0.2,
+    "Color": "#C08DFF",
+    "BulletPrefab": 3
+  },
+  "Controller": {
+    "Type": 1,
+    "StartingVelocityModifier": 0.01
+  },
+  "Triggers": [
+    {
+      "Condition": 3,
+      "EffectType": 2,
+      "Ammunition": 300000,
+      "Color": "#00000000",
+      "Quantity": 1,
+      "Size": 1.35,
+      "PowerMultiplier": 7.0
+    },
+    {
+      "Condition": 1,
+      "EffectType": 1,
+      "VisualEffect": 22,
+      "Color": "#00000000",
+      "Size": 0.65,
+      "Lifetime": 1.0
+    },
+    {
+      "Condition": 1,
+      "EffectType": 4,
+      "VisualEffect": 200700,
+      "Color": "#00000000",
+      "Size": 0.65,
+      "Lifetime": 0.25
+    }
+  ],
+  "Effects": [
+    {
+      "DamageType": 1
+    }
+  ]
+}

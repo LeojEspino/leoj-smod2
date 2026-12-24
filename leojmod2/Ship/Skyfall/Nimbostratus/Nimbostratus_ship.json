@@ -86,17 +86,16 @@
     },
     {
       "Position": {
+        "x": -0.3
+      }
+    },
+    {
+      "Position": {
         "x": -0.25,
         "y": -0.3
       },
       "Rotation": -45.0,
       "WeaponClass": "MST"
-    },
-    {
-      "Position": {
-        "x": -0.3
-      },
-      "WeaponClass": "B"
     }
   ],
   "Features": {

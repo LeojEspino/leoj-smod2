@@ -1,0 +1,70 @@
+{
+  "ItemType": 26,
+  "Id": 270000,
+  "Elements": [
+    {
+      "Type": 1,
+      "Image": "13explosion.png",
+      "ColorMode": 2,
+      "Size": 0.1,
+      "GrowthRate": 20.0,
+      "Lifetime": 1.75
+    },
+    {
+      "Type": 1,
+      "Image": "31explosion.png",
+      "ColorMode": 2,
+      "Size": 0.1,
+      "GrowthRate": 15.0,
+      "Lifetime": 2
+    },
+    {
+      "Type": 1,
+      "Image": "star",
+      "Color": "#7FFFFF",
+      "Size": 0.85,
+      "Lifetime": 1
+    },
+    {
+      "Type": 1,
+      "Image": "hotspot1",
+      "Color": "#7FFFFF",
+      "Size": 1,
+      "Lifetime": 1.25
+    },
+    {
+      "Type": 2,
+      "Image": "wave",
+      "Color": "#00000000",
+      "Size": 0.5,
+      "Lifetime": 2
+    },
+    {
+      "Type": 2,
+      "Image": "wave",
+      "Color": "#00000000",
+      "Size": 1.5,
+      "Lifetime": 2.5
+    },
+    {
+      "Type": 8,
+      "Image": "laserthin.png",
+      "ColorMode": 1,
+      "Color": "#7FFFFF",
+      "Quantity": 4,
+      "Size": 0.7,
+      "Lifetime": 1.0,
+      "ParticleSize": 4.5
+    },
+    {
+      "Type": 8,
+      "Image": "laserthin.png",
+      "ColorMode": 1,
+      "Color": "#7FFFFF",
+      "Quantity": 2,
+      "Size": 1.4,
+      "Lifetime": 0.5,
+      "ParticleSize": 6.5
+    }
+  ]
+}

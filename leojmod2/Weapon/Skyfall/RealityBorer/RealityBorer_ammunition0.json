@@ -1,0 +1,42 @@
+{
+  "ItemType": 25,
+  "Id": 207400,
+  "Body": {
+    "Size": 1.0,
+    "Length": 1.0,
+    "Velocity": 1.0,
+    "ParentVelocityEffect": 0.0,
+    "AttachedToParent": true,
+    "Range": 45.0,
+    "Lifetime": 1E-05,
+    "Color": "#7FC9FF",
+    "BulletPrefab": 4,
+    "EnergyCost": 10.0,
+    "FriendlyFire": true
+  },
+  "Triggers": [
+    {
+      "Condition": 1,
+      "EffectType": 2,
+      "AudioClip": "loboutis_3_1-3",
+      "Ammunition": 207401,
+      "Color": "#00000000",
+      "Rotation": "0"
+    },
+    {
+      "Condition": 1,
+      "EffectType": 2,
+      "AudioClip": "loboutis_3_1-3",
+      "Ammunition": 207404,
+      "Color": "#00000000",
+      "Rotation": "0"
+    },
+    {
+      "Condition": 1,
+      "EffectType": 2,
+      "Ammunition": 207402,
+      "Color": "#00000000",
+      "Rotation": "0"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "ItemType": 11,
+  "Id": 1000703,
+  "EnergyRechargeRate": 3.0,
+  "EnergyPoints": 4.0,
+  "WeaponEnergyCostModifier": 0.02,
+  "Weight": 60
+}

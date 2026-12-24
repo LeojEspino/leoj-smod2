@@ -1,0 +1,15 @@
+{
+  "ItemType": 11,
+  "Id": 1000812,
+  "ArmorPoints": 70.0,
+  "ArmorRepairRate": 5,
+  "EnergyRechargeRate": 50.0,
+  "WeaponDamageModifier": -0.15,
+  "WeaponRangeModifier": -0.18,
+  "EnginePower": -3,
+  "TurnRate": -3,
+  "DroneDamageModifier": 0.15,
+  "DroneDefenseModifier": 0.15,
+  "DroneRangeModifier": 0.15,
+  "DroneBuildTimeModifier": 0.05
+}

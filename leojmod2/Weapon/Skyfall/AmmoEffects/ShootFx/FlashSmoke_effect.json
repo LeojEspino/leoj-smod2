@@ -24,7 +24,7 @@
       "Color": "#7FFFFF",
       "Quantity": 5,
       "Size": 3.0,
-      "Lifetime": 0.0,
+      "Lifetime": 0.5,
       "ParticleSize": 1.5
     }
   ]
