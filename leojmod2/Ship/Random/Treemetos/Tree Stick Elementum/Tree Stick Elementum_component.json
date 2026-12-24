@@ -5,6 +5,7 @@
   "DisplayCategory": 1,
   "Availability": 2,
   "ComponentStatsId": 1,
+  "Faction": 10001,
   "Icon": "gun12.png",
   "Color": "#4CFF00",
   "Layout": "0110011001100110",

@@ -3,9 +3,9 @@
   "Id": 10209,
   "Body": {
     "Size": 1.0,
-    "Range": 5.0,
     "Velocity": 5.0,
-    "ParentVelocityEffect": 0.0
+    "ParentVelocityEffect": 0.0,
+    "Range": 5.0
   },
   "Controller": {
     "StartingVelocityModifier": 0.1

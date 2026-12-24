@@ -14,9 +14,9 @@
     {
       "Type": 1,
       "Image": "star_07.png",
-      "Size": 0.16,
       "ColorMode": 1,
       "Color": "#8FFFFFFF",
+      "Size": 0.16,
       "GrowthRate": 5.0,
       "TurnRate": -50.0
     },

@@ -1,0 +1,109 @@
+{
+  "ItemType": 15,
+  "Id": 70000,
+  "Name": "Christmas Repairs",
+  "QuestType": 2,
+  "StartCondition": 1,
+  "Weight": 0.01,
+  "Level": 200,
+  "Nodes": [
+    {
+      "Id": 1,
+      "Type": 10,
+      "Message": "We head to the location, with lots of dead branches and leaves all over the place.",
+      "Actions": [
+        {
+          "TargetNode": 8,
+          "ButtonText": "Continue"
+        }
+      ]
+    },
+    {
+      "Id": 8,
+      "Type": 10,
+      "Message": "Help me... please help...",
+      "Character": 70000,
+      "Actions": [
+        {
+          "TargetNode": 9,
+          "ButtonText": "Continue"
+        },
+        {
+          "TargetNode": 7,
+          "ButtonText": "Ignore"
+        }
+      ]
+    },
+    {
+      "Id": 9,
+      "Type": 10,
+      "Message": "Thank you so much for the help... my ship is heavily damaged and i can't use it anymore... will you please repair it?",
+      "Loot": 18,
+      "Character": 70000,
+      "Actions": [
+        {
+          "TargetNode": 2,
+          "ButtonText": "Yes"
+        },
+        {
+          "TargetNode": 7,
+          "ButtonText": "No"
+        }
+      ]
+    },
+    {
+      "Id": 2,
+      "Type": 17,
+      "Transitions": [
+        {
+          "TargetNode": 3,
+          "Requirement": {
+            "Type": 2,
+            "Requirements": [
+              {
+                "Type": 27,
+                "ItemId": 18
+              },
+              {
+                "Type": 30
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "Id": 3,
+      "Type": 36,
+      "DefaultTransition": 4,
+      "Loot": 18
+    },
+    {
+      "Id": 4,
+      "Type": 10,
+      "Message": "Thank you so much for your help! i am forever in debt! you can take this as a gift for helping one of Santa's elves. Merry Christmas!",
+      "Loot": 70000,
+      "Character": 70000,
+      "Actions": [
+        {
+          "TargetNode": 5,
+          "ButtonText": "Continue"
+        }
+      ]
+    },
+    {
+      "Id": 5,
+      "Type": 35,
+      "DefaultTransition": 6,
+      "Loot": 70000
+    },
+    {
+      "Id": 6,
+      "Type": 40
+    },
+    {
+      "Id": 7,
+      "Type": 41
+    }
+  ]
+}

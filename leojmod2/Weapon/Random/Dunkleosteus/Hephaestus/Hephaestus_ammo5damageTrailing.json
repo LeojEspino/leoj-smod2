@@ -3,8 +3,8 @@
   "Id": 10205,
   "Body": {
     "Size": 4.0,
-    "Lifetime": 1.0,
-    "ParentVelocityEffect": 0.0
+    "ParentVelocityEffect": 0.0,
+    "Lifetime": 1.0
   },
   "Controller": {
     "StartingVelocityModifier": 0.1

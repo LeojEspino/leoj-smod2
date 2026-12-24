@@ -6,12 +6,12 @@
     "AttachedToParent": true,
     "Range": 0.3,
     "Lifetime": 1.0,
-    "BulletPrefab": 5000,
-    "Color": "#FFD230"
+    "Color": "#FFD230",
+    "BulletPrefab": 5000
   },
   "Controller": {
     "Type": 2,
-    "StartingVelocityModifier": 0.0
+    "StartingVelocityModifier": 0.1
   },
   "Triggers": [
     {

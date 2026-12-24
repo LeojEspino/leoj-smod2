@@ -3,14 +3,14 @@
   "Id": 10208,
   "Body": {
     "Size": 0.01,
-    "Range": 0.3,
     "AttachedToParent": true,
+    "Range": 0.3,
     "Lifetime": 2.0,
     "Color": "#FFD230"
   },
   "Controller": {
     "Type": 3,
-    "StartingVelocityModifier": 0.0,
+    "StartingVelocityModifier": 0.1,
     "X": "IF(t<1.6, 4000, 0)"
   },
   "Triggers": [
@@ -19,8 +19,8 @@
       "EffectType": 2,
       "Ammunition": 10209,
       "Quantity": 3,
-      "RandomFactor": 1.0,
       "Cooldown": 0.05,
+      "RandomFactor": 1.0,
       "Rotation": "RANDOM(-14,14)"
     }
   ],

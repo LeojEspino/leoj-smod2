@@ -3,9 +3,9 @@
   "Id": 10206,
   "Body": {
     "Size": 0.8,
-    "Range": 8.0,
-    "ParentVelocityEffect": 0.0,
     "Velocity": 10.0,
+    "ParentVelocityEffect": 0.0,
+    "Range": 8.0,
     "Color": "#FFD230"
   },
   "Controller": {
@@ -16,14 +16,13 @@
       "Condition": 8,
       "EffectType": 2,
       "Ammunition": 10205,
-      "Size": 0.4,
-      "PowerMultiplier": 0.01,
       "Quantity": 1,
+      "Size": 0.4,
       "Cooldown": 0.1,
-      "OffsetX": 2.0
+      "PowerMultiplier": 0.01,
+      "OffsetX": "2.0"
     }
   ],
   "ImpactType": 1,
-  "Effects": [
-  ]
+  "Effects": []
 }

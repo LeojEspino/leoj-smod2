@@ -3,14 +3,14 @@
   "Id": 10200,
   "Body": {
     "Size": 0.01,
+    "Velocity": 15.0,
     "AttachedToParent": true,
     "Range": 50.0,
-    "Velocity": 15.0,
     "Lifetime": 2.0,
     "Color": "#FFA04D"
   },
   "Controller": {
-    "StartingVelocityModifier": 0.0
+    "StartingVelocityModifier": 0.1
   },
   "Triggers": [
     {

@@ -3,10 +3,10 @@
   "Id": 10202,
   "Body": {
     "Size": 5.0,
-    "Range": 50.0,
     "Velocity": 15.0,
-    "BulletPrefab": 10200,
-    "Color": "#FFD230"
+    "Range": 50.0,
+    "Color": "#FFD230",
+    "BulletPrefab": 10200
   },
   "Controller": {
     "StartingVelocityModifier": 0.1
@@ -16,8 +16,8 @@
       "SyncLifetimeWithBullet": true,
       "Condition": 1,
       "EffectType": 1,
-      "AudioClip": "shot_07",
       "VisualEffect": 10201,
+      "AudioClip": "shot_07",
       "Size": 0.5
     },
     {
