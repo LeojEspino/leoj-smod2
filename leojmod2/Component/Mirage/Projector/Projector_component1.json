@@ -1,0 +1,15 @@
+{
+  "ItemType": 1,
+  "Id": 1000409,
+  "Name": "Projector 1",
+  "DisplayCategory": 5,
+  "Availability": 2,
+  "ComponentStatsId": 1000409,
+  "Faction": 20004,
+  "Level": 100,
+  "Icon": "largeprojector.png",
+  "Layout": "111111111",
+  "CellType": "2",
+  "DroneBayId": 100409,
+  "DroneId": 1000146
+}

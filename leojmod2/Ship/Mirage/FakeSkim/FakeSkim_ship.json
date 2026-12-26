@@ -1,0 +1,40 @@
+{
+  "ItemType": 6,
+  "Id": 1000146,
+  "VisualEffects": {
+    "LeaveWreck": 2,
+    "CustomExplosionEffect": 10003,
+    "CustomExplosionSound": "temporal_shell_deactivate"
+  },
+  "ShipType": 1,
+  "SizeClass": 3,
+  "Name": "Skim",
+  "Faction": 20004,
+  "IconImage": "skimicon.png",
+  "IconScale": 1.0,
+  "ModelImage": "fakeskim.png",
+  "ModelScale": 2.0,
+  "EngineColor": "#40FF7A7A",
+  "Engines": [
+    {
+      "Position": {
+        "x": -0.9,
+        "y": -0.3
+      },
+      "Size": 0.375
+    },
+    {
+      "Position": {
+        "x": -0.9,
+        "y": 0.3
+      },
+      "Size": 0.375
+    }
+  ],
+  "Layout": "0000001100000000000111100000000331331330000003333333300000033322333000001133223311000011333333110000113233231100331132332311333311323323113333133233233133011332222331100115552255511000155500555100",
+  "Features": {
+    "ShipWeightBonus": -0.5,
+    "EquipmentWeightBonus": -0.5
+  },
+  "BuiltinDevices": []
+}

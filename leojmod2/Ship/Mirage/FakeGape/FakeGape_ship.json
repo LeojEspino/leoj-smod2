@@ -1,0 +1,32 @@
+{
+  "ItemType": 6,
+  "Id": 1000145,
+  "VisualEffects": {
+    "LeaveWreck": 2,
+    "CustomExplosionEffect": 10003,
+    "CustomExplosionSound": "temporal_shell_deactivate"
+  },
+  "ShipType": 1,
+  "SizeClass": 1,
+  "Name": "Gape",
+  "Faction": 20004,
+  "IconImage": "gapeicon.png",
+  "IconScale": 1.0,
+  "ModelImage": "fakegape.png",
+  "ModelScale": 1.3,
+  "EngineColor": "#40FF7A7A",
+  "Engines": [
+    {
+      "Position": {
+        "x": -0.8
+      },
+      "Size": 0.25
+    }
+  ],
+  "Layout": "0000330000000033000000013310000011221100001322310001133331100133333310013333331001355553100000550000",
+  "Features": {
+    "ShipWeightBonus": -0.5,
+    "EquipmentWeightBonus": -0.5
+  },
+  "BuiltinDevices": []
+}

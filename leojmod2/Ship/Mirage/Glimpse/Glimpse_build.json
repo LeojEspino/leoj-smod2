@@ -1,6 +1,6 @@
 {
   "ItemType": 8,
-  "Id": 1000169,
+  "Id": 1000142,
   "Disabled": false,
   "ShipId": 1000368,
   "AvailableForPlayer": true,
@@ -75,7 +75,7 @@
       "Quality": 0,
       "X": 13,
       "Y": 1,
-      "BarrelId": -1,
+      "BarrelId": 0,
       "Behaviour": 0,
       "KeyBinding": 2
     },
@@ -85,7 +85,7 @@
       "Quality": 0,
       "X": 9,
       "Y": 4,
-      "BarrelId": -1,
+      "BarrelId": 0,
       "Behaviour": 0,
       "KeyBinding": 2
     },
@@ -95,7 +95,7 @@
       "Quality": 0,
       "X": 17,
       "Y": 4,
-      "BarrelId": -1,
+      "BarrelId": 0,
       "Behaviour": 0,
       "KeyBinding": 2
     },
@@ -105,7 +105,7 @@
       "Quality": 0,
       "X": 8,
       "Y": 7,
-      "BarrelId": -1,
+      "BarrelId": 0,
       "Behaviour": 0,
       "KeyBinding": 2
     },
@@ -115,7 +115,7 @@
       "Quality": 0,
       "X": 18,
       "Y": 7,
-      "BarrelId": -1,
+      "BarrelId": 0,
       "Behaviour": 0,
       "KeyBinding": 2
     },
@@ -125,7 +125,7 @@
       "Quality": 0,
       "X": 11,
       "Y": 9,
-      "BarrelId": -1,
+      "BarrelId": 0,
       "Behaviour": 0,
       "KeyBinding": 2
     },
@@ -135,7 +135,7 @@
       "Quality": 0,
       "X": 15,
       "Y": 9,
-      "BarrelId": -1,
+      "BarrelId": 0,
       "Behaviour": 0,
       "KeyBinding": 2
     },
@@ -215,7 +215,7 @@
       "Quality": 0,
       "X": 10,
       "Y": 17,
-      "BarrelId": -1,
+      "BarrelId": 0,
       "Behaviour": 0,
       "KeyBinding": 2
     },
@@ -225,7 +225,7 @@
       "Quality": 0,
       "X": 13,
       "Y": 17,
-      "BarrelId": -1,
+      "BarrelId": 0,
       "Behaviour": 0,
       "KeyBinding": 2
     },
@@ -235,7 +235,7 @@
       "Quality": 0,
       "X": 16,
       "Y": 17,
-      "BarrelId": -1,
+      "BarrelId": 0,
       "Behaviour": 0,
       "KeyBinding": 2
     },
@@ -245,7 +245,7 @@
       "Quality": 0,
       "X": 7,
       "Y": 18,
-      "BarrelId": -1,
+      "BarrelId": 0,
       "Behaviour": 0,
       "KeyBinding": 2
     },
@@ -255,7 +255,7 @@
       "Quality": 0,
       "X": 19,
       "Y": 18,
-      "BarrelId": -1,
+      "BarrelId": 0,
       "Behaviour": 0,
       "KeyBinding": 2
     },
@@ -265,7 +265,7 @@
       "Quality": 0,
       "X": 4,
       "Y": 21,
-      "BarrelId": -1,
+      "BarrelId": 0,
       "Behaviour": 0,
       "KeyBinding": 2
     },
@@ -275,7 +275,7 @@
       "Quality": 0,
       "X": 6,
       "Y": 21,
-      "BarrelId": -1,
+      "BarrelId": 0,
       "Behaviour": 0,
       "KeyBinding": 2
     },
@@ -285,7 +285,7 @@
       "Quality": 0,
       "X": 22,
       "Y": 21,
-      "BarrelId": -1,
+      "BarrelId": 0,
       "Behaviour": 0,
       "KeyBinding": 2
     },
@@ -295,7 +295,7 @@
       "Quality": 0,
       "X": 24,
       "Y": 21,
-      "BarrelId": -1,
+      "BarrelId": 0,
       "Behaviour": 0,
       "KeyBinding": 2
     },
@@ -305,7 +305,7 @@
       "Quality": 0,
       "X": 6,
       "Y": 22,
-      "BarrelId": -1,
+      "BarrelId": 0,
       "Behaviour": 0,
       "KeyBinding": 2
     },
@@ -315,7 +315,7 @@
       "Quality": 0,
       "X": 24,
       "Y": 22,
-      "BarrelId": -1,
+      "BarrelId": 0,
       "Behaviour": 0,
       "KeyBinding": 2
     },
@@ -325,7 +325,7 @@
       "Quality": 0,
       "X": 4,
       "Y": 23,
-      "BarrelId": -1,
+      "BarrelId": 0,
       "Behaviour": 0,
       "KeyBinding": 2
     },
@@ -335,7 +335,7 @@
       "Quality": 0,
       "X": 5,
       "Y": 23,
-      "BarrelId": -1,
+      "BarrelId": 0,
       "Behaviour": 0,
       "KeyBinding": 2
     },
@@ -345,7 +345,7 @@
       "Quality": 0,
       "X": 6,
       "Y": 23,
-      "BarrelId": -1,
+      "BarrelId": 0,
       "Behaviour": 0,
       "KeyBinding": 2
     },
@@ -355,7 +355,7 @@
       "Quality": 0,
       "X": 22,
       "Y": 23,
-      "BarrelId": -1,
+      "BarrelId": 0,
       "Behaviour": 0,
       "KeyBinding": 2
     },
@@ -365,7 +365,7 @@
       "Quality": 0,
       "X": 23,
       "Y": 23,
-      "BarrelId": -1,
+      "BarrelId": 0,
       "Behaviour": 0,
       "KeyBinding": 2
     },
@@ -375,7 +375,7 @@
       "Quality": 0,
       "X": 24,
       "Y": 23,
-      "BarrelId": -1,
+      "BarrelId": 0,
       "Behaviour": 0,
       "KeyBinding": 2
     },
@@ -385,7 +385,7 @@
       "Quality": 0,
       "X": 13,
       "Y": 26,
-      "BarrelId": -1,
+      "BarrelId": 0,
       "Behaviour": 0,
       "KeyBinding": 2
     },
@@ -395,7 +395,7 @@
       "Quality": 0,
       "X": 15,
       "Y": 26,
-      "BarrelId": -1,
+      "BarrelId": 0,
       "Behaviour": 0,
       "KeyBinding": 2
     },
@@ -405,7 +405,7 @@
       "Quality": 0,
       "X": 15,
       "Y": 27,
-      "BarrelId": -1,
+      "BarrelId": 0,
       "Behaviour": 0,
       "KeyBinding": 2
     },
@@ -415,7 +415,7 @@
       "Quality": 0,
       "X": 13,
       "Y": 28,
-      "BarrelId": -1,
+      "BarrelId": 0,
       "Behaviour": 0,
       "KeyBinding": 2
     },
@@ -425,7 +425,7 @@
       "Quality": 0,
       "X": 14,
       "Y": 28,
-      "BarrelId": -1,
+      "BarrelId": 0,
       "Behaviour": 0,
       "KeyBinding": 2
     },
@@ -435,7 +435,7 @@
       "Quality": 0,
       "X": 15,
       "Y": 28,
-      "BarrelId": -1,
+      "BarrelId": 0,
       "Behaviour": 0,
       "KeyBinding": 2
     }
