@@ -1,0 +1,16 @@
+{
+  "ItemType": 1,
+  "Id": 1000398,
+  "Name": "FalseMissileLauncher",
+  "DisplayCategory": 1,
+  "Availability": 1,
+  "ComponentStatsId": 1,
+  "Faction": 20004,
+  "Level": 70,
+  "Icon": "rocket1",
+  "Layout": "1010",
+  "CellType": "4",
+  "WeaponId": 1000398,
+  "AmmunitionId": 1000398,
+  "WeaponSlotType": "M"
+}

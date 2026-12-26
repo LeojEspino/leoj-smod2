@@ -1,0 +1,47 @@
+{
+  "ItemType": 25,
+  "Id": 1000398,
+  "Body": {
+    "Size": 0.5,
+    "Velocity": 18.0,
+    "Range": 30.0,
+    "HitPoints": 5,
+    "BulletPrefab": 10,
+    "EnergyCost": 4.5,
+    "AiBulletBehavior": 1
+  },
+  "Controller": {
+    "Type": 1,
+    "StartingVelocityModifier": 0.1
+  },
+  "Triggers": [
+    {
+      "Condition": 2,
+      "EffectType": 2,
+      "AudioClip": "explosion_02",
+      "Ammunition": 1000399,
+      "Color": "#00000000",
+      "Size": 2.0,
+      "PowerMultiplier": 20.0
+    },
+    {
+      "Condition": 2,
+      "EffectType": 2,
+      "Ammunition": 1000348,
+      "Color": "#00000000",
+      "Quantity": 2,
+      "RandomFactor": 1.0,
+      "Rotation": "RANDOM(0, 360)"
+    },
+    {
+      "Condition": 1,
+      "EffectType": 2,
+      "AudioClip": "shot_01",
+      "Ammunition": 1000400,
+      "Color": "#64FFFFFF",
+      "ColorMode": 1,
+      "Quantity": 2,
+      "Rotation": "-15+(i*30)"
+    }
+  ]
+}

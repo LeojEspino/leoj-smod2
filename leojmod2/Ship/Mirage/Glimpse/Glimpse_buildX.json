@@ -240,7 +240,7 @@
       "KeyBinding": 2
     },
     {
-      "ComponentId": 131,
+      "ComponentId": 1000402,
       "Modification": 0,
       "Quality": 0,
       "X": 9,
@@ -250,7 +250,7 @@
       "KeyBinding": 2
     },
     {
-      "ComponentId": 131,
+      "ComponentId": 1000402,
       "Modification": 0,
       "Quality": 0,
       "X": 18,
@@ -350,7 +350,7 @@
       "KeyBinding": 2
     },
     {
-      "ComponentId": 131,
+      "ComponentId": 1000402,
       "Modification": 0,
       "Quality": 0,
       "X": 9,
@@ -360,7 +360,7 @@
       "KeyBinding": 2
     },
     {
-      "ComponentId": 131,
+      "ComponentId": 1000402,
       "Modification": 0,
       "Quality": 0,
       "X": 18,
