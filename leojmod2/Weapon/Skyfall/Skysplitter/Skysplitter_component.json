@@ -1,0 +1,33 @@
+{
+  "ItemType": 1,
+  "Id": 207700,
+  "Name": "\"Skysplitter\"",
+  "Description": "<i>\"Some sort of `pointer` seems to... cause spacetime to collapse on itself in an instant. We think it's cause of discriminate spacetime destabilization. Damage is devastating; data shows that ships seem to completely freeze when they were in the middle of a collapse. Resulting instabilities also seemed to inflict damage, rather insignificant however.\"\n\n\"I am afraid about how you use this, Captain.\"</i>",
+  "DisplayCategory": 1,
+  "Availability": 2,
+  "ComponentStatsId": 1,
+  "Faction": 30000,
+  "Level": 400,
+  "Icon": "skysplitter2.png",
+  "Color": "#ADFEFE",
+  "Layout": "1110111011101110",
+  "CellType": "4",
+  "WeaponId": 207700,
+  "AmmunitionId": 207700,
+  "WeaponSlotType": "T",
+  "Restrictions": {
+    "ShipSizes": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "NotForOrganicShips": true,
+    "MaxComponentAmount": 2
+  },
+  "PossibleModifications": [
+    7,
+    5,
+    14
+  ]
+}

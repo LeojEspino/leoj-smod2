@@ -2,13 +2,14 @@
   "ItemType": 2,
   "Id": 100,
   "DeviceClass": 2,
-  "EnergyConsumption": 17.0,
-  "PassiveEnergyConsumption": 17.0,
+  "EnergyConsumption": 8.7,
+  "PassiveEnergyConsumption": 13.5,
   "Power": 1.0,
   "Size": 1.25,
   "Cooldown": 1.0,
   "ActivationType": 2,
   "Color": "#7FFFFF",
+  "VisualEffect": 100011,
   "Prefab": 100,
   "ControlButtonIcon": "controls_shield"
 }

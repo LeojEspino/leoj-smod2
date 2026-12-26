@@ -9,7 +9,7 @@
   "Faction": 30000,
   "Level": 400,
   "Icon": "cirroshield.png",
-  "Layout": "111111",
+  "Layout": "111111111",
   "CellType": "2",
   "DeviceId": 101,
   "Restrictions": {

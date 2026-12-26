@@ -1,0 +1,8 @@
+{
+  "ItemType": 3,
+  "Id": 49000,
+  "FireRate": 0.5,
+  "ActivationType": 2,
+  "ShotSound": "launch_04",
+  "ShotEffectPrefab": "OrbAdditive"
+}

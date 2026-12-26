@@ -1,0 +1,59 @@
+{
+  "ItemType": 25,
+  "Id": 2078001,
+  "Body": {
+    "Size": 1.45,
+    "AttachedToParent": true,
+    "Range": 55.0,
+    "Lifetime": 3.0,
+    "BulletPrefab": 2078001,
+    "AiBulletBehavior": 1
+  },
+  "Controller": {
+    "Type": 3,
+    "StartingVelocityModifier": 0.1,
+    "X": "t*30",
+    "Y": "2.5*SIN(4.5*t)",
+    "Rotation": "t*60"
+  },
+  "Triggers": [
+    {
+      "Condition": 1,
+      "EffectType": 4,
+      "VisualEffect": 270000,
+      "Color": "#00000000",
+      "Size": 3.0,
+      "Lifetime": 0.5
+    },
+    {
+      "Condition": 2,
+      "EffectType": 2,
+      "Ammunition": 2078002,
+      "Color": "#00000000",
+      "Quantity": 1,
+      "Size": 4.25,
+      "PowerMultiplier": 15.0
+    },
+    {
+      "Condition": 8,
+      "EffectType": 4,
+      "VisualEffect": 20780011,
+      "Color": "#00000000",
+      "Size": 2.0,
+      "Lifetime": 1.0,
+      "Cooldown": 0.1
+    },
+    {
+      "Condition": 1,
+      "EffectType": 2,
+      "Ammunition": 207804,
+      "Color": "#00000000",
+      "Quantity": 1,
+      "Size": 1.0,
+      "PowerMultiplier": 1.0
+    }
+  ],
+  "Effects": [
+    {}
+  ]
+}

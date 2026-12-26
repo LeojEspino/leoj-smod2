@@ -14,5 +14,11 @@
   "CellType": "4",
   "WeaponId": 207500,
   "AmmunitionId": 207500,
-  "WeaponSlotType": "T"
+  "WeaponSlotType": "T",
+  "PossibleModifications": [
+    7,
+    5,
+    14,
+    2
+  ]
 }

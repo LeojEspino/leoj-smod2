@@ -1,0 +1,31 @@
+{
+  "ItemType": 25,
+  "Id": 2077001,
+  "Body": {
+    "Size": 1.0,
+    "Length": 999.0,
+    "ParentVelocityEffect": 0.0,
+    "Range": 999.0,
+    "Lifetime": 0.25,
+    "BulletPrefab": 19,
+    "AiBulletBehavior": 2
+  },
+  "Controller": {
+    "Type": 3,
+    "StartingVelocityModifier": 0.1,
+    "Size": "15",
+    "Length": "100"
+  },
+  "Triggers": [
+    {
+      "Condition": 3,
+      "EffectType": 4,
+      "VisualEffect": 2000,
+      "Color": "#00000000",
+      "Size": 1.0,
+      "Lifetime": 0.5,
+      "Cooldown": 0.25
+    }
+  ],
+  "ImpactType": 2
+}
