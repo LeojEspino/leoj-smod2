@@ -1,0 +1,51 @@
+{
+  "ItemType": 25,
+  "Id": 2078032,
+  "Body": {
+    "DetonateWhenDestroyed": false,
+    "Size": 0.7,
+    "Range": 10.0,
+    "Lifetime": 0.1,
+    "BulletPrefab": 5,
+    "AiBulletBehavior": 2
+  },
+  "Controller": {
+    "Type": 2,
+    "StartingVelocityModifier": 0.1
+  },
+  "Triggers": [
+    {
+      "Condition": 1,
+      "EffectType": 4,
+      "VisualEffect": 200700,
+      "Color": "#00000000",
+      "Size": 1.0,
+      "Lifetime": 0.5
+    },
+    {
+      "Condition": 3,
+      "EffectType": 1,
+      "VisualEffect": 270000,
+      "Color": "#00000000",
+      "Size": 1.0,
+      "Lifetime": 1.0
+    }
+  ],
+  "ImpactType": 2,
+  "Effects": [
+    {
+      "DamageType": 3,
+      "Power": 10.0
+    },
+    {
+      "Type": 13,
+      "Power": 30.0,
+      "Factor": 1.0
+    },
+    {
+      "Type": 4,
+      "Power": 10.0,
+      "Factor": 1.0
+    }
+  ]
+}

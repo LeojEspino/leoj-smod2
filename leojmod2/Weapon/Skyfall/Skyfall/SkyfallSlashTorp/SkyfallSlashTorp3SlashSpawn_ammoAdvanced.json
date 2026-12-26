@@ -1,0 +1,28 @@
+{
+  "ItemType": 25,
+  "Id": 270812,
+  "Body": {
+    "Size": 1.0,
+    "AttachedToParent": true,
+    "Range": 90.0,
+    "Lifetime": 4.5,
+    "BulletPrefab": 666666
+  },
+  "Controller": {
+    "Type": 1,
+    "StartingVelocityModifier": 0.1,
+    "SmartAim": true
+  },
+  "Triggers": [
+    {
+      "Condition": 1,
+      "EffectType": 2,
+      "Ammunition": 207813,
+      "Color": "#00000000",
+      "Quantity": 1,
+      "Size": 1.0,
+      "PowerMultiplier": 1.0
+    }
+  ],
+  "ImpactType": 1
+}

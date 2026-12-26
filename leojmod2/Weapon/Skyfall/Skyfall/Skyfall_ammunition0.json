@@ -1,0 +1,58 @@
+{
+  "ItemType": 25,
+  "Id": 207800,
+  "Body": {
+    "Size": 1.0,
+    "AttachedToParent": true,
+    "Range": 90.0,
+    "Lifetime": 6.0,
+    "Color": "#B2FFFF",
+    "BulletPrefab": 20014,
+    "AiBulletBehavior": 1
+  },
+  "Controller": {
+    "Type": 3,
+    "StartingVelocityModifier": 0.1,
+    "Size": "t*2"
+  },
+  "Triggers": [
+    {
+      "Condition": 1,
+      "EffectType": 1,
+      "VisualEffect": 207700,
+      "AudioClip": "se_boon01",
+      "Color": "#00000000",
+      "Size": 2.5,
+      "Lifetime": 1.0
+    },
+    {
+      "Condition": 2,
+      "EffectType": 1,
+      "VisualEffect": 270000,
+      "Color": "#00000000",
+      "Size": 11.5,
+      "Lifetime": 1.0
+    },
+    {
+      "Condition": 1,
+      "EffectType": 2,
+      "Ammunition": 207801,
+      "Color": "#00000000",
+      "Quantity": 1,
+      "Size": 1.0,
+      "RandomFactor": 1.0,
+      "PowerMultiplier": 1.0,
+      "Rotation": ""
+    },
+    {
+      "Condition": 1,
+      "EffectType": 2,
+      "Ammunition": 207806,
+      "Color": "#00000000",
+      "Quantity": 1,
+      "Size": 1.0,
+      "PowerMultiplier": 1.0
+    }
+  ],
+  "ImpactType": 2
+}

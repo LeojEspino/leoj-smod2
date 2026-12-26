@@ -1,0 +1,31 @@
+{
+  "ItemType": 26,
+  "Id": 69421,
+  "Elements": [
+    {
+      "Type": 9,
+      "Image": "long_bullet_black_inverted.png",
+      "Color": "#2D2D2D",
+      "GrowthRate": 15.0,
+      "ParticleSize": 0.001,
+      "Inverse": true
+    },
+    {
+      "Image": "31explosion.png",
+      "Color": "#00000000",
+      "Size": 1.5
+    },
+    {
+      "Color": "#00000000",
+      "Size": 0.001,
+      "Lifetime": 0.0,
+      "ParticleSize": 0.001
+    },
+    {
+      "Type": 5,
+      "Color": "#00000000",
+      "Size": 3.5,
+      "Lifetime": 0.35
+    }
+  ]
+}

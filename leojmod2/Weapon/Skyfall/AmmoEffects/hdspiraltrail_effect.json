@@ -1,0 +1,14 @@
+{
+  "ItemType": 26,
+  "Id": 20780011,
+  "Elements": [
+    {
+      "Type": 6,
+      "Image": "flame_04.png",
+      "ColorMode": 2,
+      "Color": "#7FC9FF",
+      "Quantity": 3,
+      "Size": 1.25
+    }
+  ]
+}
