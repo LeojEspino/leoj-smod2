@@ -38,12 +38,12 @@
     },
     {
       "Type": 11,
-      "Power": 30.0,
+      "Power": 15.0,
       "Factor": 1.0
     },
     {
       "Type": 3,
-      "Power": 30.0,
+      "Power": 10.0,
       "Factor": 1.0
     }
   ]

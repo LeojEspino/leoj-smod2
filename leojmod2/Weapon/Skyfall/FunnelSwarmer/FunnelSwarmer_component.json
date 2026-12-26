@@ -1,0 +1,12 @@
+{
+  "ItemType": 1,
+  "Id": 207900,
+  "Name": "FunnelSwarmer",
+  "DisplayCategory": 1,
+  "ComponentStatsId": 1,
+  "Layout": "1",
+  "CellType": "4",
+  "WeaponId": 207900,
+  "AmmunitionId": 207900,
+  "PossibleModifications": []
+}
