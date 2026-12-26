@@ -7,7 +7,7 @@
     "Range": 100.0,
     "Lifetime": 30.0,
     "Weight": 0.5,
-    "HitPoints": 75,
+    "HitPoints": 20,
     "Color": "#C08DFF",
     "BulletPrefab": 207100,
     "EnergyCost": 18.0,
