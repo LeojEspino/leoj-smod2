@@ -276,7 +276,7 @@
       "X": 8,
       "Y": 8,
       "BarrelId": -1,
-      "Behaviour": 0,
+      "Behaviour": 1,
       "KeyBinding": -1
     },
     {
@@ -396,7 +396,7 @@
       "X": 8,
       "Y": 10,
       "BarrelId": -1,
-      "Behaviour": 0,
+      "Behaviour": 1,
       "KeyBinding": -1
     },
     {
