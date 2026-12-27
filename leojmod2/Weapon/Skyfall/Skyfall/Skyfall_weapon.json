@@ -2,7 +2,7 @@
   "ItemType": 3,
   "Id": 207800,
   "FireRate": 0.05,
-  "ActivationType": 2,
+  "ActivationType": 1,
   "ShotEffectPrefab": "FlashAdditive",
-  "ControlButtonIcon": "controls_shot"
+  "ControlButtonIcon": "controls_skyfall.png"
 }

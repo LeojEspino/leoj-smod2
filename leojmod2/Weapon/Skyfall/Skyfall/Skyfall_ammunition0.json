@@ -8,6 +8,7 @@
     "Lifetime": 6.0,
     "Color": "#B2FFFF",
     "BulletPrefab": 20014,
+    "EnergyCost": 200.0,
     "AiBulletBehavior": 1
   },
   "Controller": {

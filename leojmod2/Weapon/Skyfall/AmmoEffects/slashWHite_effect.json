@@ -3,7 +3,7 @@
   "Id": 69421,
   "Elements": [
     {
-      "Type": 9,
+      "Type": 1,
       "Image": "long_bullet_black_inverted.png",
       "Color": "#2D2D2D",
       "GrowthRate": 15.0,

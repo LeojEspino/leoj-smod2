@@ -1,8 +1,8 @@
 {
   "ItemType": 3,
   "Id": 207900,
-  "FireRate": 1.0,
+  "FireRate": 0.15,
   "ActivationType": 1,
   "ShotEffectPrefab": "FlashAdditive",
-  "ControlButtonIcon": "controls_shot"
+  "ControlButtonIcon": "controls_swarm.png"
 }
