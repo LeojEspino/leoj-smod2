@@ -68,7 +68,7 @@
       "Ammunition": 300000,
       "Color": "#00000000",
       "Size": 14.0,
-      "PowerMultiplier": 10.0
+      "PowerMultiplier": 1.0
     },
     {
       "Condition": 1,

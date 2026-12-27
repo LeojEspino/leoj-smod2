@@ -16,18 +16,23 @@
       "VisualEffect": 2078002,
       "Color": "#00000000",
       "Size": 1.0,
-      "Lifetime": 1.0
+      "Lifetime": 1.0,
+      "Cooldown": 1.0
     }
   ],
   "ImpactType": 1,
   "Effects": [
     {
       "DamageType": 3,
-      "Power": 2.0
+      "Power": 0.33
+    },
+    {
+      "DamageType": 2,
+      "Power": 0.67
     },
     {
       "Type": 9,
-      "Power": 0.75,
+      "Power": 0.25,
       "Factor": 2.0
     },
     {

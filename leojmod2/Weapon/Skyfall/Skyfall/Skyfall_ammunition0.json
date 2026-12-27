@@ -8,7 +8,7 @@
     "Lifetime": 6.0,
     "Color": "#B2FFFF",
     "BulletPrefab": 20014,
-    "EnergyCost": 200.0,
+    "EnergyCost": 400.0,
     "AiBulletBehavior": 1
   },
   "Controller": {
@@ -24,7 +24,8 @@
       "AudioClip": "se_boon01",
       "Color": "#00000000",
       "Size": 2.5,
-      "Lifetime": 1.0
+      "Lifetime": 1.0,
+      "Cooldown": 1.0
     },
     {
       "Condition": 2,
@@ -32,7 +33,8 @@
       "VisualEffect": 270000,
       "Color": "#00000000",
       "Size": 11.5,
-      "Lifetime": 1.0
+      "Lifetime": 1.0,
+      "Cooldown": 1.0
     },
     {
       "Condition": 1,
@@ -43,7 +45,7 @@
       "Size": 1.0,
       "RandomFactor": 1.0,
       "PowerMultiplier": 1.0,
-      "Rotation": ""
+      "Cooldown": 1.0
     },
     {
       "Condition": 1,
@@ -52,7 +54,8 @@
       "Color": "#00000000",
       "Quantity": 1,
       "Size": 1.0,
-      "PowerMultiplier": 1.0
+      "PowerMultiplier": 1.0,
+      "Cooldown": 1.0
     }
   ],
   "ImpactType": 2

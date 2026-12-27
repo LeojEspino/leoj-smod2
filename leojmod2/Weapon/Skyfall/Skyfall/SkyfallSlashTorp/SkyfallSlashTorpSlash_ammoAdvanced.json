@@ -10,8 +10,8 @@
   "Controller": {
     "Type": 3,
     "StartingVelocityModifier": 0.1,
-    "Size": "45-t*90",
-    "Length": "100"
+    "Size": "50-t*100",
+    "Length": "50"
   },
   "Triggers": [
     {
@@ -19,7 +19,7 @@
       "EffectType": 4,
       "VisualEffect": 2000,
       "AudioClip": "pinkyryoshu_3_2-2",
-      "Size": 15.0,
+      "Size": 5.0,
       "Lifetime": 0.18
     },
     {
@@ -27,7 +27,8 @@
       "EffectType": 4,
       "VisualEffect": 1,
       "Size": 5.0,
-      "Lifetime": 0.1
+      "Lifetime": 0.1,
+      "Cooldown": 1.0
     },
     {
       "Condition": 5,
@@ -38,8 +39,9 @@
       "Size": 1.0,
       "PowerMultiplier": 1.0,
       "MaxNestingLevel": 15,
-      "OffsetX": "RANDOM(-2,-4)",
-      "OffsetY": "RANDOM(-2,-4)"
+      "OffsetX": "10",
+      "OffsetY": "RANDOM(-1,1)",
+      "Cooldown": 1.0
     },
     {
       "Condition": 1,
@@ -48,27 +50,30 @@
       "Color": "#00000000",
       "Quantity": 3,
       "Size": 1.25,
-      "PowerMultiplier": 2.5,
+      "PowerMultiplier": 0.0,
       "OffsetX": "RANDOM(2,4)",
-      "OffsetY": "RANDOM(2,3)"
+      "OffsetY": "RANDOM(2,3)",
+      "Cooldown": 1.0
     },
     {
       "Condition": 1,
       "EffectType": 2,
       "Ammunition": 300000,
       "Color": "#00000000",
-      "Size": 8.0,
-      "PowerMultiplier": 7.5
+      "Size": 4.0,
+      "PowerMultiplier": 0.0,
+      "Cooldown": 1.0
     },
     {
       "Condition": 1,
       "EffectType": 2,
-      "Ammunition": 2077002,
+      "Ammunition": 2708161,
       "Color": "#171616",
       "ColorMode": 1,
       "Quantity": 1,
       "Size": 1.0,
-      "PowerMultiplier": 1.0
+      "PowerMultiplier": 1.0,
+      "Cooldown": 1.0
     }
   ],
   "ImpactType": 1,
