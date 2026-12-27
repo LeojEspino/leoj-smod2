@@ -2,7 +2,7 @@
   "ItemType": 1,
   "Id": 78,
   "Name": "$NuclearReactor_S",
-  "Description": "Generates energy.",
+  "Description": "Generates energy.\n\nThe gold standard of any spacer, whether anew or veteran, Nuclear Reactors are the bread and butter when it comes to a ship's power generation, invaluable for powering nearly all of a ship's systems. They don't power much by themselves, but are compact and can be amassed for high power generation.",
   "DisplayCategory": 3,
   "Availability": 1,
   "ComponentStatsId": 78,

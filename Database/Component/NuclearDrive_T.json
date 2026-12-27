@@ -2,7 +2,7 @@
   "ItemType": 1,
   "Id": 61,
   "Name": "$NuclearDrive_T",
-  "Description": "Provides an even balance between thrust and turn rate. Hard to mount, but high performance.",
+  "Description": "Provides an even balance between thrust and turn rate. Hard to mount, but high performance.\n\nThis large engine's existence owes to spacers and militaries alike, needing much larger engines compared to conventional Fusion Drives and Nuclear Drives for far heavier capital ships, such demands so high that independent manufacturers began developing, and sharing blueprints for the Titan Drives, allowing factions to produce capital-sized thrusters.",
   "DisplayCategory": 4,
   "Availability": 1,
   "ComponentStatsId": 61,

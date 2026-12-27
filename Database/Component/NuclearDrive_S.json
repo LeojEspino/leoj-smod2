@@ -2,7 +2,7 @@
   "ItemType": 1,
   "Id": 60,
   "Name": "$NuclearDrive_S",
-  "Description": "Provides a decent increase in ship turn rate, with terrible forward thrust.",
+  "Description": "Provides a decent increase in ship turn rate, with terrible forward thrust.\n\nBrother to the Fusion Drive, Nuclear Drives provide the much needed axial thrust that many Fusion Drives alone cannot provide. This extra axial thrust allows captains to aim their gunports much more easily, and can be crucial when utilizing slow, but potent weaponry.",
   "DisplayCategory": 4,
   "Availability": 1,
   "ComponentStatsId": 60,

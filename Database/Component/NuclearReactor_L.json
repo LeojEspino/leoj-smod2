@@ -2,7 +2,7 @@
   "ItemType": 1,
   "Id": 76,
   "Name": "$NuclearReactor_L",
-  "Description": "Generates energy.",
+  "Description": "Generates energy.\n\nEven for the power needs of large capital ships, a Nuclear Reactor exists to power them. The design is so simple that it can be enlargened for the needs of larger vessels and mass produced without requiring far too much modifications to make them practical.\n\nLarger reactor designs have been proposed, and even produced, but were scrapped, as too much material was needed, making them much more expensive than to produce the 3 standard models.",
   "DisplayCategory": 3,
   "Availability": 1,
   "ComponentStatsId": 76,

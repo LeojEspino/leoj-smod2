@@ -2,5 +2,9 @@
   "ItemType": 10,
   "Id": 207600,
   "ItemId": 207600,
-  "Dependencies": []
+  "Faction": 30000,
+  "Price": 2,
+  "Dependencies": [
+    200701
+  ]
 }
