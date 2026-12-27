@@ -1,0 +1,23 @@
+{
+  "ItemType": 1,
+  "Id": 207900,
+  "Name": "Funnel Swarmer",
+  "Description": "<i>\"A swarm of attack elements launch from hidden bays and.... tear apart targets in seconds, before either exploding to point defense systems or tear themselves apart from their sheer firepower and velocity. WHether they're manufactured in-situ, or from some hidden weapons storage is a mystery.\"</i>",
+  "DisplayCategory": 1,
+  "Availability": 2,
+  "ComponentStatsId": 1,
+  "Faction": 30000,
+  "Level": 350,
+  "Icon": "missile06.png",
+  "Color": "#7FC9FF",
+  "Layout": "1111111111111111",
+  "CellType": "4",
+  "WeaponId": 207900,
+  "AmmunitionId": 207900,
+  "WeaponSlotType": "M",
+  "PossibleModifications": [
+    16,
+    5,
+    7
+  ]
+}

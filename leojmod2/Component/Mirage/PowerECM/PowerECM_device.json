@@ -1,0 +1,16 @@
+{
+  "ItemType": 2,
+  "Id": 1000410,
+  "DeviceClass": 1,
+  "EnergyConsumption": 10.0,
+  "PassiveEnergyConsumption": 1.0,
+  "Power": 20.0,
+  "Range": 50.0,
+  "Size": 0.5,
+  "Cooldown": 20.0,
+  "Lifetime": 15.0,
+  "ActivationType": 1,
+  "Sound": "launch_05",
+  "ObjectPrefab": "Decoy",
+  "ControlButtonIcon": "controls_gear"
+}

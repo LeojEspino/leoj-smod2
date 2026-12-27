@@ -1,0 +1,18 @@
+{
+  "ItemType": 25,
+  "Id": 1000407,
+  "Body": {
+    "Size": 1.0,
+    "Velocity": 10.0,
+    "ParentVelocityEffect": 0.0,
+    "Range": 120.0,
+    "HitPoints": 120,
+    "BulletPrefab": 100028,
+    "AiBulletBehavior": 1
+  },
+  "Controller": {
+    "Type": 1,
+    "StartingVelocityModifier": 0.1
+  },
+  "ImpactType": 1
+}

@@ -23,7 +23,7 @@
       "Size": 1.0,
       "Cooldown": 1.0,
       "RandomFactor": 1.0,
-      "PowerMultiplier": 3.0
+      "PowerMultiplier": 1.0
     }
   ],
   "ImpactType": 2,
