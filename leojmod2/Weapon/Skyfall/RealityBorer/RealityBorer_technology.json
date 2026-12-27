@@ -3,8 +3,8 @@
   "Id": 207400,
   "ItemId": 207400,
   "Faction": 30000,
-  "Price": 1,
+  "Price": 5,
   "Dependencies": [
-    207300
+    207500
   ]
 }

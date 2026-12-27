@@ -4,11 +4,12 @@
   "Body": {
     "Size": 0.8,
     "Velocity": 35.0,
-    "Range": 40.0,
+    "Range": 45.0,
     "Lifetime": 8.0,
     "Weight": 0.1,
-    "HitPoints": 1,
+    "HitPoints": 5,
     "BulletPrefab": 207900,
+    "CanBeDisarmed": true,
     "AiBulletBehavior": 1
   },
   "Controller": {

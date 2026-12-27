@@ -7,12 +7,13 @@
   "Availability": 1,
   "ComponentStatsId": 1000705,
   "Faction": 30000,
-  "Level": 360,
+  "Level": 335,
   "Icon": "stratacore_l.png",
   "Layout": "111111111",
   "CellType": "2",
   "PossibleModifications": [
     12,
-    1
+    1,
+    9
   ]
 }
