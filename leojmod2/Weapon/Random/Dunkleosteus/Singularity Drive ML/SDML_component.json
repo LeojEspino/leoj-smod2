@@ -1,0 +1,15 @@
+{
+  "ItemType": 1,
+  "Id": 10210,
+  "Name": "Singularity Drive Missile Launcher",
+  "Description": "This missile launcher creates a gravity singularity upon impact, pulling nearby enemies in. Advanced detonator guarantees the singularity to occur in the event of point defense fire.",
+  "DisplayCategory": 1,
+  "ComponentStatsId": 1,
+  "Icon": "rocket1",
+  "Color": "#EB7AFF",
+  "Layout": "110110110",
+  "CellType": "4",
+  "WeaponId": 10210,
+  "AmmunitionId": 10210,
+  "WeaponSlotType": "M"
+}
