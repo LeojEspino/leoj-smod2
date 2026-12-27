@@ -1,0 +1,47 @@
+{
+  "ItemType": 26,
+  "Id": 207700,
+  "Elements": [
+    {
+      "Type": 2,
+      "Image": "wave",
+      "Color": "#00000000",
+      "Size": 3.0,
+      "Inverse": true
+    },
+    {
+      "Type": 2,
+      "Image": "wave",
+      "Color": "#00000000",
+      "Size": 4.0,
+      "Lifetime": 1.25,
+      "Inverse": true
+    },
+    {
+      "Type": 1,
+      "Image": "13explosion.png",
+      "Color": "#00000000",
+      "Size": 0.35,
+      "GrowthRate": 25.0,
+      "Lifetime": 0.75,
+      "Inverse": true
+    },
+    {
+      "Type": 1,
+      "Image": "31explosion.png",
+      "Color": "#00000000",
+      "Size": 0.5,
+      "GrowthRate": 30.0,
+      "Lifetime": 0.75,
+      "Inverse": true
+    },
+    {
+      "Type": 1,
+      "Image": "8explosion,png",
+      "Color": "#00000000",
+      "Size": 4.0,
+      "GrowthRate": 35.0,
+      "TurnRate": 30.0
+    }
+  ]
+}

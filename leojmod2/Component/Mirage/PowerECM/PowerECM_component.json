@@ -1,0 +1,19 @@
+{
+  "ItemType": 1,
+  "Id": 1000410,
+  "Name": "PowerECM",
+  "DisplayCategory": 6,
+  "Availability": 2,
+  "ComponentStatsId": 3,
+  "Faction": 20004,
+  "Level": 80,
+  "Icon": "powerecm.png",
+  "Layout": "0100010011100100",
+  "CellType": "2",
+  "DeviceId": 1000410,
+  "PossibleModifications": [
+    6,
+    2,
+    1
+  ]
+}

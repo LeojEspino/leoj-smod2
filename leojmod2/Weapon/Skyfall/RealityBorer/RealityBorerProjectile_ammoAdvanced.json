@@ -1,0 +1,54 @@
+{
+  "ItemType": 25,
+  "Id": 207402,
+  "Body": {
+    "Size": 2.0,
+    "Length": 5.0,
+    "Velocity": 170.0,
+    "ParentVelocityEffect": 0.0,
+    "Range": 40.0,
+    "BulletPrefab": 19
+  },
+  "Triggers": [
+    {
+      "Condition": 8,
+      "EffectType": 2,
+      "Ammunition": 207403,
+      "Color": "#00000000",
+      "Quantity": 1,
+      "Size": 1.35,
+      "Cooldown": 0.02,
+      "PowerMultiplier": 1.0,
+      "Rotation": "RANDOM(-180,180)",
+      "OffsetX": "RANDOM(1,3)",
+      "OffsetY": "RANDOM(1,3)"
+    },
+    {
+      "Condition": 8,
+      "EffectType": 2,
+      "Ammunition": 300001,
+      "Color": "#00000000",
+      "Quantity": 1,
+      "Size": 1.5,
+      "Cooldown": 0.02,
+      "PowerMultiplier": 5.0,
+      "Rotation": "RANDOM(-180,180)",
+      "OffsetX": "RANDOM(1,3)",
+      "OffsetY": "RANDOM(1,3)"
+    },
+    {
+      "Condition": 8,
+      "EffectType": 2,
+      "Ammunition": 300001,
+      "Color": "#00000000",
+      "Quantity": 1,
+      "Size": 2.25,
+      "Cooldown": 0.04,
+      "PowerMultiplier": 5.0,
+      "Rotation": "RANDOM(-180,180)",
+      "OffsetX": "RANDOM(1,3)",
+      "OffsetY": "RANDOM(1,3)"
+    }
+  ],
+  "ImpactType": 1
+}

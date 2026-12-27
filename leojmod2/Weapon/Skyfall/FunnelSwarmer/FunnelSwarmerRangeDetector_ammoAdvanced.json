@@ -1,0 +1,30 @@
+{
+  "ItemType": 25,
+  "Id": 207903,
+  "Body": {
+    "Size": 1.0,
+    "AttachedToParent": true,
+    "Range": 20.0,
+    "Lifetime": 8.0,
+    "BulletPrefab": 5001,
+    "AiBulletBehavior": 2
+  },
+  "Controller": {
+    "Type": 2,
+    "StartingVelocityModifier": 0.1
+  },
+  "Triggers": [
+    {
+      "Condition": 3,
+      "EffectType": 2,
+      "AudioClip": "kinetic_blaster_01",
+      "Ammunition": 207902,
+      "Color": "#00000000",
+      "Quantity": 1,
+      "Size": 1.0,
+      "Cooldown": 0.5,
+      "PowerMultiplier": 3.5
+    }
+  ],
+  "ImpactType": 2
+}

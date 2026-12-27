@@ -1,0 +1,44 @@
+{
+  "ItemType": 25,
+  "Id": 207700,
+  "Body": {
+    "Size": 1.0,
+    "AttachedToParent": true,
+    "Range": 50.0,
+    "Lifetime": 3.0,
+    "Color": "#C6FFFF",
+    "BulletPrefab": 20014,
+    "EnergyCost": 125.0
+  },
+  "Triggers": [
+    {
+      "Condition": 8,
+      "EffectType": 1,
+      "VisualEffect": 207700,
+      "AudioClip": "se_boon01",
+      "Color": "#00000000",
+      "Size": 5.0,
+      "Lifetime": 1.0,
+      "Cooldown": 1.0
+    },
+    {
+      "Condition": 2,
+      "EffectType": 2,
+      "AudioClip": "mote_attractor_targeted_ship_02",
+      "Ammunition": 207701,
+      "Color": "#00000000",
+      "Quantity": 1,
+      "Size": 1.0,
+      "PowerMultiplier": 1.0
+    },
+    {
+      "Condition": 2,
+      "EffectType": 2,
+      "AudioClip": "mote_attractor_spawn_01",
+      "Ammunition": 300000,
+      "Color": "#00000000",
+      "Quantity": 1,
+      "Size": 4.5
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "ItemType": 26,
+  "Id": 69420,
+  "Elements": [
+    {
+      "Type": 9,
+      "Image": "star",
+      "ColorMode": 1,
+      "Color": "#000000",
+      "Size": 100.0,
+      "ParticleSize": 100.0
+    }
+  ]
+}

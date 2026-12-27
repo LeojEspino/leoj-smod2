@@ -2,7 +2,7 @@
   "ItemType": 1,
   "Id": 77,
   "Name": "$NuclearReactor_M",
-  "Description": "Generates energy.",
+  "Description": "Generates energy.\n\nDespite the fact that more powerful power sources have been developed by factions, such as Antimatter Reactors, Nuclear Reactors are so cheap and standardized that it is often much easier to mass-produce them with whatever spare parts are laying around, and install them en masse for energy generation.",
   "DisplayCategory": 3,
   "Availability": 1,
   "ComponentStatsId": 77,

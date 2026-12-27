@@ -1,0 +1,18 @@
+{
+  "ItemType": 1,
+  "Id": 1000706,
+  "Name": "Windstream Drive",
+  "Description": "<i>\"Is it riding spacetime itself? Temporal ripples?\"\n\"It travels throughout the winds of the deep void, unseen, but felt through machine and man alike.\"\n\"...I see.\"</i>",
+  "DisplayCategory": 4,
+  "Availability": 1,
+  "ComponentStatsId": 1000706,
+  "Faction": 1000706,
+  "Level": 325,
+  "Icon": "windstream_drive.png",
+  "Layout": "1111",
+  "CellType": "5",
+  "PossibleModifications": [
+    2,
+    11
+  ]
+}

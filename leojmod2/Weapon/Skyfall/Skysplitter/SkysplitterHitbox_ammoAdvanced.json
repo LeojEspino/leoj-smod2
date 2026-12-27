@@ -1,0 +1,48 @@
+{
+  "ItemType": 25,
+  "Id": 2077002,
+  "Body": {
+    "Size": 85.0,
+    "Length": 85.0,
+    "ParentVelocityEffect": 0.0,
+    "Range": 85.0,
+    "Lifetime": 0.2,
+    "Color": "#93FFF9",
+    "BulletPrefab": 19,
+    "AiBulletBehavior": 2
+  },
+  "Controller": {
+    "Type": 3,
+    "StartingVelocityModifier": 0.1,
+    "Size": "100t*200",
+    "Length": "175"
+  },
+  "ImpactType": 1,
+  "Effects": [
+    {
+      "Power": 40.0
+    },
+    {
+      "DamageType": 1,
+      "Power": 40.0
+    },
+    {
+      "DamageType": 2,
+      "Power": 40.0
+    },
+    {
+      "Type": 5,
+      "Power": 100.0,
+      "Factor": 100.0
+    },
+    {
+      "Type": 13,
+      "Power": 1.0,
+      "Factor": 0.6
+    },
+    {
+      "DamageType": 3,
+      "Power": 8.0
+    }
+  ]
+}

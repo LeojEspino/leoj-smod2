@@ -8,5 +8,5 @@
   "ActivationType": 1,
   "ShotSound": "dragonfire_dem_fire_01",
   "ShotEffectPrefab": "FlashAdditive",
-  "ControlButtonIcon": "controls_shot"
+  "ControlButtonIcon": "controls_missile"
 }

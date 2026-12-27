@@ -1,0 +1,20 @@
+{
+  "ItemType": 25,
+  "Id": 1000406,
+  "Body": {
+    "Size": 0.5,
+    "Velocity": 20.0,
+    "Lifetime": 0.25,
+    "HitPoints": 120,
+    "BulletPrefab": 100028
+  },
+  "Triggers": [
+    {
+      "Condition": 5,
+      "EffectType": 2,
+      "Ammunition": 1000407,
+      "Color": "#00000000"
+    }
+  ],
+  "ImpactType": 1
+}

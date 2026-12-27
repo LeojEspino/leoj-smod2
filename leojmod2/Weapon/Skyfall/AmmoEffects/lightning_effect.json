@@ -1,0 +1,23 @@
+{
+  "ItemType": 26,
+  "Id": 300001,
+  "Elements": [
+    {
+      "Type": 8,
+      "Image": "laserthin.png",
+      "ColorMode": 1,
+      "Color": "#7FFFFF",
+      "Quantity": 2,
+      "ParticleSize": 7.5
+    },
+    {
+      "Type": 8,
+      "Image": "laserthin.png",
+      "ColorMode": 1,
+      "Color": "#7FFFFF",
+      "Size": 2.0,
+      "Lifetime": 0.5,
+      "ParticleSize": 9.5
+    }
+  ]
+}

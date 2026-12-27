@@ -1,0 +1,26 @@
+{
+  "ItemType": 1,
+  "Id": 1000900,
+  "Name": "Superheavy Stratacore Dome",
+  "Description": "<i>\"It's a massive dome of unholy spacetime mystery, and those mysteries terrify me more than anything ever has..\"</i>",
+  "DisplayCategory": 3,
+  "Availability": 3,
+  "ComponentStatsId": 1000900,
+  "Faction": 30000,
+  "Level": 350,
+  "Icon": "stratacore_xl.png",
+  "Layout": "0111011111111111111101110",
+  "CellType": "2",
+  "Restrictions": {
+    "ShipSizes": [
+      3,
+      4
+    ],
+    "NotForOrganicShips": true
+  },
+  "PossibleModifications": [
+    9,
+    12,
+    1
+  ]
+}

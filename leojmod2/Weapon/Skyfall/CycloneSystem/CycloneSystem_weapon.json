@@ -1,0 +1,11 @@
+{
+  "ItemType": 3,
+  "Id": 207300,
+  "FireRate": 0.1,
+  "Magazine": 1,
+  "ActivationType": 1,
+  "ShotSound": "se_enep02",
+  "ShotEffectPrefab": "FlashAdditive",
+  "EffectSize": 3.0,
+  "ControlButtonIcon": "controls_shot"
+}

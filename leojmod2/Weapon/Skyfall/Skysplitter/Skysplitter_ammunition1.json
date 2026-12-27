@@ -1,0 +1,27 @@
+{
+  "ItemType": 25,
+  "Id": 207701,
+  "Body": {
+    "Size": 1.0,
+    "Range": 30.0,
+    "Lifetime": 0.25,
+    "BulletPrefab": 2021
+  },
+  "Controller": {
+    "Type": 2,
+    "StartingVelocityModifier": 0.1
+  },
+  "Triggers": [
+    {
+      "Condition": 2,
+      "EffectType": 2,
+      "Ammunition": 207702,
+      "Color": "#00000000",
+      "Quantity": 1,
+      "Size": 2.5,
+      "PowerMultiplier": 1.0,
+      "Rotation": "RANDOM(-180,180)"
+    }
+  ],
+  "ImpactType": 2
+}

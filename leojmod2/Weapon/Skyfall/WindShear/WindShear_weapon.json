@@ -1,0 +1,12 @@
+{
+  "ItemType": 3,
+  "Id": 207500,
+  "FireRate": 3.25,
+  "Spread": 35.0,
+  "ActivationType": 1,
+  "ShotSound": "energy_lash_fire_01",
+  "ShotEffectPrefab": "FlashAdditive",
+  "VisualEffect": 13,
+  "EffectSize": 1.6,
+  "ControlButtonIcon": "controls_shot"
+}

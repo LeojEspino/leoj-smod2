@@ -2,7 +2,7 @@
   "ItemType": 1,
   "Id": 58,
   "Name": "$NuclearDrive_L",
-  "Description": "Provides high turn rate with weak forward thrust.",
+  "Description": "Provides high turn rate with weak forward thrust.\n\nThe strongest Nuclear Drives are packed to the brim with large vector engines, providing immeasurable axial thrust for ships, invaluable for aiming your guns faster than the enemy can react, aswell as making sharp turns when being chased and dodging projectiles and missiles. The design however, significantly compromises on forward thrust to provide this much axial thrust.",
   "DisplayCategory": 4,
   "Availability": 1,
   "ComponentStatsId": 58,

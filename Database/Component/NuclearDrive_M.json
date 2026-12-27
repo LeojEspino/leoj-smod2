@@ -2,7 +2,7 @@
   "ItemType": 1,
   "Id": 59,
   "Name": "$NuclearDrive_M",
-  "Description": "Provides a good turn rate increase, with bad forward thrust.",
+  "Description": "Provides a good turn rate increase, with bad forward thrust.\n\nThe thruster's horizontal, dual-engine block design provides incredibly high axial thrust, albeit compromising significantly on forward thrust. Higher turn rates can certainly mean life or death when it comes to aiming your weapons before the enemy can.\n\nAxial thrust alone wont win a battle, however, so these are often paired with Fusion Drives to provide much needed forward thrust for chases.",
   "DisplayCategory": 4,
   "Availability": 1,
   "ComponentStatsId": 59,

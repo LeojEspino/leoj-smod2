@@ -1,0 +1,23 @@
+{
+  "ItemType": 1,
+  "Id": 1000800,
+  "Name": "\"Altostratus\" Shield Projector",
+  "Description": "<i>\"What's the field like?\"\n\"It's a sort of non-baryonic particle field. Seems to be extremely energy efficient based on observation s.\"\n\"Anything else? This is exciting.\"\n\"Oh? No normal reactor will ever support running this in normal cases..\"</i>",
+  "DisplayCategory": 2,
+  "Availability": 1,
+  "ComponentStatsId": 1000800,
+  "Faction": 30000,
+  "Level": 350,
+  "Icon": "cirroshield.png",
+  "Layout": "1111",
+  "CellType": "2",
+  "DeviceId": 100,
+  "Restrictions": {
+    "ComponentGroupTag": 7
+  },
+  "PossibleModifications": [
+    15,
+    1,
+    2
+  ]
+}

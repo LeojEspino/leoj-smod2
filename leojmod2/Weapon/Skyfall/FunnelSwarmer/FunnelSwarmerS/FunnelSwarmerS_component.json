@@ -1,0 +1,24 @@
+{
+  "ItemType": 1,
+  "Id": 207910,
+  "Name": "Light Funnel Swarmer",
+  "Description": "<i>\"These things are brutal, they're like damn flies and shred our hull in seconds. Traditional weapon targeting doesnt even work either, using specialized point defense or area weaponry is crucial.\"</i>",
+  "DisplayCategory": 1,
+  "Availability": 2,
+  "ComponentStatsId": 1,
+  "Faction": 30000,
+  "Level": 350,
+  "Icon": "missile06.png",
+  "Color": "#7FC9FF",
+  "Layout": "111111111",
+  "CellType": "4",
+  "WeaponId": 207900,
+  "AmmunitionId": 207900,
+  "WeaponSlotType": "M",
+  "PossibleModifications": [
+    16,
+    5,
+    7,
+    66
+  ]
+}

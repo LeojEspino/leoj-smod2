@@ -1,7 +1,7 @@
 {
   "ItemType": 11,
   "Id": 1000366,
-  "ArmorPoints": 15.0,
+  "ArmorPoints": 10.0,
   "Weight": 240.0,
   "EnergyAbsorption": 50.0,
   "KineticResistance": 20.0,

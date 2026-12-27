@@ -7,5 +7,5 @@
   "ShotSound": "hit_01",
   "ShotEffectPrefab": "0",
   "EffectSize": 2.0,
-  "ControlButtonIcon": "controls_shot"
+  "ControlButtonIcon": "controls_multilance.png"
 }

@@ -1,0 +1,39 @@
+{
+  "ItemType": 25,
+  "Id": 1000402,
+  "Body": {
+    "Size": 1.0,
+    "Range": 60.0,
+    "Lifetime": 1.0,
+    "EnergyCost": 25.0,
+    "AiBulletBehavior": 1
+  },
+  "Triggers": [
+    {
+      "Condition": 1,
+      "EffectType": 2,
+      "AudioClip": "shot_01",
+      "Ammunition": 1000403,
+      "Color": "#00000000",
+      "Quantity": 2,
+      "Rotation": "-10+(i*20)"
+    },
+    {
+      "Condition": 1,
+      "EffectType": 2,
+      "Ammunition": 1000404,
+      "Color": "#64FFFFFF",
+      "ColorMode": 1,
+      "Quantity": 2,
+      "Rotation": "-20+(i*40)"
+    },
+    {
+      "Condition": 1,
+      "EffectType": 2,
+      "Ammunition": 1000407,
+      "Color": "#64FFFFFF",
+      "ColorMode": 1
+    }
+  ],
+  "ImpactType": 1
+}

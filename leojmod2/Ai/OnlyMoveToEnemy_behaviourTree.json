@@ -1,0 +1,21 @@
+{
+  "ItemType": 28,
+  "Id": 10004,
+  "RootNode": {
+    "Type": 2,
+    "Nodes": [
+      {
+        "Type": 1,
+        "ItemId": 103
+      },
+      {
+        "Type": 1,
+        "ItemId": 13
+      },
+      {
+        "Type": 1,
+        "ItemId": 115
+      }
+    ]
+  }
+}

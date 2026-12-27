@@ -1,0 +1,38 @@
+{
+  "ItemType": 25,
+  "Id": 20780022,
+  "Body": {
+    "Size": 1.0,
+    "ParentVelocityEffect": 0.0,
+    "Lifetime": 1.0
+  },
+  "Controller": {
+    "StartingVelocityModifier": 0.1
+  },
+  "Triggers": [
+    {
+      "Condition": 1,
+      "EffectType": 1,
+      "VisualEffect": 2078002,
+      "Color": "#00000000",
+      "Size": 1.0,
+      "Lifetime": 1.0
+    }
+  ],
+  "ImpactType": 1,
+  "Effects": [
+    {
+      "DamageType": 3,
+      "Power": 2.0
+    },
+    {
+      "Type": 9,
+      "Power": 0.75,
+      "Factor": 2.0
+    },
+    {
+      "Type": 13,
+      "Factor": 1.0
+    }
+  ]
+}
