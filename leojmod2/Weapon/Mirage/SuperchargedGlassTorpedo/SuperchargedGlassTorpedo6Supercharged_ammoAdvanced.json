@@ -5,7 +5,7 @@
     "Size": 2.0,
     "ParentVelocityEffect": 0.0,
     "Lifetime": 5.0,
-    "HitPoints": 50,
+    "HitPoints": 10,
     "BulletPrefab": 100026
   },
   "Triggers": [

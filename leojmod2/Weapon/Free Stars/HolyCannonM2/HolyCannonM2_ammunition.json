@@ -3,9 +3,8 @@
   "Id": 200682,
   "Body": {
     "Size": 0.9,
-    "Velocity": 25.0,
-    "Range": 28.0,
-    "Lifetime": 1.0,
+    "Velocity": 35.0,
+    "Range": 35.0,
     "Weight": 1.0,
     "Color": "#821111",
     "BulletPrefab": 20016,
@@ -19,8 +18,8 @@
       "Ammunition": 200683,
       "Color": "#3D3D3D",
       "Quantity": 1,
-      "Size": 5.0,
-      "PowerMultiplier": 125.0,
+      "Size": 7.5,
+      "PowerMultiplier": 60.0,
       "Rotation": "0",
       "OffsetX": "0"
     },

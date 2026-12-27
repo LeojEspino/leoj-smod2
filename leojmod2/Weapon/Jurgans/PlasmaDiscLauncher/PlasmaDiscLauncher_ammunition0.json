@@ -17,7 +17,7 @@
       "Color": "#00000000",
       "Quantity": 5,
       "Size": 1.0,
-      "PowerMultiplier": 30.0,
+      "PowerMultiplier": 20.0,
       "Rotation": "i*(360/Quantity)",
       "OffsetX": "0"
     },
