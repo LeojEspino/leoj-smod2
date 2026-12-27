@@ -2,14 +2,23 @@
   "ItemType": 15,
   "Id": 67502,
   "StartCondition": 6,
-  "Weight": 1000.0,
+  "Weight": 1.0,
   "Requirement": {
-    "Type": 3,
+    "Type": 2,
     "Requirements": [
       {
-        "Type": 25,
-        "ItemId": 67501,
-        "MinValue": 1
+        "Type": 9,
+        "ItemId": 67504
+      },
+      {
+        "Type": 3,
+        "Requirements": [
+          {
+            "Type": 25,
+            "ItemId": 67501,
+            "MinValue": 1
+          }
+        ]
       }
     ]
   },
@@ -42,23 +51,26 @@
       "Actions": [
         {
           "TargetNode": 1,
-          "ButtonText": "Cool."
+          "ButtonText": "Oh nice"
         }
       ]
     },
     {
       "Id": 3,
-      "Type": 10,
-      "Message": "nothing really , though i do know a ship out there u can obtain ,,, be careful tho ,,, its technology is not from this universe at ALL ,",
-      "Character": 67500,
-      "Actions": [
+      "Type": 15,
+      "DefaultTransition": 15,
+      "Transitions": [
         {
           "TargetNode": 1,
-          "ButtonText": "Interesting."
-        },
-        {
-          "TargetNode": 4,
-          "ButtonText": "Nice ,,, though see ya later !"
+          "Requirement": {
+            "Type": 3,
+            "Requirements": [
+              {
+                "Type": 9,
+                "ItemId": 67505
+              }
+            ]
+          }
         }
       ]
     },
@@ -83,6 +95,18 @@
     {
       "Id": 500,
       "Type": 40
+    },
+    {
+      "Id": 15,
+      "Type": 10,
+      "Message": "hummm ? oh no , nothing at all",
+      "Character": 67500,
+      "Actions": [
+        {
+          "TargetNode": 1,
+          "ButtonText": "Ok !"
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,23 @@
+{
+  "ItemType": 15,
+  "Id": 67505,
+  "Nodes": [
+    {
+      "Id": 1,
+      "Type": 10,
+      "Message": "We need to find a ship,,, it's not from this universe,,, very strong,,, powerfil,,, and small !",
+      "Enemy": 67507,
+      "Character": 67500,
+      "Actions": [
+        {
+          "TargetNode": 2,
+          "ButtonText": "Ok !"
+        }
+      ]
+    },
+    {
+      "Id": 2,
+      "Type": 42
+    }
+  ]
+}

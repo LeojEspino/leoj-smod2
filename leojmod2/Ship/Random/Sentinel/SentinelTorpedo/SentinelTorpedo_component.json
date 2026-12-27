@@ -4,7 +4,6 @@
   "Name": "Hyper Bolter Torpedo Launcher",
   "Description": "These torpedo launchers are fast, deadly balls of light which track and hit",
   "DisplayCategory": 1,
-  "Availability": 2,
   "ComponentStatsId": 1,
   "Faction": 10001,
   "Icon": "laser4",
