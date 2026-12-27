@@ -8,7 +8,7 @@
     "Range": 60.0,
     "Lifetime": 4.0,
     "BulletPrefab": 100027,
-    "EnergyCost": 30.0
+    "EnergyCost": 40.0
   },
   "Controller": {
     "Type": 3,

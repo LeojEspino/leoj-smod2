@@ -10,5 +10,10 @@
   "Icon": "powerecm.png",
   "Layout": "0100010011100100",
   "CellType": "2",
-  "DeviceId": 1000410
+  "DeviceId": 1000410,
+  "PossibleModifications": [
+    6,
+    2,
+    1
+  ]
 }
