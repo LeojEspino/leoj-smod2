@@ -62,48 +62,8 @@
             ]
           },
           {
-            "Type": 12,
-            "Nodes": [
-              {
-                "Type": 3,
-                "Nodes": [
-                  {
-                    "Type": 55,
-                    "MinValue": 1.2
-                  },
-                  {
-                    "Type": 63,
-                    "MinValue": 1.2
-                  }
-                ]
-              },
-              {
-                "Type": 4,
-                "Nodes": [
-                  {
-                    "Type": 126
-                  },
-                  {
-                    "Type": 10,
-                    "Nodes": [
-                      {
-                        "Type": 108,
-                        "MinValue": 1.0,
-                        "MaxValue": 0.5
-                      },
-                      {
-                        "Type": 1,
-                        "ItemId": 137
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "Type": 1,
-                "ItemId": 104
-              }
-            ]
+            "Type": 1,
+            "ItemId": 104
           }
         ]
       },
@@ -118,7 +78,10 @@
             }
           },
           {
-            "Type": 126
+            "Type": 6,
+            "Node": {
+              "Type": 118
+            }
           }
         ]
       },
@@ -177,7 +140,10 @@
             "MinValue": 0.5
           },
           {
-            "Type": 126
+            "Type": 6,
+            "Node": {
+              "Type": 118
+            }
           },
           {
             "Type": 6,

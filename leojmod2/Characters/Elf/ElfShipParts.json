@@ -1,0 +1,33 @@
+{
+  "ItemType": 16,
+  "Id": 70001,
+  "Loot": {
+    "Type": 21,
+    "Items": [
+      {
+        "Loot": {
+          "Type": 25,
+          "ItemId": 25,
+          "MinAmount": 10,
+          "MaxAmount": 10
+        }
+      },
+      {
+        "Loot": {
+          "Type": 25,
+          "ItemId": 14,
+          "MinAmount": 50,
+          "MaxAmount": 75
+        }
+      },
+      {
+        "Loot": {
+          "Type": 25,
+          "ItemId": 16,
+          "MinAmount": 25,
+          "MaxAmount": 30
+        }
+      }
+    ]
+  }
+}

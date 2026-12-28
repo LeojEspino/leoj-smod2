@@ -10,5 +10,9 @@
   "Icon": "lightillusionplate.png",
   "Layout": "1",
   "CellType": "1",
-  "DeviceId": 1000365
+  "DeviceId": 1000365,
+  "PossibleModifications": [
+    3,
+    1
+  ]
 }

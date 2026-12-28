@@ -2,5 +2,6 @@
   "ItemType": 19,
   "Id": 70000,
   "Name": "Elf",
-  "AvatarIcon": "elf.png"
+  "AvatarIcon": "elf.png",
+  "Faction": 10001
 }

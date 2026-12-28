@@ -11,5 +11,12 @@
   "Layout": "111111111",
   "CellType": "2",
   "DroneBayId": 100409,
-  "DroneId": 1000146
+  "DroneId": 1000146,
+  "PossibleModifications": [
+    18,
+    20,
+    19,
+    2,
+    1
+  ]
 }

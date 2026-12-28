@@ -4,7 +4,7 @@
   "Name": "Christmas Repairs",
   "QuestType": 2,
   "StartCondition": 1,
-  "Weight": 0.01,
+  "Weight": 0.15,
   "Level": 200,
   "Nodes": [
     {
@@ -38,7 +38,6 @@
       "Id": 9,
       "Type": 10,
       "Message": "Thank you so much for the help... my ship is heavily damaged and i can't use it anymore... will you please repair it?",
-      "Loot": 18,
       "Character": 70000,
       "Actions": [
         {
@@ -62,7 +61,7 @@
             "Requirements": [
               {
                 "Type": 27,
-                "ItemId": 18
+                "ItemId": 70001
               },
               {
                 "Type": 30
@@ -81,7 +80,7 @@
     {
       "Id": 4,
       "Type": 10,
-      "Message": "Thank you so much for your help! i am forever in debt! you can take this as a gift for helping one of Santa's elves. Merry Christmas!",
+      "Message": "Thank you so much for your help! I am forever in debt! You can take this as a gift for helping one of Santa's elves. Merry Christmas!",
       "Loot": 70000,
       "Character": 70000,
       "Actions": [
