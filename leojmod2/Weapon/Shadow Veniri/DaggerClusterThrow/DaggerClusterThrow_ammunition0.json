@@ -2,44 +2,75 @@
   "ItemType": 25,
   "Id": 1000112,
   "Body": {
-    "Size": 1.5,
-    "Velocity": 40.0,
+    "Size": 2.0,
+    "Length": 0.5,
+    "Velocity": 30.0,
     "ParentVelocityEffect": 0.0,
-    "Range": 40.0,
+    "Range": 50.0,
     "Color": "#00FF00",
-    "BulletPrefab": 100011,
-    "EnergyCost": 6.0,
-    "CanBeDisarmed": true
+    "BulletPrefab": 100029,
+    "EnergyCost": 6.0
   },
   "Triggers": [
     {
-      "Condition": 3,
+      "Condition": 1,
       "EffectType": 2,
-      "AudioClip": "hit_01",
-      "Ammunition": 1000113,
+      "AudioClip": "heavy_mass_driver_fire_01",
+      "Ammunition": 1000411,
       "Color": "#00000000",
-      "Quantity": 1,
-      "Cooldown": 0.025,
-      "Rotation": "RANDOM(0, 360)",
-      "OffsetX": "-10"
+      "Quantity": 2,
+      "Rotation": "135+(45*i)",
+      "OffsetX": "0"
     },
     {
       "Condition": 1,
-      "EffectType": 1,
-      "AudioClip": "shot_04",
-      "Color": "#00000000"
+      "EffectType": 2,
+      "Ammunition": 1000113,
+      "Color": "#00000000",
+      "Quantity": 2,
+      "Rotation": "225+(45*i)",
+      "OffsetX": "0"
     },
     {
       "Condition": 3,
       "EffectType": 2,
-      "Ammunition": 100096,
+      "Ammunition": 1000412,
+      "Color": "#00000000"
+    },
+    {
+      "Condition": 1,
+      "EffectType": 2,
+      "Ammunition": 1000417,
+      "Color": "#6400FF00",
+      "ColorMode": 1,
+      "OffsetX": "-2.25"
+    },
+    {
+      "Condition": 1,
+      "EffectType": 2,
+      "Ammunition": 1000415,
       "Color": "#00000000",
-      "Size": 2.0,
-      "Cooldown": 0.025,
-      "PowerMultiplier": 2.0,
-      "Rotation": "RANDOM(0, 360)",
-      "OffsetX": "-2"
+      "OffsetX": "-2.25"
+    },
+    {
+      "Condition": 1,
+      "EffectType": 2,
+      "Ammunition": 1000416,
+      "Color": "#00000000",
+      "OffsetX": "-2.25"
+    },
+    {
+      "Condition": 3,
+      "EffectType": 2,
+      "Ammunition": 1000418,
+      "Color": "#6400FF00",
+      "ColorMode": 1,
+      "OffsetX": "-2.25"
     }
   ],
-  "ImpactType": 2
+  "Effects": [
+    {
+      "Power": 4.0
+    }
+  ]
 }

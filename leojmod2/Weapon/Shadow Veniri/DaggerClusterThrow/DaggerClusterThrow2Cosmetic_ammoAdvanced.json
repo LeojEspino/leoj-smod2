@@ -1,0 +1,18 @@
+{
+  "ItemType": 25,
+  "Id": 1000411,
+  "Body": {
+    "Size": 0.5,
+    "Velocity": 20.0,
+    "ParentVelocityEffect": 0.0,
+    "Range": 5.0,
+    "BulletPrefab": 100011
+  },
+  "Controller": {
+    "Type": 3,
+    "StartingVelocityModifier": 0.1,
+    "X": "10*SIN(3.14*t)",
+    "Y": "10 - 10 * COS(3.14*t)"
+  },
+  "ImpactType": 1
+}

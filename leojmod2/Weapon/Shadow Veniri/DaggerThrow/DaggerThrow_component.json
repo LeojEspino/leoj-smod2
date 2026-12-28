@@ -1,8 +1,8 @@
 {
   "ItemType": 1,
   "Id": 100095,
-  "Name": "Dagger Shooter",
-  "Description": "Shoots daggers that constantly slashes at it's target",
+  "Name": "Drill Cannon",
+  "Description": "Shoots drills that can punch very hard to slow or large targets.",
   "DisplayCategory": 1,
   "Availability": 1,
   "ComponentStatsId": 1,

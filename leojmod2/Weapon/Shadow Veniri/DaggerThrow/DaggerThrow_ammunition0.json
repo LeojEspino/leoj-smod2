@@ -2,35 +2,37 @@
   "ItemType": 25,
   "Id": 100095,
   "Body": {
-    "Size": 0.5,
+    "Size": 1.0,
     "Length": 0.5,
     "Velocity": 40.0,
     "ParentVelocityEffect": 0.0,
     "Range": 40.0,
     "Color": "#00FF00",
-    "BulletPrefab": 100011,
-    "EnergyCost": 2.0,
-    "CanBeDisarmed": true
+    "BulletPrefab": 100029,
+    "EnergyCost": 2.0
   },
   "Triggers": [
     {
       "Condition": 1,
-      "EffectType": 1,
-      "AudioClip": "shot_04",
-      "Color": "#00000000"
+      "EffectType": 2,
+      "AudioClip": "light_mass_driver_fire_01",
+      "Ammunition": 100096,
+      "Color": "#00000000",
+      "Quantity": 2,
+      "Rotation": "135+(90*i)",
+      "OffsetX": "0"
     },
     {
       "Condition": 3,
       "EffectType": 2,
-      "AudioClip": "hit_03",
-      "Ammunition": 100096,
-      "Color": "#00000000",
-      "Quantity": 1,
-      "Size": 1.0,
-      "Cooldown": 0.025,
-      "Rotation": "RANDOM(0, 360)",
-      "OffsetX": "-1"
+      "AudioClip": "damper_field_activate",
+      "Ammunition": 1000408,
+      "Color": "#00000000"
     }
   ],
-  "ImpactType": 2
+  "Effects": [
+    {
+      "Power": 2.0
+    }
+  ]
 }
