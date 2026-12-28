@@ -2,7 +2,7 @@
   "ItemType": 1,
   "Id": 652000,
   "Name": "Hyper Bolter Torpedo Launcher",
-  "Description": "These torpedo launchers are fast, deadly balls of light which track and hit",
+  "Description": "This is an undistributable weapon of the Sentinel.\n\nThis is a multi-torpedo launcher which can track enemies. When launched, it shoots 3 small, speedy balls of light which will track the target and hit it with force.",
   "DisplayCategory": 1,
   "ComponentStatsId": 1,
   "Faction": 10001,

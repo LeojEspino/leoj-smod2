@@ -1,0 +1,73 @@
+{
+  "ItemType": 15,
+  "Id": 67508,
+  "QuestType": 2,
+  "StartCondition": 1,
+  "Weight": 0.2,
+  "Requirement": {
+    "Type": 25,
+    "ItemId": 67501,
+    "MinValue": 1
+  },
+  "Level": 250,
+  "Nodes": [
+    {
+      "Id": 1,
+      "Type": 10,
+      "Message": "No wae !!! we found it !!! We need to get it ! Go !!!",
+      "Enemy": 67507,
+      "Character": 67500,
+      "Actions": [
+        {
+          "TargetNode": 2,
+          "ButtonText": "Attack!"
+        },
+        {
+          "TargetNode": 4,
+          "ButtonText": "Not yet, im too weak :("
+        }
+      ]
+    },
+    {
+      "Id": 2,
+      "Type": 20,
+      "DefaultTransition": 5,
+      "FailureTransition": 4,
+      "Enemy": 67507,
+      "Loot": 67506
+    },
+    {
+      "Id": 3,
+      "Type": 41
+    },
+    {
+      "Id": 4,
+      "Type": 10,
+      "Message": "ohh how awful !",
+      "Character": 67500,
+      "Actions": [
+        {
+          "TargetNode": 3,
+          "ButtonText": ":("
+        }
+      ]
+    },
+    {
+      "Id": 5,
+      "Type": 10,
+      "Message": "Hooray ! Excellent work !",
+      "Loot": 67506,
+      "Character": 67500,
+      "Actions": [
+        {
+          "TargetNode": 8,
+          "ButtonText": "Thank you bro"
+        }
+      ]
+    },
+    {
+      "Id": 8,
+      "Type": 40
+    }
+  ]
+}

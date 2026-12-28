@@ -1,9 +1,11 @@
 {
   "ItemType": 18,
   "Id": 67507,
-  "Factions": {},
+  "Factions": {
+    "Type": 1
+  },
   "SpecificShips": [
     650001
   ],
-  "CombatRules": 7
+  "CombatRules": 2
 }
