@@ -31,8 +31,8 @@
       "Color": "#00000000",
       "Quantity": 1,
       "Size": 4.25,
-      "PowerMultiplier": 30.0,
-      "Cooldown": 1.0
+      "Cooldown": 1.0,
+      "PowerMultiplier": 40.0
     },
     {
       "Condition": 8,
@@ -50,8 +50,8 @@
       "Color": "#00000000",
       "Quantity": 1,
       "Size": 1.0,
-      "PowerMultiplier": 1.0,
-      "Cooldown": 1.0
+      "Cooldown": 1.0,
+      "PowerMultiplier": 1.0
     }
   ],
   "Effects": [

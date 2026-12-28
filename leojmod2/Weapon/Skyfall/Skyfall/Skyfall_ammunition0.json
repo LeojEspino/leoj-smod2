@@ -8,7 +8,7 @@
     "Lifetime": 6.0,
     "Color": "#B2FFFF",
     "BulletPrefab": 20014,
-    "EnergyCost": 400.0,
+    "EnergyCost": 300.0,
     "AiBulletBehavior": 1
   },
   "Controller": {
@@ -43,9 +43,9 @@
       "Color": "#00000000",
       "Quantity": 1,
       "Size": 1.0,
+      "Cooldown": 1.0,
       "RandomFactor": 1.0,
-      "PowerMultiplier": 1.0,
-      "Cooldown": 1.0
+      "PowerMultiplier": 1.0
     },
     {
       "Condition": 1,
@@ -54,8 +54,8 @@
       "Color": "#00000000",
       "Quantity": 1,
       "Size": 1.0,
-      "PowerMultiplier": 1.0,
-      "Cooldown": 1.0
+      "Cooldown": 1.0,
+      "PowerMultiplier": 1.0
     }
   ],
   "ImpactType": 2

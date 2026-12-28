@@ -37,11 +37,11 @@
       "Color": "#00000000",
       "Quantity": 1,
       "Size": 1.0,
+      "Cooldown": 1.0,
       "PowerMultiplier": 1.0,
       "MaxNestingLevel": 15,
       "OffsetX": "10",
-      "OffsetY": "RANDOM(-1,1)",
-      "Cooldown": 1.0
+      "OffsetY": "RANDOM(-1,1)"
     },
     {
       "Condition": 1,
@@ -50,10 +50,10 @@
       "Color": "#00000000",
       "Quantity": 3,
       "Size": 1.25,
-      "PowerMultiplier": 0.0,
+      "Cooldown": 1.0,
+      "PowerMultiplier": 0.3,
       "OffsetX": "RANDOM(2,4)",
-      "OffsetY": "RANDOM(2,3)",
-      "Cooldown": 1.0
+      "OffsetY": "RANDOM(2,3)"
     },
     {
       "Condition": 1,
@@ -61,8 +61,8 @@
       "Ammunition": 300000,
       "Color": "#00000000",
       "Size": 4.0,
-      "PowerMultiplier": 0.0,
-      "Cooldown": 1.0
+      "Cooldown": 1.0,
+      "PowerMultiplier": 0.3
     },
     {
       "Condition": 1,
@@ -72,8 +72,8 @@
       "ColorMode": 1,
       "Quantity": 1,
       "Size": 1.0,
-      "PowerMultiplier": 1.0,
-      "Cooldown": 1.0
+      "Cooldown": 1.0,
+      "PowerMultiplier": 1.0
     }
   ],
   "ImpactType": 1,
