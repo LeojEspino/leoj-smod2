@@ -1,9 +1,8 @@
 {
   "ItemType": 3,
   "Id": 750010,
-  "FireRate": 0.075,
+  "FireRate": 0.0275,
   "ActivationType": 1,
-  "ShotSound": "se_nep00",
   "ShotEffectPrefab": "FlashAdditive",
   "ControlButtonIcon": "controls_laser"
 }

@@ -1,7 +1,8 @@
 {
   "ItemType": 1,
   "Id": 750010,
-  "Name": "Star Ray",
+  "Name": "\"StarField\"",
+  "Description": "Charges up a beam, then shoots a laser which turns into a giant field, hence the name, \"StarField.\"",
   "DisplayCategory": 1,
   "ComponentStatsId": 1,
   "Faction": 10001,

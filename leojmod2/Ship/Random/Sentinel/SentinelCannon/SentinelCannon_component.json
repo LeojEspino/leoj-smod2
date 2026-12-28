@@ -4,7 +4,6 @@
   "Name": "<SENTINEL> Bolter",
   "Description": "This is a good multi-purpose cannon which can be used on both ships, drones, and maybe missiles.",
   "DisplayCategory": 1,
-  "Availability": 2,
   "ComponentStatsId": 1,
   "Faction": 10001,
   "Icon": "ion_cannon1",

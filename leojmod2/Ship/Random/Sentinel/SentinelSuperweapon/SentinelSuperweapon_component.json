@@ -4,7 +4,6 @@
   "Name": "Super NOVA Bolter",
   "Description": "Shoots a powerful projectile capable to cripple a capital ship",
   "DisplayCategory": 1,
-  "Availability": 2,
   "ComponentStatsId": 1,
   "Faction": 10001,
   "Icon": "firework",

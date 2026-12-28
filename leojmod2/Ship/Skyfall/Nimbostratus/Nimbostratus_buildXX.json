@@ -276,7 +276,7 @@
       "X": 14,
       "Y": 13,
       "BarrelId": 1,
-      "Behaviour": -1,
+      "Behaviour": 0,
       "KeyBinding": 3
     },
     {
@@ -306,7 +306,7 @@
       "X": 21,
       "Y": 13,
       "BarrelId": 2,
-      "Behaviour": -1,
+      "Behaviour": 0,
       "KeyBinding": 3
     },
     {
@@ -416,7 +416,7 @@
       "X": 13,
       "Y": 18,
       "BarrelId": 3,
-      "Behaviour": -1,
+      "Behaviour": 0,
       "KeyBinding": 3
     },
     {
@@ -436,7 +436,7 @@
       "X": 22,
       "Y": 18,
       "BarrelId": 4,
-      "Behaviour": -1,
+      "Behaviour": 0,
       "KeyBinding": 3
     },
     {
@@ -476,7 +476,7 @@
       "X": 16,
       "Y": 20,
       "BarrelId": -1,
-      "Behaviour": -1,
+      "Behaviour": 0,
       "KeyBinding": 4
     },
     {
@@ -566,7 +566,7 @@
       "X": 7,
       "Y": 22,
       "BarrelId": 5,
-      "Behaviour": -1,
+      "Behaviour": 0,
       "KeyBinding": 2
     },
     {
@@ -626,7 +626,7 @@
       "X": 27,
       "Y": 22,
       "BarrelId": 6,
-      "Behaviour": -1,
+      "Behaviour": 0,
       "KeyBinding": 2
     },
     {
@@ -926,7 +926,7 @@
       "X": 13,
       "Y": 29,
       "BarrelId": -1,
-      "Behaviour": -1,
+      "Behaviour": 0,
       "KeyBinding": 4
     },
     {
@@ -936,7 +936,7 @@
       "X": 21,
       "Y": 29,
       "BarrelId": -1,
-      "Behaviour": -1,
+      "Behaviour": 0,
       "KeyBinding": 4
     },
     {
@@ -996,7 +996,7 @@
       "X": 12,
       "Y": 32,
       "BarrelId": -1,
-      "Behaviour": -1,
+      "Behaviour": 0,
       "KeyBinding": 4
     },
     {
@@ -1006,7 +1006,7 @@
       "X": 14,
       "Y": 32,
       "BarrelId": -1,
-      "Behaviour": -1,
+      "Behaviour": 0,
       "KeyBinding": 4
     },
     {
@@ -1026,7 +1026,7 @@
       "X": 22,
       "Y": 32,
       "BarrelId": -1,
-      "Behaviour": -1,
+      "Behaviour": 0,
       "KeyBinding": 4
     },
     {
@@ -1036,7 +1036,7 @@
       "X": 24,
       "Y": 32,
       "BarrelId": -1,
-      "Behaviour": -1,
+      "Behaviour": 0,
       "KeyBinding": 4
     },
     {
@@ -1046,7 +1046,7 @@
       "X": 12,
       "Y": 33,
       "BarrelId": -1,
-      "Behaviour": -1,
+      "Behaviour": 0,
       "KeyBinding": 4
     },
     {
@@ -1056,7 +1056,7 @@
       "X": 14,
       "Y": 33,
       "BarrelId": -1,
-      "Behaviour": -1,
+      "Behaviour": 0,
       "KeyBinding": 4
     },
     {
@@ -1066,7 +1066,7 @@
       "X": 22,
       "Y": 33,
       "BarrelId": -1,
-      "Behaviour": -1,
+      "Behaviour": 0,
       "KeyBinding": 4
     },
     {
@@ -1076,7 +1076,7 @@
       "X": 24,
       "Y": 33,
       "BarrelId": -1,
-      "Behaviour": -1,
+      "Behaviour": 0,
       "KeyBinding": 4
     },
     {
