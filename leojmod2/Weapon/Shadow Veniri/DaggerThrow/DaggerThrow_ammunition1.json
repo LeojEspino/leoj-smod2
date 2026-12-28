@@ -3,16 +3,10 @@
   "Id": 100096,
   "Body": {
     "Size": 0.5,
-    "Length": 2.0,
-    "Velocity": 16.0,
+    "Velocity": 20.0,
     "ParentVelocityEffect": 0.0,
-    "Range": 1.0,
-    "BulletPrefab": 19
+    "Range": 5.0,
+    "BulletPrefab": 100011
   },
-  "ImpactType": 1,
-  "Effects": [
-    {
-      "Power": 4.0
-    }
-  ]
+  "ImpactType": 1
 }

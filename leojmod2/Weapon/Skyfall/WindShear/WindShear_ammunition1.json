@@ -35,11 +35,11 @@
   "Effects": [
     {
       "DamageType": 1,
-      "Power": 1.0
+      "Power": 1.1
     },
     {
       "DamageType": 3,
-      "Power": 0.5
+      "Power": 0.2
     }
   ]
 }

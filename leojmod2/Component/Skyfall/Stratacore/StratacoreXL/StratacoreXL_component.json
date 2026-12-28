@@ -11,13 +11,6 @@
   "Icon": "stratacore_xl.png",
   "Layout": "0111011111111111111101110",
   "CellType": "2",
-  "Restrictions": {
-    "ShipSizes": [
-      3,
-      4
-    ],
-    "NotForOrganicShips": true
-  },
   "PossibleModifications": [
     9,
     12,

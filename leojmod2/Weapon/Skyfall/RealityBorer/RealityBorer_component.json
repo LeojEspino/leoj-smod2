@@ -16,13 +16,6 @@
   "AmmunitionId": 207400,
   "WeaponSlotType": "S",
   "Restrictions": {
-    "ShipSizes": [
-      2,
-      3,
-      4,
-      5
-    ],
-    "NotForOrganicShips": true,
     "MaxComponentAmount": 1,
     "ComponentGroupTag": 207400
   },

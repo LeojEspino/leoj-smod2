@@ -1,8 +1,8 @@
 {
   "ItemType": 1,
   "Id": 1000112,
-  "Name": "Dagger Cluster Shooter",
-  "Description": "Shoots larger daggers that launches smaller daggers at whatever it hits.",
+  "Name": "Power Drill Cannon",
+  "Description": "Shoots a larger drill that can stay on for longer, dealing devastating damage to anything too slow and bulky. Comes with a ring for small AoE help.",
   "DisplayCategory": 1,
   "Availability": 1,
   "ComponentStatsId": 1,

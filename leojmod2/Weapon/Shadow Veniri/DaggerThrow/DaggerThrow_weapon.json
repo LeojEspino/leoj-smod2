@@ -1,7 +1,8 @@
 {
   "ItemType": 3,
   "Id": 100095,
-  "FireRate": 3.0,
+  "FireRate": 2.0,
+  "Spread": 2.5,
   "ActivationType": 1,
   "ShotEffectPrefab": "FlashAdditive",
   "VisualEffect": 1,

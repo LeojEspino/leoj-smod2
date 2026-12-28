@@ -24,10 +24,10 @@
       "EffectType": 2,
       "Ammunition": 200700,
       "Color": "#00000000",
-      "Quantity": 4,
+      "Quantity": 2,
       "Size": 0.5,
       "RandomFactor": 1.0,
-      "PowerMultiplier": 0.5,
+      "PowerMultiplier": 2.0,
       "MaxNestingLevel": 1,
       "Rotation": "RANDOM(-30,30)"
     },

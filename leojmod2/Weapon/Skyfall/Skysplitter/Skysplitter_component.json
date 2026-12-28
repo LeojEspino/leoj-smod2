@@ -16,13 +16,6 @@
   "AmmunitionId": 207700,
   "WeaponSlotType": "T",
   "Restrictions": {
-    "ShipSizes": [
-      2,
-      3,
-      4,
-      5
-    ],
-    "NotForOrganicShips": true,
     "MaxComponentAmount": 2
   },
   "PossibleModifications": [
