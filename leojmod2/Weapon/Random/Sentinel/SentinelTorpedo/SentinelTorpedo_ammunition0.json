@@ -11,7 +11,7 @@
     "Weight": 0.15,
     "Color": "#FFE97F",
     "BulletPrefab": 4,
-    "EnergyCost": 100.0,
+    "EnergyCost": 200.0,
     "AiBulletBehavior": 1
   },
   "Controller": {

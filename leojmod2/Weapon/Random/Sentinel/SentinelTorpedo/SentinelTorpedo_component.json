@@ -2,7 +2,7 @@
   "ItemType": 1,
   "Id": 652000,
   "Name": "<Relentless> Hardlight Bladed Torpedo Launcher",
-  "Description": "This is an undistributable weapon of the Sentinel.\n\nThis is a multi-torpedo launcher which can track enemies. When launched, it shoots a ball with 6 smaller balls on its sides, spinning with it and tracking the enemy down. It spins around the enemy at best. If it runs out of time, the torpedo will explode, and the 6 smaller ones will \"relentlessly\" aim and explode at you. Most graceful weapon!",
+  "Description": "This is an undistributable weapon of the Sentinel.\n\nThis is a multi-torpedo launcher which can track enemies. When launched, it shoots a ball with 6 smaller balls on its sides, spinning with it and tracking the enemy down. It spins around the enemy at best. If it runs out of time, the torpedo will explode, and the 6 smaller ones will \"relentlessly\" aim and explodes at them. Most graceful weapon!",
   "DisplayCategory": 1,
   "ComponentStatsId": 1,
   "Faction": 10001,
