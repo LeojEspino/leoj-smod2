@@ -2,7 +2,7 @@
   "ItemType": 1,
   "Id": 11,
   "Name": "$TitaniumArmor_M",
-  "Description": "An armor plate providing good defense.",
+  "Description": "An armor plate providing good defense.\n\nTitanium alloy plates provide invaluable bulk that can allow vessels to take a beating and still be able to fight back. Larger, or higher volumes of armor often strain ship engines, however, such that the common captain must choose whether to trade durability for speed, and vice versa.",
   "DisplayCategory": 2,
   "Availability": 1,
   "ComponentStatsId": 11,

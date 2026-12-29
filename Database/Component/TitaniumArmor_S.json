@@ -2,7 +2,7 @@
   "ItemType": 1,
   "Id": 12,
   "Name": "$TitaniumArmor_S",
-  "Description": "A small armor plate providing great defense for it's size.",
+  "Description": "A small armor plate providing great defense for it's size.\n\nHeavy plates of a cheap titanium alloy often bolted as the outer armor of many vessels, the ubiquitous Titanium Armor has been mainstay among many captains for it's high reliability and durability, and is so good that nearly no true upgrade has really been made.",
   "DisplayCategory": 2,
   "Availability": 1,
   "ComponentStatsId": 12,

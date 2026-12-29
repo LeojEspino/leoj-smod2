@@ -2,7 +2,7 @@
   "ItemType": 1,
   "Id": 10,
   "Name": "$TitaniumArmor_L",
-  "Description": "A large armor plate providing great defense.",
+  "Description": "A large armor plate providing great defense.\n\nThe largest of vessels can mount armour so heavy and dense that they may be considered `invincible` by many others. However, with such heavy titanium plates, anything without the engine blocks of a capital ship find themselves extremely slow to move.",
   "DisplayCategory": 2,
   "Availability": 1,
   "ComponentStatsId": 10,
