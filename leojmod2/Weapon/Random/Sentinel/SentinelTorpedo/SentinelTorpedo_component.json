@@ -1,7 +1,7 @@
 {
   "ItemType": 1,
   "Id": 652000,
-  "Name": "<Relentless> Hardlight Bladed Torpedo Launcher",
+  "Name": "<Relentless> Sawblade Flare Torpedo Launcher",
   "Description": "This is a built-in weapon of the Sentinel.\n\nThis is a torpedo launcher which can track enemies. After firing, it releases a set of smaller, orbiting torpedoes. The main torpedo punch through enemy ships while inflicting damage. When the main torpedo runs out of energy, the orbiting torpedoes are released and chases enemy threats down. A most interesting weapon!",
   "DisplayCategory": 1,
   "ComponentStatsId": 1,
