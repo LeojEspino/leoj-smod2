@@ -3,12 +3,28 @@
   "Id": 100099,
   "Body": {
     "Size": 2.0,
-    "Length": 5.0,
-    "Velocity": 100.0,
     "ParentVelocityEffect": 0.0,
     "Range": 5.0,
-    "BulletPrefab": 19
+    "Lifetime": 0.5,
+    "BulletPrefab": 100031
   },
+  "Controller": {
+    "Type": 3,
+    "StartingVelocityModifier": 0.1,
+    "Size": "1 - (t*2)",
+    "Length": "IF(t<0.1, t*100, 10)"
+  },
+  "Triggers": [
+    {
+      "Condition": 1,
+      "EffectType": 2,
+      "Ammunition": 1000422,
+      "Color": "#00000000",
+      "Quantity": 2,
+      "Rotation": "0",
+      "OffsetX": "i*10"
+    }
+  ],
   "ImpactType": 1,
   "Effects": [
     {

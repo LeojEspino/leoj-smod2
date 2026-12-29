@@ -1,0 +1,32 @@
+{
+  "ItemType": 25,
+  "Id": 1000424,
+  "Body": {
+    "Size": 0.1,
+    "Lifetime": 1.0
+  },
+  "Triggers": [
+    {
+      "Condition": 1,
+      "EffectType": 2,
+      "Ammunition": 1000425,
+      "Color": "#00000000",
+      "Quantity": 2,
+      "Rotation": "RANDOM(0, 360)",
+      "OffsetX": "RANDOM(-5, 5)",
+      "OffsetY": "RANDOM(-5, 5)"
+    },
+    {
+      "Condition": 1,
+      "EffectType": 2,
+      "Ammunition": 1000425,
+      "Color": "#00000000",
+      "Size": 2.0,
+      "PowerMultiplier": 2.0,
+      "Rotation": "RANDOM(0, 360)",
+      "OffsetX": "RANDOM(-2.5, 2.5)",
+      "OffsetY": "RANDOM(-2.5, 2.5)"
+    }
+  ],
+  "ImpactType": 1
+}
