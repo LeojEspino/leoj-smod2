@@ -1,8 +1,8 @@
 {
   "ItemType": 1,
   "Id": 653000,
-  "Name": "<Unstable> Hypergen Lance",
-  "Description": "This is a built-in weapon of the Sentinel.\n\nApparently, this weapon fires an unstable, potent beam which can give the Sentinel fire coverage toward its sides. Impressive!",
+  "Name": "<Unstable> Lightning Lance",
+  "Description": "This is a built-in weapon of the Sentinel.\n\nApparently, this weapon fires an unstable, potent beam which can give the Sentinel fire coverage toward its sides. Awesome!",
   "DisplayCategory": 1,
   "ComponentStatsId": 1,
   "Faction": 10001,
