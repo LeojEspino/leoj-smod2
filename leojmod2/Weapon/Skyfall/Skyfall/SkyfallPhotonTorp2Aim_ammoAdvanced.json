@@ -3,9 +3,9 @@
   "Id": 2078042,
   "Body": {
     "Size": 1.0,
+    "Velocity": 300.0,
     "ParentVelocityEffect": 0.0,
     "AttachedToParent": true,
-    "Velocity": 300.0,
     "Range": 20.0,
     "Lifetime": 30.0,
     "BulletPrefab": 666666

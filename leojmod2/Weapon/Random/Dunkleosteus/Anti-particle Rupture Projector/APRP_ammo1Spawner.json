@@ -1,0 +1,62 @@
+{
+  "ItemType": 25,
+  "Id": 10221,
+  "Body": {
+    "Size": 0.1,
+    "Lifetime": 5.0,
+    "ParentVelocityEffect": 0.0,
+    "Color": "#7AF8FF"
+  },
+  "Controller": {
+    "StartingVelocityModifier": 0.1
+  },
+  "Triggers": [
+    {
+      "Condition": 1,
+      "EffectType": 2,
+      "Ammunition": 10222,
+      "Quantity": 4,
+      "Color": "#7AFFC3",
+      "ColorMode": 1,
+      "Rotation": "0+i*90",
+      "OffsetX": "0"
+    },
+    {
+      "Condition": 1,
+      "EffectType": 2,
+      "Ammunition": 10222,
+      "Quantity": 4,
+      "Color": "#7AB6FF",
+      "ColorMode": 1,
+      "Rotation": "45+i*90",
+      "OffsetX": "0"
+    },
+    {
+      "Condition": 5,
+      "EffectType": 2,
+      "Ammunition": 10223,
+      "Quantity": 1
+    },
+    {
+      "Condition": 5,
+      "EffectType": 2,
+      "Ammunition": 10224,
+      "Quantity": 4,
+      "Color": "#7AFFC3",
+      "ColorMode": 1,
+      "Rotation": "0+i*90",
+      "OffsetX": "0"
+    },
+    {
+      "Condition": 5,
+      "EffectType": 2,
+      "Ammunition": 10224,
+      "Quantity": 4,
+      "Color": "#7AB6FF",
+      "ColorMode": 1,
+      "Rotation": "45+i*90",
+      "OffsetX": "0"
+    }
+  ],
+  "ImpactType": 1
+}

@@ -11,5 +11,16 @@
   "CellType": "4",
   "WeaponId": 10210,
   "AmmunitionId": 10210,
-  "WeaponSlotType": "M"
+  "WeaponSlotType": "M",
+  "PossibleModifications": [
+    13,
+    8,
+    16,
+    5,
+    2,
+    7,
+    1,
+    66,
+    21
+  ]
 }

@@ -44,8 +44,6 @@
       "Position": {
         "x": 0.7142857
       },
-      "AutoAimingArc": 25.0,
-      "RotationSpeed": 180.0,
       "WeaponClass": "CML"
     },
     {
@@ -53,8 +51,6 @@
         "x": 0.6428571,
         "y": 0.3928571
       },
-      "AutoAimingArc": 20.0,
-      "RotationSpeed": 180.0,
       "WeaponClass": "CM"
     },
     {
@@ -62,8 +58,6 @@
         "x": 0.642857134,
         "y": -0.392857134
       },
-      "AutoAimingArc": 20.0,
-      "RotationSpeed": 180.0,
       "WeaponClass": "CM"
     },
     {
@@ -71,8 +65,6 @@
         "x": 0.1428571,
         "y": 0.632
       },
-      "AutoAimingArc": 15.0,
-      "RotationSpeed": 180.0,
       "WeaponClass": "MT"
     },
     {
@@ -80,8 +72,6 @@
         "x": 0.1428571,
         "y": -0.632
       },
-      "AutoAimingArc": 15.0,
-      "RotationSpeed": 180.0,
       "WeaponClass": "MT"
     },
     {
