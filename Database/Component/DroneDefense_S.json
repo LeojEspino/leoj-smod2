@@ -2,7 +2,7 @@
   "ItemType": 1,
   "Id": 192,
   "Name": "$DroneDefense_S",
-  "Description": "Slightly enhances drone defense capabilities.\n\nInterferes with drone reconstruction, increasing reconstruction time in the event of drone losses.",
+  "Description": "Slightly enhances drone defense capabilities.\n\nInterferes with drone reconstruction, increasing reconstruction time in the event of drone losses.\n\nFor those who feel their swarms are too fragile, these packages consist of automated refitters that can bolt on heavier armor without compromising on speed, allowing heavier drones that can take a beating from enemy fire.",
   "DisplayCategory": 5,
   "Availability": 1,
   "ComponentStatsId": 192,

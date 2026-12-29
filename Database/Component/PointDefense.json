@@ -2,7 +2,7 @@
   "ItemType": 1,
   "Id": 73,
   "Name": "$PointDefense",
-  "Description": "Automatically fires toward hostiles, damaging drones and destroying projectiles within it's range.",
+  "Description": "Automatically fires toward hostiles, damaging drones and destroying projectiles within it's range.\n\nAs the conventional weapon system and it's targeting is not equipped to intercept projectiles and weapons, both of which could be deadly, specialized point defense and targeting systems were developed, and engineered by the Veniri as a single, compact package to mount on their ships, allowing them to intercept most fire automatically without necessitating aiming their weapons manually.\n\nThe nature of such a compact system, however, being designed for light fire and missiles, tends to drain large amounts of ship power when exposed to heavy amounts of open fire, or particularly durable missiles, turning a great strength into a great weakness.",
   "DisplayCategory": 2,
   "Availability": 1,
   "ComponentStatsId": 3,

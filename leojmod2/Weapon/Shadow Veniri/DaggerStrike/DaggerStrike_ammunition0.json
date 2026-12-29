@@ -21,6 +21,7 @@
       "AudioClip": "cinqsinc_2_1-1",
       "Ammunition": 100098,
       "Color": "#00000000",
+      "ColorMode": 1,
       "Rotation": "0"
     },
     {

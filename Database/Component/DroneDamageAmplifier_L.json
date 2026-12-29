@@ -2,7 +2,7 @@
   "ItemType": 1,
   "Id": 184,
   "Name": "$DroneDamageAmplifier_L",
-  "Description": "Greatly enhances drone offensive capabilities.\n\nInterferes with drone reconstruction, increasing reconstruction time in the event of drone losses.",
+  "Description": "Greatly enhances drone offensive capabilities.\n\nInterferes with drone reconstruction, increasing reconstruction time in the event of drone losses.\n\nDespite drone-based weaponry being quite young, many factions have rapidly developed into this branch of weapon systems and thus have developed their own drones. The Sayjix and their manufacturers capitalized on the advent of drone weapons by developing and exporting these versatile combat packages. This particular one is packed to the brim with the most advanced drone-weapons control, and the heaviest arms possible for refitting.",
   "DisplayCategory": 5,
   "Availability": 1,
   "ComponentStatsId": 184,

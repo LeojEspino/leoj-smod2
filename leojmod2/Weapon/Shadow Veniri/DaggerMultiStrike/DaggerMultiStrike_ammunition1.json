@@ -3,6 +3,7 @@
   "Id": 1000101,
   "Body": {
     "Size": 0.1,
+    "Velocity": 25.0,
     "ParentVelocityEffect": 0.0,
     "Range": 999.0,
     "Lifetime": 0.4,
@@ -13,12 +14,24 @@
       "Condition": 8,
       "EffectType": 2,
       "AudioClip": "cinqsinc_2_1-1",
-      "Ammunition": 100099,
+      "Ammunition": 1000423,
       "Color": "#00000000",
       "Cooldown": 0.1,
       "PowerMultiplier": 0.5,
-      "Rotation": "RANDOM(0, 360)",
-      "OffsetX": "-5"
+      "Rotation": "RANDOM(30, 160)",
+      "OffsetX": "RANDOM(-1, -3)",
+      "OffsetY": "RANDOM(-3, 3)"
+    },
+    {
+      "Condition": 8,
+      "EffectType": 2,
+      "Ammunition": 1000423,
+      "Color": "#00000000",
+      "Cooldown": 0.1,
+      "PowerMultiplier": 0.5,
+      "Rotation": "RANDOM(-160, -30)",
+      "OffsetX": "RANDOM(-1, -3)",
+      "OffsetY": "RANDOM(-3, 3)"
     }
   ],
   "ImpactType": 2

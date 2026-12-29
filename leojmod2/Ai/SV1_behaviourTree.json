@@ -1,0 +1,65 @@
+{
+  "ItemType": 28,
+  "Id": 10005,
+  "RootNode": {
+    "Type": 2,
+    "Nodes": [
+      {
+        "Type": 130
+      },
+      {
+        "Type": 1,
+        "ItemId": 103
+      },
+      {
+        "Type": 3,
+        "Nodes": [
+          {
+            "Type": 50,
+            "MinValue": 1.0
+          },
+          {
+            "Type": 103
+          },
+          {
+            "Type": 100,
+            "MinValue": 0.5,
+            "MaxValue": 0.0
+          },
+          {
+            "Type": 1,
+            "ItemId": 104
+          }
+        ]
+      },
+      {
+        "Type": 3,
+        "Nodes": [
+          {
+            "Type": 56
+          },
+          {
+            "Type": 6,
+            "Node": {
+              "Type": 50,
+              "MinValue": 1.0
+            }
+          },
+          {
+            "Type": 124,
+            "MinValue": 10.0,
+            "MaxValue": 15.0
+          },
+          {
+            "Type": 150,
+            "MinValue": 1.0
+          }
+        ]
+      },
+      {
+        "Type": 1,
+        "ItemId": 115
+      }
+    ]
+  }
+}

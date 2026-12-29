@@ -2,7 +2,7 @@
   "ItemType": 1,
   "Id": 185,
   "Name": "$DroneDamageAmplifier_M",
-  "Description": "Moderately enhances drone offensive capabilities.\n\nInterferes with drone reconstruction, increasing reconstruction time in the event of drone losses.",
+  "Description": "Moderately enhances drone offensive capabilities.\n\nInterferes with drone reconstruction, increasing reconstruction time in the event of drone losses.\n\nThis rather compact package consists of centralized weapons control for much more precise strikes, and heavier munitions and equipment for rearming drone and fighterswarms alike. The package, however, can interfere with drone repairs and reconstruction, having to divert manpower for such tasks.",
   "DisplayCategory": 5,
   "Availability": 1,
   "ComponentStatsId": 185,
