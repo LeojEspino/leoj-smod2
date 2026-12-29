@@ -46,7 +46,7 @@
   ],
   "Effects": [
     {
-      "DamageType": 1,
+      "DamageType": 2,
       "Power": 500.0,
       "Factor": 1.0
     }
