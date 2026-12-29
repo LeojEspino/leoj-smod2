@@ -82,7 +82,7 @@
       "Position": {
         "x": 0.92
       },
-      "AutoAimingArc": 10.0,
+      "AutoAimingArc": 45.0,
       "WeaponClass": "B"
     },
     {

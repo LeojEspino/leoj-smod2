@@ -1,0 +1,30 @@
+{
+  "ItemType": 25,
+  "Id": 1000413,
+  "Body": {
+    "Size": 1.0,
+    "ParentVelocityEffect": 0.0,
+    "Lifetime": 0.2
+  },
+  "Triggers": [
+    {
+      "Condition": 1,
+      "EffectType": 2,
+      "Ammunition": 1000410,
+      "Color": "#00000000",
+      "Quantity": 1,
+      "Rotation": "RANDOM(0, 360)",
+      "OffsetX": "0"
+    },
+    {
+      "Condition": 1,
+      "EffectType": 2,
+      "Ammunition": 1000414,
+      "Color": "#00000000",
+      "Quantity": 1,
+      "Rotation": "RANDOM(135, 225)",
+      "OffsetX": "0"
+    }
+  ],
+  "ImpactType": 1
+}

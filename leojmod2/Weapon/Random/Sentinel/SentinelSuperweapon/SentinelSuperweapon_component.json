@@ -1,0 +1,16 @@
+{
+  "ItemType": 1,
+  "Id": 654000,
+  "Name": "Super <NOVA> Bolter",
+  "Description": "This is an undistributable weapon of the Sentinel.\n\nThis impressive weapon is able to shoot a bolt which is designed to defend against capital ships. One shot out of this weapon would be enough to bring a Leviathan down to more than 75% of its HP down, or worse, the bolter one-shots it.",
+  "DisplayCategory": 1,
+  "ComponentStatsId": 1,
+  "Faction": 10001,
+  "Icon": "firework",
+  "Color": "#FFE97F",
+  "Layout": "1110111011101110",
+  "CellType": "4",
+  "WeaponId": 654000,
+  "AmmunitionId": 654000,
+  "WeaponSlotType": "C"
+}

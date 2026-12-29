@@ -29,6 +29,18 @@
     },
     {
       "Id": 2,
+      "Type": 10,
+      "Message": "hello bro",
+      "Character": 67500,
+      "Actions": [
+        {
+          "TargetNode": 3,
+          "ButtonText": "hello bro"
+        }
+      ]
+    },
+    {
+      "Id": 3,
       "Type": 35,
       "DefaultTransition": 999,
       "Loot": 67503

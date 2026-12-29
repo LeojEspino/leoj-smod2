@@ -5,7 +5,7 @@
   "ShipId": 750000,
   "AvailableForPlayer": true,
   "AvailableForEnemy": true,
-  "DifficultyClass": 1,
+  "DifficultyClass": 2,
   "BuildFaction": 0,
   "CustomAI": 0,
   "Components": [
@@ -25,7 +25,7 @@
       "Quality": 5,
       "X": 16,
       "Y": 3,
-      "BarrelId": -1,
+      "BarrelId": 0,
       "Behaviour": 0,
       "KeyBinding": 0
     },
@@ -35,7 +35,7 @@
       "Quality": 5,
       "X": 16,
       "Y": 6,
-      "BarrelId": -1,
+      "BarrelId": 0,
       "Behaviour": 0,
       "KeyBinding": 0
     },
@@ -55,7 +55,7 @@
       "Quality": 5,
       "X": 15,
       "Y": 9,
-      "BarrelId": -1,
+      "BarrelId": 0,
       "Behaviour": 0,
       "KeyBinding": 0
     },
@@ -65,7 +65,7 @@
       "Quality": 5,
       "X": 18,
       "Y": 9,
-      "BarrelId": -1,
+      "BarrelId": 0,
       "Behaviour": 0,
       "KeyBinding": 0
     },
@@ -85,7 +85,7 @@
       "Quality": 5,
       "X": 18,
       "Y": 11,
-      "BarrelId": -1,
+      "BarrelId": 0,
       "Behaviour": 0,
       "KeyBinding": 0
     },
@@ -95,7 +95,7 @@
       "Quality": 5,
       "X": 15,
       "Y": 12,
-      "BarrelId": -1,
+      "BarrelId": 0,
       "Behaviour": 0,
       "KeyBinding": 0
     },
@@ -105,7 +105,7 @@
       "Quality": 5,
       "X": 18,
       "Y": 13,
-      "BarrelId": -1,
+      "BarrelId": 0,
       "Behaviour": 0,
       "KeyBinding": 0
     },
@@ -125,7 +125,7 @@
       "Quality": 5,
       "X": 14,
       "Y": 15,
-      "BarrelId": -1,
+      "BarrelId": 0,
       "Behaviour": 0,
       "KeyBinding": 0
     },
@@ -135,7 +135,7 @@
       "Quality": 5,
       "X": 18,
       "Y": 15,
-      "BarrelId": -1,
+      "BarrelId": 0,
       "Behaviour": 0,
       "KeyBinding": 0
     },
@@ -155,7 +155,7 @@
       "Quality": 5,
       "X": 13,
       "Y": 18,
-      "BarrelId": -1,
+      "BarrelId": 0,
       "Behaviour": 0,
       "KeyBinding": 0
     },
@@ -165,7 +165,7 @@
       "Quality": 5,
       "X": 16,
       "Y": 18,
-      "BarrelId": -1,
+      "BarrelId": 0,
       "Behaviour": 0,
       "KeyBinding": 0
     },
@@ -175,7 +175,7 @@
       "Quality": 5,
       "X": 19,
       "Y": 18,
-      "BarrelId": -1,
+      "BarrelId": 0,
       "Behaviour": 0,
       "KeyBinding": 0
     },
@@ -185,7 +185,7 @@
       "Quality": 5,
       "X": 13,
       "Y": 21,
-      "BarrelId": -1,
+      "BarrelId": 0,
       "Behaviour": 0,
       "KeyBinding": 0
     },
@@ -195,7 +195,7 @@
       "Quality": 5,
       "X": 16,
       "Y": 21,
-      "BarrelId": -1,
+      "BarrelId": 0,
       "Behaviour": 0,
       "KeyBinding": 0
     },
@@ -225,7 +225,7 @@
       "Quality": 5,
       "X": 12,
       "Y": 27,
-      "BarrelId": -1,
+      "BarrelId": 0,
       "Behaviour": 0,
       "KeyBinding": 0
     },
@@ -245,7 +245,7 @@
       "Quality": 5,
       "X": 17,
       "Y": 29,
-      "BarrelId": -1,
+      "BarrelId": 0,
       "Behaviour": 0,
       "KeyBinding": 2
     },
@@ -255,7 +255,7 @@
       "Quality": 5,
       "X": 20,
       "Y": 29,
-      "BarrelId": -1,
+      "BarrelId": 0,
       "Behaviour": 0,
       "KeyBinding": 0
     },
@@ -275,7 +275,7 @@
       "Quality": 5,
       "X": 11,
       "Y": 32,
-      "BarrelId": -1,
+      "BarrelId": 0,
       "Behaviour": 0,
       "KeyBinding": 0
     },
@@ -285,7 +285,7 @@
       "Quality": 5,
       "X": 14,
       "Y": 32,
-      "BarrelId": -1,
+      "BarrelId": 0,
       "Behaviour": 0,
       "KeyBinding": 0
     },
@@ -295,7 +295,7 @@
       "Quality": 5,
       "X": 17,
       "Y": 32,
-      "BarrelId": -1,
+      "BarrelId": 0,
       "Behaviour": 0,
       "KeyBinding": 3
     },
@@ -305,7 +305,7 @@
       "Quality": 5,
       "X": 18,
       "Y": 32,
-      "BarrelId": -1,
+      "BarrelId": 0,
       "Behaviour": 0,
       "KeyBinding": 0
     },
@@ -315,7 +315,7 @@
       "Quality": 5,
       "X": 21,
       "Y": 32,
-      "BarrelId": -1,
+      "BarrelId": 0,
       "Behaviour": 0,
       "KeyBinding": 0
     }
