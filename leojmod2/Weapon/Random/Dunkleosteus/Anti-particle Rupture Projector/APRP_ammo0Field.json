@@ -1,0 +1,30 @@
+{
+  "ItemType": 25,
+  "Id": 10220,
+  "Body": {
+    "Size": 1.5,
+    "Velocity": 22.0,
+    "Range": 40.0,
+    "BulletPrefab": 10220,
+    "Color": "#7AF8FF"
+  },
+  "Controller": {
+    "StartingVelocityModifier": 0.1
+  },
+  "Triggers": [
+    {
+      "SyncLifetimeWithBullet": true,
+      "Condition": 1,
+      "EffectType": 1,
+      "VisualEffect": 600,
+      "AudioClip": "shot_01",
+      "Size": 2.0
+    },
+    {
+      "Condition": 2,
+      "EffectType": 2,
+      "Ammunition": 10221,
+      "Quantity": 1
+    }
+  ]
+}

@@ -4,10 +4,11 @@
   "Body": {
     "Size": 1.0,
     "AttachedToParent": true,
-    "Range": 45.0,
+    "Range": 180.0,
     "Lifetime": 0.01,
     "Color": "#D6FEEB",
     "BulletPrefab": 666666,
+    "EnergyCost": 80.0,
     "AiBulletBehavior": 1
   },
   "Triggers": [

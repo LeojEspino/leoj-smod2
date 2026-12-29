@@ -1,0 +1,25 @@
+{
+  "ItemType": 1,
+  "Id": 10220,
+  "Name": "Anti-particle Rupture Projector",
+  "Description": "This strange weapon fires a field containing matters in a very high energy state. Upon impact, the energy barrier bursts off, and soon follows a violent burst of energy.",
+  "DisplayCategory": 1,
+  "ComponentStatsId": 1,
+  "Icon": "GasCannon.png",
+  "Color": "#7AF8FF",
+  "Layout": "111111111",
+  "CellType": "4",
+  "WeaponId": 10220,
+  "AmmunitionId": 10220,
+  "WeaponSlotType": "S",
+  "PossibleModifications": [
+    13,
+    8,
+    16,
+    5,
+    2,
+    7,
+    1,
+    66
+  ]
+}

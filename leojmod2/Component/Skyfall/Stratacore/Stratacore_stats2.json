@@ -4,5 +4,5 @@
   "EnergyPoints": 40.0,
   "EnergyRechargeRate": 30.0,
   "Weight": 600.0,
-  "WeaponEnergyCostModifier": 0.2
+  "WeaponEnergyCostModifier": 0.1
 }

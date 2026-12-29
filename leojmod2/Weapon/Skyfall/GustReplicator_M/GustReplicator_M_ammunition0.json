@@ -4,13 +4,13 @@
   "Body": {
     "Size": 1.0,
     "Velocity": 15.0,
-    "Range": 100.0,
-    "Lifetime": 30.0,
+    "Range": 180.0,
+    "Lifetime": 20.0,
     "Weight": 0.5,
     "HitPoints": 45,
     "Color": "#7FFFFF",
     "BulletPrefab": 207100,
-    "EnergyCost": 10.0,
+    "EnergyCost": 70.0,
     "AiBulletBehavior": 1
   },
   "Controller": {

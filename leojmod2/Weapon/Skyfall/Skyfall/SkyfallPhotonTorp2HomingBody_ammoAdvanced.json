@@ -4,7 +4,7 @@
   "Body": {
     "Size": 1.0,
     "Velocity": 20.0,
-    "Range": 90.0,
+    "Range": 95.0,
     "Weight": 0.65,
     "BulletPrefab": 666666,
     "AiBulletBehavior": 1
@@ -22,7 +22,9 @@
       "Color": "#00000000",
       "Quantity": 1,
       "Size": 1.0,
+      "Cooldown": 1.0,
       "PowerMultiplier": 1.0
     }
-  ]
+  ],
+  "ImpactType": 1
 }

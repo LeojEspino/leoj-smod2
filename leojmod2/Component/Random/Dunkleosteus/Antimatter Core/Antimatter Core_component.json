@@ -1,10 +1,10 @@
 {
   "ItemType": 1,
-  "Id": 10220,
+  "Id": 10260,
   "Name": "Antimatter Core",
   "Description": "An ancient and extraordinary reactor whose method of production was lost since The fall of the Old Bushrak Hegemony.\nIt generates power using incredibly unstable, concentrated forms of antimatter, despite not being designed for such, as the original materials and method of energy production were lost to time, nowhere to be found.\n\nIn spite of how dangerous it's haphazard antimatter containment systems are, it remains used exclusively by the Dunkleosteus and it's captain.\n[Sprite by Fooper.]",
   "DisplayCategory": 3,
-  "ComponentStatsId": 10220,
+  "ComponentStatsId": 10260,
   "Icon": "AMC.png",
   "Layout": "0011100011111011111111111111111111101111100011100",
   "CellType": "2",

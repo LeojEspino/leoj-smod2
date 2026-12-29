@@ -1,0 +1,43 @@
+{
+  "ItemType": 25,
+  "Id": 1000412,
+  "Body": {
+    "Size": 2.0,
+    "Velocity": 20.0,
+    "ParentVelocityEffect": 0.0,
+    "Range": 10.0,
+    "Lifetime": 0.1,
+    "BulletPrefab": 100029
+  },
+  "Triggers": [
+    {
+      "Condition": 3,
+      "EffectType": 2,
+      "Ammunition": 1000412,
+      "Color": "#00000000",
+      "Cooldown": 0.1,
+      "MaxNestingLevel": 100,
+      "OffsetX": "0.05"
+    },
+    {
+      "Condition": 1,
+      "EffectType": 2,
+      "Ammunition": 1000413,
+      "Color": "#00000000",
+      "Quantity": 2,
+      "Rotation": "0",
+      "OffsetX": "1"
+    },
+    {
+      "Condition": 1,
+      "EffectType": 1,
+      "AudioClip": "damper_field_loop*",
+      "Color": "#00000000"
+    }
+  ],
+  "Effects": [
+    {
+      "Power": 1.5
+    }
+  ]
+}

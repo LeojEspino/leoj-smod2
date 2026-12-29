@@ -1,0 +1,27 @@
+{
+  "ItemType": 25,
+  "Id": 10222,
+  "Body": {
+    "Size": 1.0,
+    "Lifetime": 5.0,
+    "BulletPrefab": 10220,
+    "Color": "#7AF8FF"
+  },
+  "Controller": {
+    "Type": 3,
+    "StartingVelocityModifier": 0.1,
+    "X": "IF(t<2.5, 2*t*SIN(2 * 3.1416 * t), 2*-(5-t)*SIN(2 * 3.1416 * (4-t)))",
+    "Y": "IF(t<2.5, 2*t*COS(2 * 3.1416 * t), 2*(5-t)*COS(2 * 3.1416 * t))"
+  },
+  "Triggers": [
+    {
+      "SyncLifetimeWithBullet": true,
+      "Condition": 1,
+      "EffectType": 1,
+      "VisualEffect": 600,
+      "AudioClip": "shot_01",
+      "Size": 2.0
+    }
+  ],
+  "ImpactType": 1
+}

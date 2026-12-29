@@ -1,0 +1,37 @@
+{
+  "ItemType": 25,
+  "Id": 1000421,
+  "Body": {
+    "Size": 10.0,
+    "Range": 50.0,
+    "Lifetime": 1.0,
+    "BulletPrefab": 100032
+  },
+  "Controller": {
+    "Type": 3,
+    "StartingVelocityModifier": 0.1,
+    "Size": "1-t",
+    "Length": "50"
+  },
+  "Triggers": [
+    {
+      "Condition": 1,
+      "EffectType": 2,
+      "Ammunition": 1000424,
+      "Color": "#00000000",
+      "Quantity": 20,
+      "Rotation": "0",
+      "OffsetX": "RANDOM(10, 40)"
+    }
+  ],
+  "ImpactType": 1,
+  "Effects": [
+    {
+      "Power": 40.0
+    },
+    {
+      "Type": 5,
+      "Power": 40.0
+    }
+  ]
+}

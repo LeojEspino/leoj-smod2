@@ -34,7 +34,7 @@
   "Effects": [
     {
       "DamageType": 1,
-      "Power": 20.0
+      "Power": 300.0
     },
     {
       "Type": 11,

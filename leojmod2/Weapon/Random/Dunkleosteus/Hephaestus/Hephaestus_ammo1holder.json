@@ -20,7 +20,7 @@
       "Ammunition": 10202,
       "Quantity": 1,
       "Cooldown": 0.45,
-      "Rotation": "RANDOM(-12,12)"
+      "Rotation": "RANDOM(-5,5)"
     }
   ],
   "ImpactType": 1,

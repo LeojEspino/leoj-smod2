@@ -5,10 +5,11 @@
     "DetonateWhenDestroyed": false,
     "Size": 1.0,
     "AttachedToParent": true,
-    "Range": 45.0,
+    "Range": 180.0,
     "Lifetime": 0.01,
     "Color": "#D6FEEB",
     "BulletPrefab": 666666,
+    "EnergyCost": 30.0,
     "AiBulletBehavior": 1
   },
   "Triggers": [
@@ -16,7 +17,7 @@
       "Condition": 1,
       "EffectType": 2,
       "Ammunition": 207901,
-      "Quantity": 3,
+      "Quantity": 2,
       "Size": 1.0,
       "PowerMultiplier": 1.0,
       "Rotation": "RANDOM(-45,45)"

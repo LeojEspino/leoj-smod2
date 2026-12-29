@@ -1,0 +1,39 @@
+{
+  "ItemType": 28,
+  "Id": 10006,
+  "RootNode": {
+    "Type": 2,
+    "Nodes": [
+      {
+        "Type": 130
+      },
+      {
+        "Type": 1,
+        "ItemId": 103
+      },
+      {
+        "Type": 3,
+        "Nodes": [
+          {
+            "Type": 100,
+            "MinValue": 0.5,
+            "MaxValue": 0.0
+          },
+          {
+            "Type": 124,
+            "MinValue": 10.0,
+            "MaxValue": 15.0
+          },
+          {
+            "Type": 150,
+            "MinValue": 1.0
+          }
+        ]
+      },
+      {
+        "Type": 1,
+        "ItemId": 115
+      }
+    ]
+  }
+}

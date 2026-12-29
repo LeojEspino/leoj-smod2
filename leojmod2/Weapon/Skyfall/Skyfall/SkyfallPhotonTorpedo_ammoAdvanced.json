@@ -12,9 +12,8 @@
   "Controller": {
     "Type": 3,
     "StartingVelocityModifier": 0.1,
-    "X": "t*30",
-    "Y": "2.5*SIN(4.5*t)",
-    "Rotation": "t*60"
+    "X": "2.0*COS(6.0*t)",
+    "Y": "2.0*SIN(6.0*t)"
   },
   "Triggers": [
     {
@@ -32,7 +31,8 @@
       "Color": "#00000000",
       "Quantity": 1,
       "Size": 4.25,
-      "PowerMultiplier": 15.0
+      "Cooldown": 1.0,
+      "PowerMultiplier": 40.0
     },
     {
       "Condition": 8,
@@ -50,6 +50,7 @@
       "Color": "#00000000",
       "Quantity": 1,
       "Size": 1.0,
+      "Cooldown": 1.0,
       "PowerMultiplier": 1.0
     }
   ],

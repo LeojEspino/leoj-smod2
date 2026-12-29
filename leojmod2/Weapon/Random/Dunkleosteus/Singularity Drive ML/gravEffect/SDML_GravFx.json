@@ -1,0 +1,29 @@
+{
+  "ItemType": 26,
+  "Id": 10210,
+  "Elements": [
+    {
+      "Type": 1,
+      "Image": "SDML_storm.png",
+      "Size": 1.0,
+      "GrowthRate": -1.0,
+      "TurnRate": 60.0
+    },
+    {
+      "Type": 9,
+      "Image": "SDML_circleblur.png",
+      "Quantity": 3,
+      "ColorMode": 1,
+      "Color": "#111111",
+      "Size": 0.25,
+      "GrowthRate": -1.0
+    },
+    {
+      "Type": 1,
+      "Image": "SDML_pullwave.png",
+      "Size": 2.0,
+      "GrowthRate": -1.0,
+      "TurnRate": -120.0
+    }
+  ]
+}

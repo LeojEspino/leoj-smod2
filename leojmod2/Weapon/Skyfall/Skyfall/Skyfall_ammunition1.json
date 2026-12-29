@@ -4,7 +4,7 @@
   "Body": {
     "Size": 1.0,
     "AttachedToParent": true,
-    "Lifetime": 6.0,
+    "Lifetime": 7.0,
     "BulletPrefab": 19,
     "AiBulletBehavior": 2
   },

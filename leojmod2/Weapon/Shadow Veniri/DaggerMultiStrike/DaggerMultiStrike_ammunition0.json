@@ -25,14 +25,15 @@
       "Condition": 1,
       "EffectType": 2,
       "Ammunition": 100099,
-      "Color": "#00000000"
+      "Color": "#00000000",
+      "PowerMultiplier": 2.0
     },
     {
       "Condition": 1,
       "EffectType": 2,
       "Ammunition": 1000101,
       "Color": "#00000000",
-      "OffsetX": "5"
+      "OffsetX": "1"
     }
   ]
 }
