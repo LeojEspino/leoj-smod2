@@ -4,5 +4,5 @@
   "FireRate": 0.0275,
   "ActivationType": 1,
   "ShotEffectPrefab": "FlashAdditive",
-  "ControlButtonIcon": "controls_laser"
+  "ControlButtonIcon": "controls_shot"
 }

@@ -1,9 +1,8 @@
 {
   "ItemType": 3,
   "Id": 652000,
-  "WeaponClass": 4,
-  "FireRate": 0.25,
-  "Magazine": 3,
+  "FireRate": 0.35,
+  "Magazine": 1,
   "ActivationType": 1,
   "ShotSound": "shot_02",
   "ShotEffectPrefab": "FlashAdditive",

@@ -1,8 +1,8 @@
 {
   "ItemType": 1,
   "Id": 652000,
-  "Name": "Hyper Bolter Torpedo Launcher",
-  "Description": "This is an undistributable weapon of the Sentinel.\n\nThis is a multi-torpedo launcher which can track enemies. When launched, it shoots 3 small, speedy balls of light which will track the target and hit it with force.",
+  "Name": "<Relentless> Hardlight Bladed Torpedo Launcher",
+  "Description": "This is an undistributable weapon of the Sentinel.\n\nThis is a multi-torpedo launcher which can track enemies. When launched, it shoots a ball with 6 smaller balls on its sides, spinning with it and tracking the enemy down. It spins around the enemy at best. If it runs out of time, the torpedo will explode, and the 6 smaller ones will \"relentlessly\" aim and explode at you. Most graceful weapon!",
   "DisplayCategory": 1,
   "ComponentStatsId": 1,
   "Faction": 10001,
@@ -12,17 +12,5 @@
   "CellType": "4",
   "WeaponId": 652000,
   "AmmunitionId": 652000,
-  "WeaponSlotType": "T",
-  "PossibleModifications": [
-    14,
-    13,
-    8,
-    21,
-    16,
-    5,
-    2,
-    7,
-    1,
-    66
-  ]
+  "WeaponSlotType": "T"
 }

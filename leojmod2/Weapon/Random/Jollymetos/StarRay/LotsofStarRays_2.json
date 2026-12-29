@@ -40,6 +40,14 @@
       "Color": "#00000000",
       "Size": 1.0,
       "PowerMultiplier": 1.0
+    },
+    {
+      "Condition": 1,
+      "EffectType": 2,
+      "Ammunition": 775007,
+      "Color": "#00000000",
+      "Size": 75.0,
+      "PowerMultiplier": 1.0
     }
   ],
   "ImpactType": 1

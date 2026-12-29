@@ -14,7 +14,6 @@
       "Condition": 1,
       "EffectType": 1,
       "VisualEffect": 13,
-      "AudioClip": "hit_01",
       "Color": "#00000000",
       "Size": 1.0,
       "Lifetime": 1.0

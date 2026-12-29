@@ -2,12 +2,12 @@
   "ItemType": 25,
   "Id": 652000,
   "Body": {
-    "Size": 1.0,
+    "Size": 5.0,
     "Length": 1.0,
     "Velocity": 100.0,
     "ParentVelocityEffect": 0.0,
     "Range": 100.0,
-    "Lifetime": 3.0,
+    "Lifetime": 5.0,
     "Weight": 0.15,
     "Color": "#FFE97F",
     "BulletPrefab": 4,
@@ -21,12 +21,13 @@
   },
   "Triggers": [
     {
-      "Condition": 3,
+      "Condition": 5,
       "EffectType": 2,
+      "AudioClip": "explosion_05",
       "Ammunition": 652001,
       "Color": "#00000000",
-      "Size": 2.0,
-      "PowerMultiplier": 1.0
+      "Size": 8.0,
+      "PowerMultiplier": 2.5
     },
     {
       "Condition": 8,
@@ -36,12 +37,24 @@
       "Size": 2.0,
       "Lifetime": 1.0,
       "Cooldown": 1E-05
+    },
+    {
+      "Condition": 1,
+      "EffectType": 2,
+      "Ammunition": 652005,
+      "Color": "#00000000",
+      "Quantity": 6,
+      "Size": 1.0,
+      "PowerMultiplier": 1.0,
+      "Rotation": "0+i*60",
+      "OffsetX": "0"
     }
   ],
+  "ImpactType": 2,
   "Effects": [
     {
       "DamageType": 3,
-      "Power": 200.0,
+      "Power": 700.0,
       "Factor": 1.0
     }
   ]

@@ -8,8 +8,8 @@
     "Lifetime": 0.01,
     "Color": "#D6FEEB",
     "BulletPrefab": 666666,
-    "AiBulletBehavior": 1,
-    "EnergyCost": 80.0
+    "EnergyCost": 80.0,
+    "AiBulletBehavior": 1
   },
   "Triggers": [
     {

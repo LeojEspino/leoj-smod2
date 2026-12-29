@@ -24,6 +24,5 @@
       "Rotation": "RANDOM(-14,14)"
     }
   ],
-  "ImpactType": 1,
-  "Effects": []
+  "ImpactType": 1
 }

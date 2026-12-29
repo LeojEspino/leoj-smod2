@@ -5,7 +5,7 @@
     "Size": 10.0,
     "ParentVelocityEffect": 0.0,
     "AttachedToParent": true,
-    "Range": 50.0,
+    "Range": 75.0,
     "Lifetime": 4.75,
     "Weight": 1.0,
     "Color": "#FFD800",
@@ -34,6 +34,14 @@
       "Color": "#00000000",
       "Size": 1.0,
       "PowerMultiplier": 1.0
+    },
+    {
+      "Condition": 8,
+      "EffectType": 1,
+      "VisualEffect": 207700,
+      "Color": "#00000000",
+      "Size": 1.0,
+      "Cooldown": 1.0
     }
   ],
   "ImpactType": 1
