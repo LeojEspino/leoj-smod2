@@ -6,7 +6,8 @@
     "Velocity": 22.0,
     "Range": 40.0,
     "BulletPrefab": 10220,
-    "Color": "#7AF8FF"
+    "Color": "#7AF8FF",
+    "EnergyCost": 70.0
   },
   "Controller": {
     "StartingVelocityModifier": 0.1

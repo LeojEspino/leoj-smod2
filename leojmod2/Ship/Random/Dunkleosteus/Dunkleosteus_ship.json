@@ -94,7 +94,6 @@
     }
   ],
   "Features": {
-    "ShipWeightBonus": -0.2,
     "EquipmentWeightBonus": -0.2,
     "Regeneration": true
   },

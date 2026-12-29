@@ -6,8 +6,7 @@
     "ParentVelocityEffect": 0.0,
     "Lifetime": 0.5,
     "Color": "#B0BAFF",
-    "EnergyCost": 5.0,
-    "FriendlyFire": true
+    "EnergyCost": 5.0
   },
   "Controller": {
     "StartingVelocityModifier": 0.1
@@ -26,7 +25,7 @@
   "Effects": [
     {
       "DamageType": 1,
-      "Power": 50.0
+      "Power": 250.0
     }
   ]
 }

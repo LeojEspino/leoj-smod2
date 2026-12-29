@@ -2,11 +2,11 @@
   "ItemType": 25,
   "Id": 10210,
   "Body": {
-    "Size": 0.45,
+    "Size": 0.35,
     "Velocity": 14.0,
     "ParentVelocityEffect": 0.0,
     "Range": 100.0,
-    "HitPoints": 50,
+    "HitPoints": 20,
     "Color": "#EB7AFF",
     "BulletPrefab": 5004,
     "EnergyCost": 30.0,

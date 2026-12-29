@@ -1,0 +1,38 @@
+{
+  "ItemType": 25,
+  "Id": 10230,
+  "Body": {
+    "Size": 30.0,
+    "ParentVelocityEffect": 0.0,
+    "Lifetime": 2.0,
+    "Color": "#AD10C2",
+    "EnergyCost": 5.0
+  },
+  "Controller": {
+    "StartingVelocityModifier": 0.1
+  },
+  "Triggers": [
+    {
+      "Condition": 1,
+      "EffectType": 1,
+      "VisualEffect": 10230,
+      "AudioClip": "ded",
+      "Size": 1.0,
+      "Lifetime": 2.0
+    }
+  ],
+  "ImpactType": 2,
+  "Effects": [
+    {
+      "DamageType": 3,
+      "Power": 300.0
+    },
+    {
+      "DamageType": 1,
+      "Power": 600.0
+    },
+    {
+      "Power": 300.0
+    }
+  ]
+}

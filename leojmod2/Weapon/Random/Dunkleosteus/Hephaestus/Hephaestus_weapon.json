@@ -1,7 +1,7 @@
 {
   "ItemType": 3,
   "Id": 10200,
-  "FireRate": 1.08333325,
+  "FireRate": 0.075,
   "ActivationType": 1,
   "ControlButtonIcon": "controls_shot"
 }

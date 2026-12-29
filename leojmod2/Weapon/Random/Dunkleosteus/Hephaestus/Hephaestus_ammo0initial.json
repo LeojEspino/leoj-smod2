@@ -5,9 +5,10 @@
     "Size": 0.01,
     "Velocity": 15.0,
     "AttachedToParent": true,
-    "Range": 50.0,
+    "Range": 100.0,
     "Lifetime": 2.0,
-    "Color": "#FFA04D"
+    "Color": "#FFA04D",
+    "EnergyCost": 250.0
   },
   "Controller": {
     "StartingVelocityModifier": 0.1

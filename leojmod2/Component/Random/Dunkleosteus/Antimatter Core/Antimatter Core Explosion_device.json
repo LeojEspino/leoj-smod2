@@ -3,9 +3,8 @@
   "Id": 15004,
   "DeviceClass": 23,
   "ScaleEnergyWithShipSize": false,
-  "Power": 2.0,
+  "Power": 1.0,
   "Range": 30.0,
-  "Lifetime": 2.0,
-  "VisualEffect": 10001,
+  "AmmunitionId": 10230,
   "ControlButtonIcon": "controls_boost"
 }

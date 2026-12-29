@@ -4,7 +4,7 @@
   "Body": {
     "Size": 5.0,
     "Velocity": 15.0,
-    "Range": 50.0,
+    "Range": 100.0,
     "Color": "#FFD230",
     "BulletPrefab": 10200
   },
@@ -53,7 +53,7 @@
   ],
   "Effects": [
     {
-      "Power": 40.0
+      "Power": 300.0
     }
   ]
 }

@@ -70,15 +70,12 @@
     }
   ],
   "Features": {
-    "EnergyResistance": 1.0,
-    "KineticResistance": 0.75,
-    "HeatResistance": 0.75,
-    "ShipWeightBonus": -0.3,
+    "EnergyResistance": 0.6,
     "EquipmentWeightBonus": -0.3,
-    "VelocityBonus": 0.2,
+    "VelocityBonus": 0.3,
     "TurnRateBonus": 0.2,
-    "ArmorBonus": -0.1,
-    "EnergyBonus": 0.3
+    "ArmorBonus": -0.25,
+    "EnergyBonus": 0.25
   },
   "BuiltinDevices": []
 }
