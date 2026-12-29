@@ -9,7 +9,7 @@
     "Lifetime": 0.1,
     "Color": "#FFE97F",
     "BulletPrefab": 6,
-    "EnergyCost": 50.0,
+    "EnergyCost": 40.0,
     "AiBulletBehavior": 2
   },
   "Controller": {
@@ -30,8 +30,8 @@
   "ImpactType": 2,
   "Effects": [
     {
-      "DamageType": 3,
-      "Power": 150.0,
+      "DamageType": 1,
+      "Power": 140.0,
       "Factor": 1.0
     }
   ]

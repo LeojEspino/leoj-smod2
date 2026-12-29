@@ -4,11 +4,11 @@
   "Body": {
     "Size": 1.0,
     "Length": 1.0,
-    "Velocity": 100.0,
+    "Velocity": 30.0,
     "ParentVelocityEffect": 0.0,
     "AttachedToParent": true,
-    "Range": 100.0,
-    "Lifetime": 10.0,
+    "Range": 120.0,
+    "Lifetime": 4.0,
     "Color": "#FFE97F",
     "BulletPrefab": 4,
     "AiBulletBehavior": 1
@@ -40,7 +40,7 @@
   ],
   "Effects": [
     {
-      "DamageType": 3,
+      "DamageType": 1,
       "Power": 25.0,
       "Factor": 1.0
     }

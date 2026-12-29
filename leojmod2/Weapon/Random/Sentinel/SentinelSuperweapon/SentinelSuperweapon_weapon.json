@@ -1,7 +1,7 @@
 {
   "ItemType": 3,
   "Id": 654000,
-  "FireRate": 0.2,
+  "FireRate": 0.08,
   "ActivationType": 1,
   "ShotSound": "SlowPGun",
   "ShotEffectPrefab": "FlashAdditive",

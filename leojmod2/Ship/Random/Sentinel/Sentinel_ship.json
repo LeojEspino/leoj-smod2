@@ -5,7 +5,7 @@
   "ShipRarity": 3,
   "SizeClass": 3,
   "Name": "Sentinel",
-  "Description": "ENGINEER REPORT: \"This ship is of unknown origins, it most likely came from another universe which the Void gave to us. Other than that, this ship is quite an engineering marvel despite it's mysterious creation. It's able to destroy a capital ship within one shot out of it's superweapon, and its other weapons are phenomenally powerful. I don't even know if the weird zalgo faction is more mysterious than this ship, or if its the other way around.\"",
+  "Description": "Engineer report: \"This ship is of unknown origins. It most likely came from another universe, from which Void gave to us. Despite the mysterious origin, it is clear that this ship is quite an engineering marvel. It's able to safely pummel most enemies outside of their reach, and its other weapons cover any possible weaknesses. Between these red-black vessels that tampers with the mind, and this...thing, I am slowly losing the grip with what is common sense.\"",
   "Faction": 10001,
   "IconImage": "Sentinel1.png",
   "IconScale": 1.0,
@@ -78,8 +78,6 @@
       "Position": {
         "x": 0.19
       },
-      "AutoAimingArc": 10.0,
-      "RotationSpeed": 1000.0,
       "WeaponClass": "T"
     },
     {
@@ -104,15 +102,10 @@
     }
   ],
   "Features": {
-    "EnergyResistance": 0.5,
-    "KineticResistance": 0.5,
-    "HeatResistance": 0.5,
-    "ShipWeightBonus": -0.5,
-    "VelocityBonus": 0.5,
+    "ShipWeightBonus": -0.3,
+    "VelocityBonus": 0.33,
     "TurnRateBonus": 0.5,
-    "ArmorBonus": 0.1,
-    "ShieldBonus": 0.25,
-    "EnergyBonus": 1.0
+    "EnergyBonus": 0.8
   },
   "BuiltinDevices": []
 }

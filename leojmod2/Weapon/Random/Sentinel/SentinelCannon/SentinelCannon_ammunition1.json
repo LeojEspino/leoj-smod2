@@ -2,7 +2,7 @@
   "ItemType": 25,
   "Id": 651001,
   "Body": {
-    "Size": 1.0,
+    "Size": 1.5,
     "ParentVelocityEffect": 0.0,
     "Lifetime": 0.5
   },
@@ -23,7 +23,7 @@
   "Effects": [
     {
       "DamageType": 3,
-      "Power": 7.5
+      "Power": 5.0
     }
   ]
 }

@@ -6,11 +6,11 @@
     "Length": 1.0,
     "Velocity": 100.0,
     "ParentVelocityEffect": 0.0,
-    "Range": 50.0,
+    "Range": 20.0,
     "Weight": 0.1,
     "Color": "#FFE97F",
     "BulletPrefab": 20001,
-    "EnergyCost": 12.5
+    "EnergyCost": 4.0
   },
   "Controller": {
     "StartingVelocityModifier": 0.1
@@ -36,7 +36,7 @@
   ],
   "Effects": [
     {
-      "DamageType": 3,
+      "DamageType": 1,
       "Power": 10.0,
       "Factor": 1.0
     }

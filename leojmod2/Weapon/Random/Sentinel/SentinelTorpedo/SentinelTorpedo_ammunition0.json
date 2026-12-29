@@ -4,10 +4,9 @@
   "Body": {
     "Size": 5.0,
     "Length": 1.0,
-    "Velocity": 100.0,
+    "Velocity": 30.0,
     "ParentVelocityEffect": 0.0,
-    "Range": 100.0,
-    "Lifetime": 5.0,
+    "Range": 150.0,
     "Weight": 0.15,
     "Color": "#FFE97F",
     "BulletPrefab": 4,
@@ -27,7 +26,7 @@
       "Ammunition": 652001,
       "Color": "#00000000",
       "Size": 8.0,
-      "PowerMultiplier": 2.5
+      "PowerMultiplier": 3.0
     },
     {
       "Condition": 8,
@@ -53,8 +52,8 @@
   "ImpactType": 2,
   "Effects": [
     {
-      "DamageType": 3,
-      "Power": 700.0,
+      "DamageType": 1,
+      "Power": 500.0,
       "Factor": 1.0
     }
   ]

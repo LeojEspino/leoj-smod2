@@ -10,7 +10,7 @@
     "Weight": 0.5,
     "Color": "#FFE97F",
     "BulletPrefab": 20001,
-    "EnergyCost": 500.0
+    "EnergyCost": 400.0
   },
   "Controller": {
     "StartingVelocityModifier": 0.1
@@ -46,8 +46,8 @@
   ],
   "Effects": [
     {
-      "DamageType": 3,
-      "Power": 900.0,
+      "DamageType": 1,
+      "Power": 500.0,
       "Factor": 1.0
     }
   ]

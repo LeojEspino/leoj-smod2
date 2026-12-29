@@ -1,7 +1,7 @@
 {
   "ItemType": 3,
   "Id": 652000,
-  "FireRate": 0.35,
+  "FireRate": 0.2,
   "Magazine": 1,
   "ActivationType": 1,
   "ShotSound": "shot_02",

@@ -2,7 +2,7 @@
   "ItemType": 1,
   "Id": 653000,
   "Name": "<Unstable> Hypergen Lance",
-  "Description": "This is an undistributable weapon of the Sentinel.\n\nApparently, this weapon here shoots a unstably powerful hardlight beam which can defend the Sentinel from its sides. Impressive!",
+  "Description": "This is a built-in weapon of the Sentinel.\n\nApparently, this weapon fires an unstable, potent beam which can give the Sentinel fire coverage toward its sides. Impressive!",
   "DisplayCategory": 1,
   "ComponentStatsId": 1,
   "Faction": 10001,
