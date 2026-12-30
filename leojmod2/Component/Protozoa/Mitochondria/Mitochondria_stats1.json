@@ -1,9 +1,8 @@
 {
   "ItemType": 11,
   "Id": 20011,
-  "Type": 1,
-  "ArmorRepairRate": 0.3125,
-  "EnergyPoints": 0.625,
-  "EnergyRechargeRate": 3.0,
-  "Weight": 10.0
+  "ArmorRepairRate": 1.8,
+  "EnergyPoints": 7.2,
+  "EnergyRechargeRate": 21.6,
+  "Weight": 40.0
 }
