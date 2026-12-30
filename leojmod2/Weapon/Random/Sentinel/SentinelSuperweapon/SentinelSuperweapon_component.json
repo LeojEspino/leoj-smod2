@@ -2,7 +2,7 @@
   "ItemType": 1,
   "Id": 654000,
   "Name": "<Supernova> Bolter",
-  "Description": "This is a built-in weapon of the Sentinel.\n\nThis large cannon fires a large, fast bolt, dealing devastating damage. Intended to be used against capital ships, but it will pummel any vessels alike at a range that makes retaliation difficult.",
+  "Description": "This is a built-in weapon of the Sentinel.\n\nThis large cannon fires a large, fast bolt, dealing devastating damage. Intended to be used against capital ships, but it will pummel any vessels alike at a range that makes retaliation difficult. \n\nPretty much an anti-capital cannon for most purposes.",
   "DisplayCategory": 1,
   "ComponentStatsId": 1,
   "Faction": 10001,

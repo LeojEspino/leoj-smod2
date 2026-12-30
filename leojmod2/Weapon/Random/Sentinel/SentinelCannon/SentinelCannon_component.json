@@ -2,7 +2,7 @@
   "ItemType": 1,
   "Id": 651000,
   "Name": "<SENTINEL> Bolter",
-  "Description": "This is a built-in weapon of the Sentinel.\n\nThis rapid-firing cannon is capable of releasing hundreds of small bolts at the enemy in rapid succession. It's range is rather short, but it will tear apart any incoming threats.",
+  "Description": "This is a built-in weapon of the Sentinel.\n\nThis rapid-firing cannon is capable of releasing hundreds of small bolts at the enemy in rapid succession. It's range is rather short, but it will tear apart any incoming threats. \n\nPretty much used if the target is up close and in its way, better keep a distance...",
   "DisplayCategory": 1,
   "ComponentStatsId": 1,
   "Faction": 10001,

@@ -5,9 +5,9 @@
     {
       "Type": 1,
       "Image": "flare_0.png",
-      "Size": 0.2,
-      "Color": "#FFFFFF",
       "ColorMode": 1,
+      "Color": "#FFFFFF",
+      "Size": 0.2,
       "GrowthRate": 4.0,
       "TurnRate": 60.0
     },
@@ -27,9 +27,9 @@
     {
       "Type": 1,
       "Image": "tunel.png",
-      "Size": 0.3,
-      "Color": "#30FFFFFF",
       "ColorMode": 3,
+      "Color": "#30FFFFFF",
+      "Size": 0.3,
       "GrowthRate": 4.0
     }
   ]

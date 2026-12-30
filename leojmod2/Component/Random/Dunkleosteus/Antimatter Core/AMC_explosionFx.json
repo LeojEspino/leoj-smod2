@@ -5,8 +5,8 @@
     {
       "Type": 1,
       "Image": "flare_01.png",
-      "Size": 1.7,
       "Quantity": 2,
+      "Size": 1.7,
       "GrowthRate": 6.0
     },
     {
@@ -22,17 +22,15 @@
       "Type": 1,
       "Image": "light_01.png",
       "Quantity": 2,
-      "Size": 1.0,
       "GrowthRate": 1.5,
       "TurnRate": 30.0
     },
     {
       "Type": 1,
       "Image": "CloudWhite",
-      "Quantity": 2,
       "ColorMode": 3,
       "Color": "#5FFFFFFF",
-      "Size": 1.0,
+      "Quantity": 2,
       "GrowthRate": 1.5
     },
     {
@@ -45,9 +43,9 @@
     {
       "Type": 1,
       "Image": "circle_01.png",
-      "Quantity": 3,
       "ColorMode": 3,
       "Color": "#2FFFFFFF",
+      "Quantity": 3,
       "Size": 1.5,
       "GrowthRate": 2.0
     },
@@ -61,9 +59,9 @@
     {
       "Type": 1,
       "Image": "extend.png",
-      "Quantity": 3,
       "ColorMode": 3,
       "Color": "#2FFFFFFF",
+      "Quantity": 3,
       "Size": 1.2,
       "GrowthRate": 5.0
     },
