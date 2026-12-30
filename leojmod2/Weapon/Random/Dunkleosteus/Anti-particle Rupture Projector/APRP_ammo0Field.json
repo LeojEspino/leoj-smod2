@@ -5,8 +5,8 @@
     "Size": 1.5,
     "Velocity": 22.0,
     "Range": 40.0,
-    "BulletPrefab": 10220,
     "Color": "#7AF8FF",
+    "BulletPrefab": 10220,
     "EnergyCost": 70.0
   },
   "Controller": {

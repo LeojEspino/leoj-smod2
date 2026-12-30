@@ -4,8 +4,8 @@
   "Body": {
     "Size": 1.0,
     "Lifetime": 5.0,
-    "BulletPrefab": 10220,
-    "Color": "#7AF8FF"
+    "Color": "#7AF8FF",
+    "BulletPrefab": 10220
   },
   "Controller": {
     "Type": 3,
