@@ -3,13 +3,15 @@
   "Id": 1000134,
   "Body": {
     "Size": 20.0,
-    "Range": 200.0,
-    "Lifetime": 1.0,
-    "BulletPrefab": 19
+    "Lifetime": 0.5,
+    "BulletPrefab": 100035
   },
   "Controller": {
-    "Type": 2,
-    "StartingVelocityModifier": 0.1
+    "Type": 3,
+    "StartingVelocityModifier": 0.1,
+    "X": "-t*200",
+    "Size": "IF(t<0.25, 1, 1-((t-0.25)*4))",
+    "Length": "t*400"
   },
   "Triggers": [
     {
@@ -24,7 +26,11 @@
   "ImpactType": 1,
   "Effects": [
     {
-      "Power": 125.0
+      "Power": 33.0
+    },
+    {
+      "Type": 5,
+      "Power": 10.0
     }
   ]
 }

@@ -1,0 +1,36 @@
+{
+  "ItemType": 25,
+  "Id": 1000435,
+  "Body": {
+    "Size": 1.0,
+    "Lifetime": 3.4
+  },
+  "Triggers": [
+    {
+      "Condition": 1,
+      "EffectType": 2,
+      "Ammunition": 1000436,
+      "Color": "#00000000"
+    },
+    {
+      "Condition": 5,
+      "EffectType": 2,
+      "AudioClip": "pinkyryoshu_4_3-4",
+      "Ammunition": 1000139,
+      "Color": "#00000000",
+      "ColorMode": 1,
+      "Quantity": 1,
+      "Rotation": "90"
+    },
+    {
+      "Condition": 5,
+      "EffectType": 2,
+      "Ammunition": 1000439,
+      "Color": "#00000000",
+      "Quantity": 2,
+      "Rotation": "90+i*180",
+      "OffsetX": "0"
+    }
+  ],
+  "ImpactType": 1
+}

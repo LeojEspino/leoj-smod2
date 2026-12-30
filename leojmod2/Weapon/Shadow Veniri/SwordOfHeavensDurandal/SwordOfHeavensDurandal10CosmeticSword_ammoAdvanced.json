@@ -5,8 +5,15 @@
     "Size": 20.0,
     "Velocity": 200.0,
     "ParentVelocityEffect": 0.0,
+    "AttachedToParent": true,
     "Range": 200.0,
+    "Lifetime": 2.0,
     "BulletPrefab": 100010
+  },
+  "Controller": {
+    "Type": 3,
+    "StartingVelocityModifier": 0.1,
+    "Size": "IF(t<1, t, 1)"
   },
   "ImpactType": 1
 }

@@ -1,0 +1,16 @@
+{
+  "ItemType": 25,
+  "Id": 1000440,
+  "Body": {
+    "Size": 30.0,
+    "AttachedToParent": true,
+    "Lifetime": 1.5,
+    "BulletPrefab": 20025
+  },
+  "Controller": {
+    "Type": 3,
+    "StartingVelocityModifier": 0.1,
+    "Size": "IF(t<1, 1, 1-((t-1)*2))"
+  },
+  "ImpactType": 1
+}

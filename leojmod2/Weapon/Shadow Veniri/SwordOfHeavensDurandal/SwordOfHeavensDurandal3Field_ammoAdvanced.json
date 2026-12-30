@@ -4,14 +4,22 @@
   "Body": {
     "Size": 20.0,
     "ParentVelocityEffect": 0.0,
-    "Lifetime": 2.5
+    "Lifetime": 3.5,
+    "BulletPrefab": 100034
+  },
+  "Controller": {
+    "Type": 3,
+    "StartingVelocityModifier": 0.1,
+    "Rotation": "IF( t<0.5, 0, t<1, 135*(1-(1-(t-0.5))^4), t<1.5, 135*(1-(1-(t-1))^4) + 135, t<2, 135*(1-(1-(t-1.5))^4) + 270, t<2.5, 135*(1-(1-(t-2))^4) + 405, 540)",
+    "Size": "IF(t<0.5, 0+(t*2), 1)"
   },
   "Triggers": [
     {
       "Condition": 1,
       "EffectType": 1,
       "VisualEffect": 2,
-      "Color": "#00000000",
+      "Color": "#00FF00",
+      "ColorMode": 1,
       "Size": 1.0,
       "Lifetime": 0.5
     },
@@ -19,40 +27,40 @@
       "Condition": 1,
       "EffectType": 2,
       "Ammunition": 1000135,
-      "Color": "#00000000",
+      "Color": "#00FF00",
+      "ColorMode": 1,
       "Rotation": "45"
     },
     {
       "Condition": 1,
       "EffectType": 2,
       "Ammunition": 1000136,
-      "Color": "#00000000",
-      "Rotation": "-45"
+      "Color": "#00FF00",
+      "ColorMode": 1,
+      "Rotation": "135"
     },
     {
       "Condition": 1,
       "EffectType": 2,
       "Ammunition": 1000137,
-      "Color": "#00000000",
-      "Rotation": "90"
+      "Color": "#00FF00",
+      "ColorMode": 1,
+      "Rotation": "225"
     },
     {
-      "Condition": 5,
+      "Condition": 1,
       "EffectType": 2,
-      "AudioClip": "pinkyryoshu_4_3-4",
-      "Ammunition": 1000139,
-      "Color": "#00000000",
-      "Rotation": "-180",
-      "OffsetX": "-100"
+      "Ammunition": 1000434,
+      "Color": "#00FF00",
+      "ColorMode": 1,
+      "Rotation": "315"
     },
     {
-      "Condition": 5,
+      "Condition": 1,
       "EffectType": 2,
-      "AudioClip": "pinkyryoshu_4_3-4",
-      "Ammunition": 1000140,
-      "Color": "#00000000",
-      "Rotation": "-180",
-      "OffsetX": "-50"
+      "Ammunition": 1000435,
+      "Color": "#00FF00",
+      "ColorMode": 1
     }
   ],
   "ImpactType": 2,

@@ -2,6 +2,7 @@
   "ItemType": 25,
   "Id": 1000132,
   "Body": {
+    "DetonateWhenDestroyed": false,
     "Size": 9.0,
     "Velocity": 200.0,
     "ParentVelocityEffect": 0.0,
@@ -14,7 +15,8 @@
       "EffectType": 2,
       "AudioClip": "pinkyryoshu_3_2-2",
       "Ammunition": 1000133,
-      "Color": "#00000000",
+      "Color": "#6400FF00",
+      "ColorMode": 1,
       "Cooldown": 100.0,
       "OffsetX": "4.5"
     }

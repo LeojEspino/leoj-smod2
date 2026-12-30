@@ -1,0 +1,26 @@
+{
+  "ItemType": 25,
+  "Id": 1000426,
+  "Body": {
+    "Size": 9.0,
+    "ParentVelocityEffect": 0.0,
+    "AttachedToParent": true,
+    "Range": 999.0,
+    "Lifetime": 2.8,
+    "BulletPrefab": 100010
+  },
+  "Controller": {
+    "Type": 3,
+    "StartingVelocityModifier": 0.1,
+    "X": "IF( t<1, 5*(1-(1-t)^2), 5) + 2.5*SIN(t)"
+  },
+  "Triggers": [
+    {
+      "Condition": 5,
+      "EffectType": 2,
+      "Ammunition": 1000132,
+      "Color": "#00000000"
+    }
+  ],
+  "ImpactType": 1
+}

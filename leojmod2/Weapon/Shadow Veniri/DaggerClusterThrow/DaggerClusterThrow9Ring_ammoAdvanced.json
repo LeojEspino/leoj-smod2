@@ -6,7 +6,7 @@
     "Velocity": 30.0,
     "ParentVelocityEffect": 0.0,
     "Range": 60.0,
-    "Lifetime": 2.5,
+    "Lifetime": 2.4,
     "BulletPrefab": 100030
   },
   "Controller": {

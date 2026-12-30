@@ -2,15 +2,10 @@
   "ItemType": 25,
   "Id": 1000139,
   "Body": {
-    "Size": 30.0,
+    "Size": 50.0,
     "ParentVelocityEffect": 0.0,
     "Range": 200.0,
-    "Lifetime": 3.0,
-    "BulletPrefab": 19
-  },
-  "Controller": {
-    "Type": 2,
-    "StartingVelocityModifier": 0.1
+    "Lifetime": 0.5
   },
   "Triggers": [
     {
@@ -25,7 +20,7 @@
   "ImpactType": 1,
   "Effects": [
     {
-      "Power": 250.0
+      "Power": 350.0
     }
   ]
 }

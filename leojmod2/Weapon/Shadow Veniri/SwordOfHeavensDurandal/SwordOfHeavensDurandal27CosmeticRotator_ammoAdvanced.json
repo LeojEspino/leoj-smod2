@@ -1,0 +1,20 @@
+{
+  "ItemType": 25,
+  "Id": 1000442,
+  "Body": {
+    "Size": 1.0,
+    "AttachedToParent": true,
+    "Lifetime": 1.0
+  },
+  "Triggers": [
+    {
+      "Condition": 1,
+      "EffectType": 2,
+      "Ammunition": 1000440,
+      "Color": "#00000000",
+      "Rotation": "RANDOM(0, 360)",
+      "OffsetX": "0"
+    }
+  ],
+  "ImpactType": 1
+}

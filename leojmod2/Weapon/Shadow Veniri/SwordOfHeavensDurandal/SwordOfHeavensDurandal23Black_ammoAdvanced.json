@@ -1,0 +1,11 @@
+{
+  "ItemType": 25,
+  "Id": 1000438,
+  "Body": {
+    "Size": 200.0,
+    "Range": 999.0,
+    "Lifetime": 1.0,
+    "BulletPrefab": 100036
+  },
+  "ImpactType": 1
+}

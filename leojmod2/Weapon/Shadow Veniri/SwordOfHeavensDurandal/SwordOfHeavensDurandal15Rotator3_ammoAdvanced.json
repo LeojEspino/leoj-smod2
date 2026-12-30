@@ -1,0 +1,24 @@
+{
+  "ItemType": 25,
+  "Id": 1000430,
+  "Body": {
+    "Size": 1.0,
+    "AttachedToParent": true,
+    "Lifetime": 3.0
+  },
+  "Controller": {
+    "Type": 3,
+    "StartingVelocityModifier": 0.1,
+    "X": "IF(t<2, -1000, 0)",
+    "Rotation": "IF( t<3, 60*(1-(1-(t-2))^2), 60) + 15*SIN(t)"
+  },
+  "Triggers": [
+    {
+      "Condition": 1,
+      "EffectType": 2,
+      "Ammunition": 1000431,
+      "Color": "#00000000"
+    }
+  ],
+  "ImpactType": 1
+}

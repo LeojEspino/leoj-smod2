@@ -1,0 +1,18 @@
+{
+  "ItemType": 25,
+  "Id": 1000436,
+  "Body": {
+    "Size": 1.0,
+    "Lifetime": 1.5
+  },
+  "Triggers": [
+    {
+      "Condition": 5,
+      "EffectType": 2,
+      "AudioClip": "pinkyryoshu_4_3-1",
+      "Ammunition": 1000437,
+      "Color": "#00000000"
+    }
+  ],
+  "ImpactType": 1
+}

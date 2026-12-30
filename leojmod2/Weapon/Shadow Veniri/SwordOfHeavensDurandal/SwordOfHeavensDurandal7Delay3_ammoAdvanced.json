@@ -2,9 +2,16 @@
   "ItemType": 25,
   "Id": 1000137,
   "Body": {
-    "Size": 1.0,
+    "Size": 5.9,
     "ParentVelocityEffect": 0.0,
-    "Lifetime": 1.5
+    "Range": 999.0,
+    "Lifetime": 1.5,
+    "BulletPrefab": 100010
+  },
+  "Controller": {
+    "Type": 3,
+    "StartingVelocityModifier": 0.1,
+    "X": "IF(t<0.5, 30*(1-(1-(t/2))^4) - 50, -20)"
   },
   "Triggers": [
     {
@@ -13,16 +20,16 @@
       "AudioClip": "pinkyryoshu_3_2-3",
       "Ammunition": 1000134,
       "Color": "#00000000",
-      "OffsetX": "-100"
+      "Quantity": 3,
+      "Rotation": "0",
+      "OffsetX": "20"
     },
     {
       "Condition": 5,
       "EffectType": 2,
-      "AudioClip": "pinkyryoshu_4_3-1",
       "Ammunition": 1000138,
-      "Color": "#00000000",
-      "OffsetX": "-100"
+      "Color": "#00000000"
     }
   ],
-  "ImpactType": 2
+  "ImpactType": 1
 }

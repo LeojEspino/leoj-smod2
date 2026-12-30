@@ -5,9 +5,11 @@
     "Size": 1.0,
     "ParentVelocityEffect": 0.0,
     "AttachedToParent": true,
+    "Range": 50.0,
     "Lifetime": 2.9,
     "Color": "#00FF00",
-    "EnergyCost": 100.0
+    "EnergyCost": 100.0,
+    "AiBulletBehavior": 2
   },
   "Triggers": [
     {
@@ -30,10 +32,34 @@
       "Lifetime": 1.0
     },
     {
-      "Condition": 5,
+      "Condition": 1,
       "EffectType": 2,
-      "Ammunition": 1000132,
-      "Color": "#00000000"
+      "Ammunition": 1000426,
+      "ColorMode": 1
+    },
+    {
+      "Condition": 1,
+      "EffectType": 2,
+      "Ammunition": 1000427,
+      "ColorMode": 1
+    },
+    {
+      "Condition": 1,
+      "EffectType": 2,
+      "Ammunition": 1000429,
+      "ColorMode": 1
+    },
+    {
+      "Condition": 1,
+      "EffectType": 2,
+      "Ammunition": 1000430,
+      "ColorMode": 1
+    },
+    {
+      "Condition": 1,
+      "EffectType": 2,
+      "Ammunition": 1000432,
+      "ColorMode": 1
     }
   ],
   "ImpactType": 2
