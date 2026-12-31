@@ -7,8 +7,7 @@
     "Velocity": 30.0,
     "ParentVelocityEffect": 0.0,
     "AttachedToParent": true,
-    "Range": 120.0,
-    "Lifetime": 4.0,
+    "Range": 150.0,
     "Color": "#FFE97F",
     "BulletPrefab": 4,
     "AiBulletBehavior": 1
@@ -20,7 +19,7 @@
   },
   "Triggers": [
     {
-      "Condition": 3,
+      "Condition": 2,
       "EffectType": 2,
       "AudioClip": "hit_01",
       "Ammunition": 652001,

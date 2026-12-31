@@ -6,16 +6,15 @@
     "Length": 1.0,
     "Velocity": 30.0,
     "ParentVelocityEffect": 0.0,
-    "Range": 150.0,
+    "Range": 115.0,
     "Weight": 0.15,
     "Color": "#FFE97F",
     "BulletPrefab": 4,
-    "EnergyCost": 200.0,
     "AiBulletBehavior": 1
   },
   "Controller": {
     "Type": 1,
-    "StartingVelocityModifier": 0.1,
+    "StartingVelocityModifier": 1.0,
     "SmartAim": true
   },
   "Triggers": [
