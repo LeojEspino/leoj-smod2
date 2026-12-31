@@ -6,7 +6,7 @@
     "Length": 1.0,
     "Velocity": 30.0,
     "ParentVelocityEffect": 0.0,
-    "Range": 115.0,
+    "Range": 130.0,
     "Weight": 0.15,
     "Color": "#FFE97F",
     "BulletPrefab": 4,
