@@ -1,0 +1,22 @@
+{
+  "ItemType": 25,
+  "Id": 1000447,
+  "Body": {
+    "Size": 1.0,
+    "Range": 999.0,
+    "Lifetime": 0.5,
+    "BulletPrefab": 100015
+  },
+  "Triggers": [
+    {
+      "Condition": 1,
+      "EffectType": 1,
+      "VisualEffect": 100016,
+      "Color": "#00000000",
+      "Size": 100.0,
+      "Lifetime": 0.5,
+      "UseBulletPosition": true
+    }
+  ],
+  "ImpactType": 1
+}

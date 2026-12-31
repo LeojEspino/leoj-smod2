@@ -1,0 +1,49 @@
+{
+  "ItemType": 25,
+  "Id": 1000445,
+  "Body": {
+    "Size": 40.0,
+    "Lifetime": 0.5
+  },
+  "Triggers": [
+    {
+      "Condition": 1,
+      "EffectType": 4,
+      "VisualEffect": 10003,
+      "AudioClip": "se_power1",
+      "Color": "#00000000",
+      "Size": 1.0,
+      "Lifetime": 0.5
+    },
+    {
+      "Condition": 1,
+      "EffectType": 2,
+      "Ammunition": 1000446,
+      "Color": "#00000000",
+      "Quantity": 25,
+      "Size": 1.0,
+      "RandomFactor": 1.0,
+      "PowerMultiplier": 1.0,
+      "Rotation": "RANDOM(-10, 10)",
+      "OffsetX": "0"
+    },
+    {
+      "Condition": 1,
+      "EffectType": 2,
+      "Ammunition": 1000446,
+      "Color": "#00000000",
+      "Quantity": 75,
+      "Size": 0.5,
+      "RandomFactor": 1.0,
+      "PowerMultiplier": 0.5,
+      "Rotation": "RANDOM(-10, 10)",
+      "OffsetX": "0"
+    }
+  ],
+  "ImpactType": 1,
+  "Effects": [
+    {
+      "Power": 250.0
+    }
+  ]
+}

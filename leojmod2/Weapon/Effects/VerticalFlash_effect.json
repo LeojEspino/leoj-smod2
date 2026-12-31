@@ -1,0 +1,17 @@
+{
+  "ItemType": 26,
+  "Id": 100016,
+  "Elements": [
+    {
+      "Type": 1,
+      "Image": "flashn7.png",
+      "Color": "#00000000"
+    },
+    {
+      "Type": 1,
+      "Image": "flashn7.png",
+      "ColorMode": 1,
+      "Size": 0.8
+    }
+  ]
+}
