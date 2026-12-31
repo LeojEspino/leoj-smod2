@@ -1,0 +1,10 @@
+{
+  "ItemType": 26,
+  "Id": 100014,
+  "Elements": [
+    {
+      "Image": "long_bullet_black_inverted.png",
+      "Color": "#00000000"
+    }
+  ]
+}

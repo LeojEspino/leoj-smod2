@@ -1,0 +1,10 @@
+{
+  "ItemType": 26,
+  "Id": 100013,
+  "Elements": [
+    {
+      "Image": "long_bullet_left.png",
+      "Color": "#00000000"
+    }
+  ]
+}

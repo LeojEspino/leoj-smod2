@@ -3,15 +3,13 @@
   "Id": 1000134,
   "Body": {
     "Size": 20.0,
-    "Lifetime": 0.5,
-    "BulletPrefab": 100035
+    "Lifetime": 0.5
   },
   "Controller": {
     "Type": 3,
     "StartingVelocityModifier": 0.1,
-    "X": "-t*200",
     "Size": "IF(t<0.25, 1, 1-((t-0.25)*4))",
-    "Length": "t*400"
+    "Length": "0"
   },
   "Triggers": [
     {
@@ -21,12 +19,20 @@
       "Color": "#00000000",
       "Size": 100.0,
       "Lifetime": 1.0
+    },
+    {
+      "Condition": 1,
+      "EffectType": 1,
+      "VisualEffect": 100014,
+      "Color": "#00000000",
+      "Size": 4.0,
+      "Lifetime": 0.5
     }
   ],
   "ImpactType": 1,
   "Effects": [
     {
-      "Power": 33.0
+      "Power": 100.0
     },
     {
       "Type": 5,

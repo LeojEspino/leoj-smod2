@@ -30,6 +30,12 @@
       "Quantity": 2,
       "Rotation": "90+i*180",
       "OffsetX": "0"
+    },
+    {
+      "Condition": 5,
+      "EffectType": 2,
+      "Ammunition": 1000438,
+      "Color": "#00000000"
     }
   ],
   "ImpactType": 1

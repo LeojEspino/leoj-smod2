@@ -4,8 +4,18 @@
   "Body": {
     "Size": 200.0,
     "Range": 999.0,
-    "Lifetime": 1.0,
+    "Lifetime": 1.8,
     "BulletPrefab": 100036
   },
+  "Triggers": [
+    {
+      "Condition": 5,
+      "EffectType": 4,
+      "VisualEffect": 100015,
+      "Color": "#00000000",
+      "Size": 1.0,
+      "Lifetime": 0.5
+    }
+  ],
   "ImpactType": 1
 }
