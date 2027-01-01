@@ -2,7 +2,7 @@
   "ItemType": 1,
   "Id": 190,
   "Name": "$DroneDefense_L",
-  "Description": "Greatly enhances drone defensive capabilities.\n\nInterferes with drone reconstruction, increasing reconstruction time in the event of drone losses.",
+  "Description": "Greatly enhances drone defensive capabilities.\n\nInterferes with drone reconstruction, increasing reconstruction time in the event of drone losses.\n\nOne of the heaviest droneswarm enhancement packages one could afford, providing immense bulk without compromise allows fighters and drones to brush off heavy firepower from enemy targets, and last longer when opening fire.",
   "DisplayCategory": 5,
   "Availability": 1,
   "ComponentStatsId": 190,

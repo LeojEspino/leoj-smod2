@@ -1,0 +1,86 @@
+{
+  "ItemType": 6,
+  "Id": 1000905,
+  "CellsExpansions": 2,
+  "ShipType": 3,
+  "ShipRarity": 2,
+  "SizeClass": 1,
+  "Name": "<color=#FF2929>S</color><color=#F0262E>u</color><color=#E22333>b</color><color=#D42039>t</color><color=#C61E3E>e</color><color=#B81B44>s</color><color=#AA1849>s</color><color=#9C154E>e</color><color=#8D1354>l</color><color=#7F1059>a</color><color=#710D5F>t</color><color=#630A64>o</color><color=#550869>r</color>",
+  "Description": "[ANOMALOUS HULL DESIGNATED \"SUBTESSELATOR\". CLASSIFY ENCOUNTER DEBRIEFING TO LEVEL \"OMEGA\"\n\n\"Keeping everyone else quiet on this one is gonna be a challenge for Venirian Intelligence.\"",
+  "Faction": 40000,
+  "IconImage": "subtesselator_icon.png",
+  "IconScale": 1.0,
+  "ModelImage": "subtesselator.png",
+  "ModelScale": 4.5,
+  "EngineColor": "#A17FFF",
+  "Engines": [
+    {
+      "Position": {
+        "x": -0.4,
+        "y": -0.25
+      },
+      "Size": 0.3
+    },
+    {
+      "Position": {
+        "x": -0.4,
+        "y": 0.25
+      },
+      "Size": 0.3
+    }
+  ],
+  "Layout": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000010000000000000000000000044400000000000000000000014441000000000000000000011444110000000000000000011103011100000000000000044220302244000000000000014422333224410000000000011442233322441100000000001133223332233110000000004413322333223314400000000441333000003331440000000001033300000333010000000001103550000055301100000004400355000005530044000000440030000000003004400000000003000000000300000000000000300000000030000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+  "Barrels": [
+    {
+      "Position": {
+        "x": 0.416666657
+      }
+    },
+    {
+      "Position": {
+        "x": 0.0833333358,
+        "y": 0.375
+      }
+    },
+    {
+      "Position": {
+        "x": 0.0833333358,
+        "y": -0.375
+      }
+    },
+    {
+      "Position": {
+        "x": -0.208333328,
+        "y": 0.625
+      }
+    },
+    {
+      "Position": {
+        "x": -0.208333328,
+        "y": -0.625
+      }
+    },
+    {
+      "Position": {
+        "x": -0.516666651,
+        "y": 0.7
+      }
+    },
+    {
+      "Position": {
+        "x": -0.516666651,
+        "y": -0.7
+      }
+    }
+  ],
+  "Features": {
+    "EnergyResistance": 1.0,
+    "KineticResistance": 1.0,
+    "HeatResistance": 1.0,
+    "EquipmentWeightBonus": -0.5,
+    "ArmorBonus": -0.5,
+    "ShieldBonus": 0.75,
+    "EnergyBonus": 1.0
+  },
+  "BuiltinDevices": []
+}

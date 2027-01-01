@@ -1,0 +1,10 @@
+{
+  "ItemType": 3,
+  "Id": 1001120,
+  "FireRate": 3.0,
+  "Spread": 5.0,
+  "ActivationType": 1,
+  "ShotSound": "voltaic_discharge_fire_01",
+  "ShotEffectPrefab": "FlashAdditive",
+  "ControlButtonIcon": "controls_shot"
+}

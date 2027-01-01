@@ -1,0 +1,25 @@
+{
+  "ItemType": 1,
+  "Id": 1001130,
+  "Name": "Vacuum Destabilizer",
+  "DisplayCategory": 1,
+  "Availability": 3,
+  "ComponentStatsId": 1,
+  "Faction": 40000,
+  "Level": 400,
+  "Icon": "shotgun52.png",
+  "Color": "#E599D4FF",
+  "Layout": "110110110",
+  "CellType": "4",
+  "WeaponId": 1001130,
+  "AmmunitionId": 1001132,
+  "WeaponSlotType": "S",
+  "PossibleModifications": [
+    14,
+    66,
+    2,
+    16,
+    5,
+    7
+  ]
+}

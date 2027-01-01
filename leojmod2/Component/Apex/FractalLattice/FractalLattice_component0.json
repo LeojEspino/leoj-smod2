@@ -1,0 +1,21 @@
+{
+  "ItemType": 1,
+  "Id": 1001003,
+  "Name": "Fractal Tile",
+  "Description": "<i>\"It's so beautiful, its as if i can see through the firmament of reality.\"</i>\n\n<i><size=20>- unknown.</size></i>",
+  "DisplayCategory": 2,
+  "Availability": 3,
+  "ComponentStatsId": 1001003,
+  "Faction": 40000,
+  "Level": 400,
+  "Icon": "fractal_lattice_s.png",
+  "Layout": "1",
+  "CellType": "1",
+  "PossibleModifications": [
+    10,
+    3,
+    15,
+    9,
+    1
+  ]
+}

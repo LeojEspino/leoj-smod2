@@ -2,7 +2,7 @@
   "ItemType": 1,
   "Id": 186,
   "Name": "$DroneFactory_L",
-  "Description": "Greatly enhances drone reconstruction speed if losses occurs.",
+  "Description": "Greatly enhances drone reconstruction speed if losses occurs.\n\nMuch criticial to the Koreran Navy, the largest of nanoforges are able to produce impressive drone swarms within minutes, making the few ships capable of mounting such a system near impossible to close in and engage over heavy orbiting clouds of drones.",
   "DisplayCategory": 5,
   "Availability": 1,
   "ComponentStatsId": 186,

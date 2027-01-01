@@ -1,0 +1,13 @@
+{
+  "ItemType": 11,
+  "Id": 1001011,
+  "ArmorPoints": -30.0,
+  "EnergyPoints": -30.0,
+  "EnergyRechargeRate": -40.0,
+  "ShieldPoints": 60.0,
+  "ShieldRechargeRate": 3.0,
+  "ShieldRechargeCooldownModifier": -0.02,
+  "Weight": -5000.0,
+  "EnginePower": 9.0,
+  "TurnRate": 9.0
+}

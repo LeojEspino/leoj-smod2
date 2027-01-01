@@ -1,0 +1,14 @@
+{
+  "ItemType": 1,
+  "Id": 1001011,
+  "Name": "Complex Fractal Diffraction",
+  "Description": "<i>\"The structure casually violates mass-energy equivalence, and the mass...\"\n\"A shield was projected with it.\"</i>\n\n<i><size=20>- Foundation R&D, [REDACTED].</size></i>\n\n<i><size=20>-0.02 shield recharge cooldown.</size></i>",
+  "DisplayCategory": 6,
+  "Availability": 3,
+  "ComponentStatsId": 1001011,
+  "Faction": 40000,
+  "Level": 400,
+  "Icon": "diffractor.png",
+  "Layout": "111111111",
+  "CellType": "2"
+}

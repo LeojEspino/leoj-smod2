@@ -1,0 +1,44 @@
+{
+  "ItemType": 26,
+  "Id": 1001122,
+  "Elements": [
+    {
+      "Type": 9,
+      "Image": "8explosion.png",
+      "ColorMode": 2,
+      "Color": "#000000",
+      "Size": 0.66,
+      "GrowthRate": -1.0
+    },
+    {
+      "Type": 1,
+      "Image": "rift1.png",
+      "ColorMode": 2,
+      "Size": 1.1,
+      "GrowthRate": -1.0
+    },
+    {
+      "Type": 7,
+      "Image": "laserthin.png",
+      "ColorMode": 2,
+      "Quantity": 6,
+      "Size": 1.2,
+      "TurnRate": 1.0,
+      "Lifetime": 0.5
+    },
+    {
+      "Type": 2,
+      "Image": "harsh_wave.png",
+      "Color": "#00000000",
+      "Size": 2.0,
+      "Lifetime": 0.65
+    },
+    {
+      "Type": 2,
+      "Image": "wave",
+      "Color": "#00000000",
+      "Size": 1.5,
+      "Lifetime": 0.75
+    }
+  ]
+}

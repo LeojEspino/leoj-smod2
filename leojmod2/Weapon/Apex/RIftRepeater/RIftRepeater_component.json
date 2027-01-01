@@ -1,0 +1,25 @@
+{
+  "ItemType": 1,
+  "Id": 1001120,
+  "Name": "Rift Repeater",
+  "Description": "<i>\"Nothing was left of our fighter squadrons, tore through hulls too. I don't know if we can afford to repair the damages.\"</i>\n\n<i><size=20>- Intercept unknown.</size></i>",
+  "DisplayCategory": 1,
+  "Availability": 3,
+  "ComponentStatsId": 1,
+  "Faction": 40000,
+  "Level": 400,
+  "Icon": "heat_ray.png",
+  "Color": "#D67FFF",
+  "Layout": "1111",
+  "CellType": "4",
+  "WeaponId": 1001120,
+  "AmmunitionId": 1001120,
+  "WeaponSlotType": "L",
+  "PossibleModifications": [
+    16,
+    5,
+    66,
+    14,
+    7
+  ]
+}

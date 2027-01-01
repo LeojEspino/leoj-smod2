@@ -1,0 +1,14 @@
+{
+  "ItemType": 1,
+  "Id": 1001010,
+  "Name": "Fractal Diffraction",
+  "Description": "<i>\"I didn't think anything could make mass cease.\"</i>\n\n<i><size=20>- Report from Exoves</size></i>\n\n<i><size=20>-0.01 shield recharge cooldown.</size></i>",
+  "DisplayCategory": 6,
+  "Availability": 3,
+  "ComponentStatsId": 1001010,
+  "Faction": 40000,
+  "Level": 400,
+  "Icon": "diffractor.png",
+  "Layout": "1111",
+  "CellType": "2"
+}

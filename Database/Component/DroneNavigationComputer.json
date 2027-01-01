@@ -2,7 +2,7 @@
   "ItemType": 1,
   "Id": 53,
   "Name": "$DroneNavigationComputer_S",
-  "Description": "Slightly enhances drone engagement range.\n\nInterferes with drone reconstruction, increasing reconstruction time in the event of drone losses.",
+  "Description": "Slightly enhances drone engagement range.\n\nInterferes with drone reconstruction, increasing reconstruction time in the event of drone losses.\n\nThe criticality of firepower projection over even longer distances that standard hangar command-and-control cannot provide pushed Kortex Arms Manufacturing to develop a modular, long-range comms package to allow drones to maintain signals from their carriers even at extreme ranges.",
   "DisplayCategory": 5,
   "Availability": 1,
   "ComponentStatsId": 53,

@@ -2,7 +2,7 @@
   "ItemType": 1,
   "Id": 167,
   "Name": "$IonCannon_M_1",
-  "Description": "Fires very fast blasts that ignores point defense.",
+  "Description": "Fires very fast blasts that ignores point defense.\n\nEmpire doctrine, much preferring way of long-range firepower and suppression over what most combat doctrines typically show, necessitated a high-energy bolter capable of suppressive fire at ranges longer than common ranges.\n\nThe result was a weapon firing ionized bolts capable of inflicting considerable amounts of damage rapidly, amplified by it's compact design, and in turn, ability to be amassed. ",
   "DisplayCategory": 1,
   "Availability": 1,
   "ComponentStatsId": 1,

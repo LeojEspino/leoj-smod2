@@ -1,0 +1,9 @@
+{
+  "ItemType": 11,
+  "Id": 1001001,
+  "EnergyPoints": 16.0,
+  "EnergyRechargeRate": 82.5,
+  "ShieldRechargeRate": 11.0,
+  "Weight": 1200.0,
+  "EnergyAbsorption": 16.0
+}

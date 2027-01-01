@@ -1,0 +1,34 @@
+{
+  "ItemType": 26,
+  "Id": 1001130,
+  "Elements": [
+    {
+      "Type": 4,
+      "Image": "smoke_02.png",
+      "Color": "#80FFFFFF",
+      "Size": 0.4,
+      "GrowthRate": 3.8,
+      "TurnRate": 60.0,
+      "ParticleSize": 0.001
+    },
+    {
+      "Type": 4,
+      "Image": "flame_04.png",
+      "Color": "#00000000",
+      "Size": 0.3,
+      "GrowthRate": 2.4,
+      "TurnRate": 60.0,
+      "Lifetime": 0.8,
+      "ParticleSize": 0.001
+    },
+    {
+      "Type": 1,
+      "Image": "long_bullet.png",
+      "Color": "#B5FFFFFF",
+      "Size": 0.4,
+      "GrowthRate": 2.0,
+      "Lifetime": 0.8,
+      "ParticleSize": 0.001
+    }
+  ]
+}

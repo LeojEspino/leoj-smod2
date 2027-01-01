@@ -1,0 +1,26 @@
+{
+  "ItemType": 1,
+  "Id": 1001100,
+  "Name": "Kinetic Pulser",
+  "Description": "<i>\"Rapid electromagnetic inversions and intrusions detected.\"</i>\n\n<i><size=20>- Intercept unknown.</size></i>",
+  "DisplayCategory": 1,
+  "Availability": 3,
+  "ComponentStatsId": 1,
+  "Faction": 40000,
+  "Level": 400,
+  "Icon": "gun77.png",
+  "Layout": "1111",
+  "CellType": "4",
+  "WeaponId": 1001100,
+  "AmmunitionId": 1001100,
+  "WeaponSlotType": "C",
+  "PossibleModifications": [
+    16,
+    5,
+    7,
+    66,
+    8,
+    13,
+    2
+  ]
+}

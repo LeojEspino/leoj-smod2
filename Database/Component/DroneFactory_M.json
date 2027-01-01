@@ -2,7 +2,7 @@
   "ItemType": 1,
   "Id": 187,
   "Name": "$DroneFactory_M",
-  "Description": "Moderately enhances drone reconstruction speed if losses occurs.",
+  "Description": "Moderately enhances drone reconstruction speed if losses occurs.\n\nThe ability for carriers to churn out lost drones in battle allows Koreran carriers to field neverending droneswarms and such, capable of attrition over prolonged battles.",
   "DisplayCategory": 5,
   "Availability": 1,
   "ComponentStatsId": 187,

@@ -124,6 +124,28 @@
         "MinAmount": 3,
         "MaxAmount": 3
       }
+    },
+    {
+      "Code": 2005,
+      "Loot": {
+        "Type": 21,
+        "Items": [
+          {
+            "Weight": 1.0,
+            "Loot": {
+              "Type": 30,
+              "ItemId": 5000
+            }
+          },
+          {
+            "Weight": 1.0,
+            "Loot": {
+              "Type": 30,
+              "ItemId": 1000905
+            }
+          }
+        ]
+      }
     }
   ]
 }

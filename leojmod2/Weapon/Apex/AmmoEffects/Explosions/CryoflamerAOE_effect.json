@@ -1,0 +1,46 @@
+{
+  "ItemType": 26,
+  "Id": 1001131,
+  "Elements": [
+    {
+      "Type": 4,
+      "Image": "smoke_01.png",
+      "Color": "#80FFFFFF",
+      "Quantity": 2,
+      "Size": 0.3,
+      "GrowthRate": 2.8,
+      "TurnRate": 60.0,
+      "ParticleSize": 0.001
+    },
+    {
+      "Type": 4,
+      "Image": "smoke_02.png",
+      "Color": "#00000000",
+      "Size": 0.15,
+      "GrowthRate": 1.7,
+      "TurnRate": 60.0,
+      "Lifetime": 0.8,
+      "ParticleSize": 0.001
+    },
+    {
+      "Type": 4,
+      "Image": "fire_02.png",
+      "Color": "#B5FFFFFF",
+      "Size": 0.15,
+      "GrowthRate": 1.7,
+      "TurnRate": 69.0,
+      "Lifetime": 0.8,
+      "ParticleSize": 0.001
+    },
+    {
+      "Type": 4,
+      "Image": "SDML_pullwave.png",
+      "Color": "#00000000",
+      "Size": 0.28,
+      "GrowthRate": 2.0,
+      "TurnRate": 80.0,
+      "Lifetime": 0.6,
+      "ParticleSize": 0.001
+    }
+  ]
+}

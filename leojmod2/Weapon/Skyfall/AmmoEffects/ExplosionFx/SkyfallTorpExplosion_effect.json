@@ -7,15 +7,16 @@
       "Image": "light_01.png",
       "Color": "#00000000",
       "Size": 0.01,
-      "GrowthRate": 20.0,
-      "Lifetime": 0.75
+      "GrowthRate": 49.0,
+      "Lifetime": 0.65,
+      "Inverse": true
     },
     {
       "Type": 1,
       "Image": "31explosion.png",
       "Color": "#00000000",
       "Size": 0.001,
-      "GrowthRate": 35.0,
+      "GrowthRate": 65.0,
       "Lifetime": 0.5
     },
     {
@@ -23,14 +24,14 @@
       "Image": "13explosion.png",
       "Color": "#00000000",
       "Size": 0.001,
-      "GrowthRate": 25.0,
+      "GrowthRate": 45.0,
       "Lifetime": 0.75
     },
     {
       "Type": 1,
       "Image": "harsh_wave2.png",
       "Color": "#00000000",
-      "Size": 2.0,
+      "Size": 2.5,
       "Lifetime": 0.3
     },
     {
@@ -48,25 +49,32 @@
     {
       "Type": 5,
       "Color": "#00000000",
-      "Size": 2.5,
+      "Size": 1.1,
       "Lifetime": 0.5
     },
     {
       "Type": 2,
-      "Image": "wave",
+      "Image": "harsh_wave.png",
       "ColorMode": 2,
       "Color": "#00000000",
       "Size": 3.0,
-      "Lifetime": 0.75
+      "Lifetime": 0.65
     },
     {
-      "Type": 8,
-      "Image": "laserthin.png",
       "Color": "#00000000",
-      "Quantity": 6,
-      "Size": 1.5,
+      "Size": 0.001,
+      "Lifetime": 0.0,
+      "ParticleSize": 0.001
+    },
+    {
+      "Type": 1,
+      "Image": "9flash.png",
+      "ColorMode": 1,
+      "Color": "#000000",
+      "Size": 0.001,
+      "GrowthRate": 35.0,
       "Lifetime": 0.5,
-      "ParticleSize": 4.5
+      "Inverse": true
     }
   ]
 }

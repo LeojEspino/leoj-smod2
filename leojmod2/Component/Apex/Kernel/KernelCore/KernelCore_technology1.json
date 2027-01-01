@@ -1,0 +1,11 @@
+{
+  "ItemType": 10,
+  "Id": 1001001,
+  "ItemId": 1001001,
+  "Faction": 40000,
+  "Hidden": true,
+  "Special": true,
+  "Dependencies": [
+    1001000
+  ]
+}

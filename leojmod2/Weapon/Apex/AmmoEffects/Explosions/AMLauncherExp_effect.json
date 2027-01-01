@@ -1,0 +1,70 @@
+{
+  "ItemType": 26,
+  "Id": 1001111,
+  "Elements": [
+    {
+      "Type": 1,
+      "Image": "light_01.png",
+      "Color": "#00000000",
+      "Size": 0.4,
+      "GrowthRate": 8.0,
+      "Lifetime": 0.75
+    },
+    {
+      "Type": 1,
+      "Image": "31explosion.png",
+      "Color": "#00000000",
+      "Size": 0.1,
+      "GrowthRate": 60.0,
+      "Lifetime": 0.5
+    },
+    {
+      "Type": 1,
+      "Image": "13explosion.png",
+      "Color": "#00000000",
+      "Size": 0.1,
+      "GrowthRate": 50.0,
+      "Lifetime": 0.75
+    },
+    {
+      "Type": 1,
+      "Image": "harsh_wave2.png",
+      "Color": "#00000000",
+      "Size": 2.0,
+      "Lifetime": 0.3
+    },
+    {
+      "Type": 3,
+      "Image": "hdspiral.png",
+      "ColorMode": 2,
+      "Color": "#7F92FF",
+      "Quantity": 4,
+      "Size": 0.2,
+      "GrowthRate": 15.0,
+      "TurnRate": 35.0,
+      "Lifetime": 0.5,
+      "ParticleSize": 0.001
+    },
+    {
+      "Type": 5,
+      "Color": "#00000000",
+      "Size": 2.5,
+      "Lifetime": 0.5
+    },
+    {
+      "Type": 2,
+      "Image": "harsh_wave.png",
+      "ColorMode": 2,
+      "Color": "#00000000",
+      "Size": 3.0,
+      "Lifetime": 0.75
+    },
+    {
+      "Type": 1,
+      "Image": "star",
+      "Color": "#00000000",
+      "Size": 1.5,
+      "Lifetime": 0.25
+    }
+  ]
+}

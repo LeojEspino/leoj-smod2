@@ -1,0 +1,14 @@
+{
+  "ItemType": 26,
+  "Id": 1001110,
+  "Elements": [
+    {
+      "Type": 6,
+      "Image": "flare_01.png",
+      "Color": "#00000000",
+      "Size": 0.01,
+      "Lifetime": 0.4,
+      "ParticleSize": 5.0
+    }
+  ]
+}

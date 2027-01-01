@@ -1,0 +1,19 @@
+{
+  "ItemType": 1,
+  "Id": 1001002,
+  "Name": "Kernel \"Charybdis\"",
+  "Description": "<i>\"What we can figure out is that it is a singularity of some sorts. What we cannot is what kind it is, or how energy is created from it.\"</i>\n\n<i><size=20>- unknown research sites.</size></i>",
+  "DisplayCategory": 3,
+  "Availability": 3,
+  "ComponentStatsId": 1001002,
+  "Faction": 40000,
+  "Level": 400,
+  "Icon": "kernel_charybdis.png",
+  "Layout": "0110111111110110",
+  "CellType": "2",
+  "PossibleModifications": [
+    12,
+    9,
+    15
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "ItemType": 11,
+  "Id": 1001005,
+  "Type": 1,
+  "ArmorPoints": 10.0,
+  "ArmorRepairRate": 0.75,
+  "EnergyPoints": 6.0,
+  "ShieldPoints": 10.0,
+  "ShieldRechargeRate": 2.0,
+  "Weight": 120.0,
+  "EnergyAbsorption": 3.0,
+  "KineticResistance": 3.0,
+  "EnergyResistance": 3.0,
+  "ThermalResistance": 3.0
+}

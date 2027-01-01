@@ -1,0 +1,170 @@
+{
+  "ItemType": 6,
+  "Id": 1000900,
+  "CellsExpansions": 2,
+  "ShipType": 3,
+  "ShipRarity": 2,
+  "SizeClass": 2,
+  "Name": "<color=#FF2929>T</color><color=#ED252F>e</color><color=#DB2236>s</color><color=#CA1E3D>s</color><color=#B81B44>e</color><color=#A6174A>l</color><color=#951451>a</color><color=#831158>t</color><color=#710D5F>o</color><color=#600A65>r</color>",
+  "Description": "<i>\"By far one of the largest anomalous 'vessels' we ever encountered. Nearly the entire fleet was devastated, and we couldnt recover hull samples after, much to the chagrin of R&D. Some higher-ups are asking about sabotage, mutiny, or some unknown third party. I don't think you're getting how hard it is to get the reality of the situation to them.\"</i>",
+  "Faction": 40000,
+  "IconImage": "tesselator_icon.png",
+  "IconScale": 1.0,
+  "ModelImage": "tesselator.png",
+  "ModelScale": 6.0,
+  "EngineColor": "#A17FFF",
+  "Engines": [
+    {
+      "Position": {
+        "x": -0.2,
+        "y": -0.15
+      },
+      "Size": 0.4
+    },
+    {
+      "Position": {
+        "x": -0.2,
+        "y": 0.15
+      },
+      "Size": 0.4
+    }
+  ],
+  "Layout": "000000000000000000000000000000000000000000000000000000000000000000000000001100000000000000000000000000001100000000000000000000000000101101000000000000000000000000144441000000000000000000000044044440440000000000000000000044044440440000000000000000000110044440011000000000000000000144422224441000000000000000044144422224441440000000000000044344422224443440000000000000044333322223333440000000000000113333222222333311000000000000443332222222233344000000000000443332222222233344000000000000443335552255533344000000000000113335552255533311000000000001113335552255533311100000000001113333003300333311100000000001110333003300333011100000000044110330003300033011440000000044010330003300033010440000000010004400003300004400010000000000004400003300004400000000000000001000000000000100000000000000001000000000000100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+  "Barrels": [
+    {
+      "Position": {
+        "x": 0.551724136
+      },
+      "AutoAimingArc": 90.0,
+      "RotationSpeed": 25.0,
+      "WeaponClass": "CLMTSA"
+    },
+    {
+      "Position": {
+        "x": 0.551724136,
+        "y": 0.275862068
+      },
+      "Rotation": 45.0,
+      "AutoAimingArc": 360.0,
+      "RotationSpeed": 60.0,
+      "WeaponClass": "CLMTS"
+    },
+    {
+      "Position": {
+        "x": 0.551724136,
+        "y": -0.275862068
+      },
+      "Rotation": -45.0,
+      "AutoAimingArc": 360.0,
+      "RotationSpeed": 60.0,
+      "WeaponClass": "CLMTS"
+    },
+    {
+      "Position": {
+        "x": 0.310344815,
+        "y": 0.2413793
+      },
+      "AutoAimingArc": 120.0,
+      "RotationSpeed": 40.0,
+      "WeaponClass": "CLMTS"
+    },
+    {
+      "Position": {
+        "x": 0.310344815,
+        "y": -0.2413793
+      },
+      "AutoAimingArc": 120.0,
+      "RotationSpeed": 40.0,
+      "WeaponClass": "CLMTS"
+    },
+    {
+      "Position": {
+        "x": 0.2413793,
+        "y": 0.4827586
+      },
+      "Rotation": 25.0,
+      "AutoAimingArc": 60.0,
+      "RotationSpeed": 30.0,
+      "WeaponClass": "CLMTS"
+    },
+    {
+      "Position": {
+        "x": 0.2413793,
+        "y": -0.4827586
+      },
+      "Rotation": -25.0,
+      "AutoAimingArc": 60.0,
+      "RotationSpeed": 30.0,
+      "WeaponClass": "CLMTS"
+    },
+    {
+      "Position": {
+        "x": -0.03448276,
+        "y": 0.551724136
+      },
+      "Rotation": 25.0,
+      "AutoAimingArc": 60.0,
+      "RotationSpeed": 30.0,
+      "WeaponClass": "CLMTS"
+    },
+    {
+      "Position": {
+        "x": -0.03448276,
+        "y": -0.551724136
+      },
+      "Rotation": -25.0,
+      "AutoAimingArc": 60.0,
+      "RotationSpeed": 30.0,
+      "WeaponClass": "CLMTS"
+    },
+    {
+      "Position": {
+        "x": -0.4827586,
+        "y": 0.6896552
+      },
+      "Rotation": 125.0,
+      "AutoAimingArc": 360.0,
+      "RotationSpeed": 60.0,
+      "WeaponClass": "CLMTS"
+    },
+    {
+      "Position": {
+        "x": -0.4827586,
+        "y": -0.6896552
+      },
+      "Rotation": -125.0,
+      "AutoAimingArc": 360.0,
+      "RotationSpeed": 60.0,
+      "WeaponClass": "CLMTS"
+    },
+    {
+      "Position": {
+        "x": -0.620689631,
+        "y": 0.413793117
+      },
+      "Rotation": 180.0,
+      "AutoAimingArc": 360.0,
+      "RotationSpeed": 60.0,
+      "WeaponClass": "CLMTS"
+    },
+    {
+      "Position": {
+        "x": -0.620689631,
+        "y": -0.413793117
+      },
+      "Rotation": 180.0,
+      "AutoAimingArc": 360.0,
+      "RotationSpeed": 60.0,
+      "WeaponClass": "CLMTS"
+    }
+  ],
+  "Features": {
+    "EnergyResistance": 1.0,
+    "KineticResistance": 1.0,
+    "HeatResistance": 1.0,
+    "EquipmentWeightBonus": -0.5,
+    "ArmorBonus": -0.5,
+    "ShieldBonus": 0.75,
+    "EnergyBonus": 1.0
+  }
+}

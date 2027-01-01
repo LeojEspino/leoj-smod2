@@ -1,0 +1,18 @@
+{
+  "ItemType": 1,
+  "Id": 10001021,
+  "Name": "Complex Recursive Diversion",
+  "Description": "<i>\"Grav sensors are being overloaded, the thing is moving- [STATIC]\"</i>\n\n<i><size=20>- intercept, unknown.</size></i>",
+  "DisplayCategory": 4,
+  "Availability": 3,
+  "ComponentStatsId": 10001021,
+  "Faction": 40000,
+  "Level": 400,
+  "Icon": "fractal_drive.png",
+  "Layout": "111111111",
+  "CellType": "5",
+  "PossibleModifications": [
+    2,
+    11
+  ]
+}

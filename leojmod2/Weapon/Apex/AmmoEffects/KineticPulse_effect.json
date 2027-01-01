@@ -1,0 +1,28 @@
+{
+  "ItemType": 26,
+  "Id": 10011000,
+  "Elements": [
+    {
+      "Type": 1,
+      "Image": "star",
+      "Color": "#00000000",
+      "Size": 1.2
+    },
+    {
+      "Type": 1,
+      "Image": "13explosion.png",
+      "Color": "#00000000",
+      "Size": 0.001,
+      "GrowthRate": 20.0,
+      "Lifetime": 0.75
+    },
+    {
+      "Type": 1,
+      "Image": "31explosion.png",
+      "Color": "#00000000",
+      "Size": 0.1,
+      "GrowthRate": 25.0,
+      "Lifetime": 0.75
+    }
+  ]
+}

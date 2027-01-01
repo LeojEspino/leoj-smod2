@@ -19,7 +19,6 @@
   },
   "Triggers": [
     {
-      "SyncLifetimeWithBullet": true,
       "Condition": 1,
       "EffectType": 1,
       "VisualEffect": 5003,

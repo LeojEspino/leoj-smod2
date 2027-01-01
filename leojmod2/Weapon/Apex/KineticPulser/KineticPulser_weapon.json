@@ -1,0 +1,9 @@
+{
+  "ItemType": 3,
+  "Id": 1001100,
+  "FireRate": 3.0,
+  "Spread": 8.0,
+  "ActivationType": 1,
+  "ShotSound": "antimatter_blaster_fire_01",
+  "ControlButtonIcon": "controls_shot"
+}

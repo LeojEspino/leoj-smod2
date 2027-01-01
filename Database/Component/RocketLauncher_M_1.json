@@ -2,7 +2,7 @@
   "ItemType": 1,
   "Id": 165,
   "Name": "$RocketLauncher_M_1",
-  "Description": "Fires long range rockets. Inaccurate.",
+  "Description": "Fires long range rockets. Inaccurate.\n\nAttempts by the Empire 8th and 6th Divisions to develop high-yield torpedoes, in spite of their particularly subpar, to some, even ineffectual results, their data was beneficial to the development of the Rocket Launcher, if to recoup from the failures of previous projects.\n\nAlbeit low-yield and dumbfire in nature, much of the fuel meant as explosive allowed them to reach baffling ranges, granting battlegroups the ability to suppress enemy vessels from long range, and more often than not, scare off the few who really thought they were high-yield torpedoes.",
   "DisplayCategory": 1,
   "Availability": 1,
   "ComponentStatsId": 1,

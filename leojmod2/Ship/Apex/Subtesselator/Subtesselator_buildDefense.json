@@ -1,0 +1,17 @@
+{
+  "ItemType": 8,
+  "Id": 1000908,
+  "Disabled": false,
+  "ShipId": 1000905,
+  "AvailableForPlayer": true,
+  "AvailableForEnemy": true,
+  "DifficultyClass": 3,
+  "BuildFaction": 40000,
+  "CustomAI": 0,
+  "Components": [],
+  "NotAvailableInGame": false,
+  "ExtendedLayout": false,
+  "RandomColor": false,
+  "LeftSatelliteBuild": 0,
+  "RightSatelliteBuild": 0
+}

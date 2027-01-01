@@ -1,0 +1,26 @@
+{
+  "ItemType": 1,
+  "Id": 1001110,
+  "Name": "Antimatter Spiral Launcher",
+  "Description": "<i>\"It's a run of the mill AM payload, yes, nothing special, but I am talking about the delivery system. Nothing reads from the 'missile' when it launches, in some cases, invisible to the naked eye. Only grav-sensors can reliably visualize the construct, and even with that information, we are unable to deduce anything else from it.\"</i>\n\n<i><size=20>- Foundation R&D memo, recovered.</size></i>",
+  "DisplayCategory": 1,
+  "Availability": 3,
+  "ComponentStatsId": 1,
+  "Faction": 40000,
+  "Level": 400,
+  "Icon": "antimatter_missile.png",
+  "Color": "#B299FF",
+  "Layout": "1111",
+  "CellType": "4",
+  "WeaponId": 1001110,
+  "AmmunitionId": 1001111,
+  "WeaponSlotType": "M",
+  "PossibleModifications": [
+    14,
+    16,
+    5,
+    66,
+    7,
+    2
+  ]
+}

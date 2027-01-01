@@ -2,7 +2,7 @@
   "ItemType": 1,
   "Id": 52,
   "Name": "$DroneFactory_S",
-  "Description": "Slightly enhances drone reconstruction speed if losses occurs.",
+  "Description": "Slightly enhances drone reconstruction speed if losses occurs.\n\nThe demands of specialized nanoforges for carriers, as the typical dronebay cannot provide one, were answered by the corporation which provided much of Koreran military arms production, and spearheaded the technology of drone carriers, only known as Kortex Arms Manufacturing.",
   "DisplayCategory": 5,
   "Availability": 1,
   "ComponentStatsId": 52,

@@ -1,0 +1,19 @@
+{
+  "ItemType": 1,
+  "Id": 1001001,
+  "Name": "Kernel \"Maelstrom\"",
+  "Description": "<i>\"I will consider how to dig out this thing's secrets. First things first, however, is to make sure nobody gets a psychotic breakdown working on it.\"</i>\n\n<i><size=20>- Recovered memo from Foundation R&D.</size></i>",
+  "DisplayCategory": 3,
+  "Availability": 3,
+  "ComponentStatsId": 1001001,
+  "Faction": 40000,
+  "Level": 400,
+  "Icon": "kernel_maelstrom.png",
+  "Layout": "111111111",
+  "CellType": "2",
+  "PossibleModifications": [
+    12,
+    9,
+    15
+  ]
+}

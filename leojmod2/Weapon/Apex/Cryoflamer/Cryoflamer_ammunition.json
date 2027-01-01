@@ -1,0 +1,55 @@
+{
+  "ItemType": 25,
+  "Id": 1001130,
+  "Body": {
+    "Size": 3.2,
+    "Velocity": 25.0,
+    "Range": 35.0,
+    "Color": "#C6FFFF",
+    "BulletPrefab": 1001130
+  },
+  "Controller": {
+    "Type": 3,
+    "StartingVelocityModifier": 0.1,
+    "X": "t*25",
+    "Rotation": "IF(t<0.1,RANDOM(0,360))",
+    "Size": "IF(t<0.01,1,0.66+t*1.8)"
+  },
+  "Triggers": [
+    {
+      "Condition": 1,
+      "EffectType": 1,
+      "VisualEffect": 1001130,
+      "Color": "#00000000",
+      "Size": 1.28,
+      "Lifetime": 1.0,
+      "Cooldown": 0.08
+    },
+    {
+      "Condition": 3,
+      "EffectType": 2,
+      "AudioClip": "beam_hit_01",
+      "Ammunition": 1001131,
+      "Color": "#00000000",
+      "Quantity": 1,
+      "Size": 4.4,
+      "RandomFactor": 1.0,
+      "PowerMultiplier": 1.8,
+      "Rotation": "RANDOM(0,360)",
+      "OffsetX": "1"
+    },
+    {
+      "Condition": 3,
+      "EffectType": 2,
+      "AudioClip": "rift_explosion_01",
+      "Ammunition": 1001122,
+      "Color": "#00000000",
+      "Quantity": 1,
+      "Size": 3.1,
+      "RandomFactor": 1.0,
+      "PowerMultiplier": 3.0,
+      "OffsetX": "RANDOM(0,3)",
+      "OffsetY": "RANDOM(0,3)"
+    }
+  ]
+}

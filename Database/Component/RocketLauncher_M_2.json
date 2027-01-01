@@ -2,7 +2,7 @@
   "ItemType": 1,
   "Id": 166,
   "Name": "$RocketLauncher_M_2",
-  "Description": "Fires high yield, but inaccurate rockets at long range.",
+  "Description": "Fires high yield, but inaccurate rockets at long range.\n\nDespite the failures for proper high-yield torpedoes demonstrated among development teams, a minority, advocates for avant garde and unconventional technology took to themselves to develop the original desired weapon, utilizing the well-established successes of the Rocket Launcher.\n\nAdvancements in technology since the Rocket Launcher allowed them to fit much more explosive without compromising much on speed. Armor was useless; conventional weapons and the specialized Point Defense would intercept them immediately, so it was mostly removed to maintain the high velocity rockets the original design utilized.\n\nThe resulting weapon was impressive both in field testing and active combat, yet some proponents, fearful of whatever catastrophic failure original torpedo designs had, pushed back. In the end, however, the weapon was endorsed, and such, utilized throughout brigades.",
   "DisplayCategory": 1,
   "Availability": 1,
   "ComponentStatsId": 1,

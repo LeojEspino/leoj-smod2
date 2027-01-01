@@ -1,0 +1,32 @@
+{
+  "ItemType": 25,
+  "Id": 1001132,
+  "Body": {
+    "Size": 1.0,
+    "ParentVelocityEffect": 0.0,
+    "AttachedToParent": true,
+    "Range": 35.0,
+    "Lifetime": 0.2,
+    "Color": "#B5B8D3FD",
+    "BulletPrefab": 19,
+    "EnergyCost": 5.0
+  },
+  "Controller": {
+    "StartingVelocityModifier": 0.1
+  },
+  "Triggers": [
+    {
+      "Condition": 8,
+      "EffectType": 2,
+      "Ammunition": 1001130,
+      "Color": "#00000000",
+      "Quantity": 1,
+      "Size": 0.46,
+      "Cooldown": 0.05,
+      "PowerMultiplier": 1.0,
+      "Rotation": "0",
+      "OffsetX": "0"
+    }
+  ],
+  "ImpactType": 2
+}

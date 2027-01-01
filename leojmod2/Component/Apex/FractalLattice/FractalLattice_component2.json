@@ -1,0 +1,21 @@
+{
+  "ItemType": 1,
+  "Id": 1001005,
+  "Name": "Fractal Tesseract",
+  "Description": "<i>\"Let our bodies return into figments, one with the infinity of the universe, within naught and existence.\"</i>\n\n<i><size=20>- unknown.</size></i>",
+  "DisplayCategory": 2,
+  "Availability": 3,
+  "ComponentStatsId": 1001005,
+  "Faction": 40000,
+  "Level": 400,
+  "Icon": "fractal_lattice_l.png",
+  "Layout": "111111111",
+  "CellType": "1",
+  "PossibleModifications": [
+    10,
+    3,
+    15,
+    9,
+    1
+  ]
+}

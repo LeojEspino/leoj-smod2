@@ -1,0 +1,18 @@
+{
+  "ItemType": 1,
+  "Id": 10001020,
+  "Name": "Recursive Diversion",
+  "Description": "<i>\"As inversion waves collapse within the construct, a.. um, we believe it's a sort of nonbaryonic particle wavefront being released.\"</i>\n\n<i><size=20>- [REDACTED] Site, Veniri.</size></i>",
+  "DisplayCategory": 4,
+  "Availability": 3,
+  "ComponentStatsId": 10001020,
+  "Faction": 40000,
+  "Level": 400,
+  "Icon": "fractal_drive.png",
+  "Layout": "1111",
+  "CellType": "5",
+  "PossibleModifications": [
+    2,
+    11
+  ]
+}
