@@ -1,0 +1,26 @@
+{
+  "ItemType": 25,
+  "Id": 1000443,
+  "Body": {
+    "Size": 1.0,
+    "ParentVelocityEffect": 0.0,
+    "Lifetime": 2.5
+  },
+  "Controller": {
+    "Type": 3,
+    "StartingVelocityModifier": 0.1,
+    "Rotation": "IF(t<1, 160, t<1.5, -160*((t-1)/0.5)^4+160, 0)"
+  },
+  "Triggers": [
+    {
+      "Condition": 1,
+      "EffectType": 2,
+      "Ammunition": 1000144,
+      "Color": "#00000000",
+      "Quantity": 1,
+      "Rotation": "0",
+      "OffsetX": "20"
+    }
+  ],
+  "ImpactType": 1
+}

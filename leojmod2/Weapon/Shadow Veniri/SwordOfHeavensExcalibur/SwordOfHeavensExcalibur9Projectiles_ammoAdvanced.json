@@ -1,0 +1,26 @@
+{
+  "ItemType": 25,
+  "Id": 1000446,
+  "Body": {
+    "Size": 2.0,
+    "Velocity": 80.0,
+    "Range": 80.0,
+    "CanBeDisarmed": true
+  },
+  "Triggers": [
+    {
+      "Condition": 1,
+      "EffectType": 1,
+      "VisualEffect": 100016,
+      "Color": "#00000000",
+      "Size": 5.0,
+      "UseBulletPosition": true
+    }
+  ],
+  "ImpactType": 1,
+  "Effects": [
+    {
+      "Power": 10.0
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "ItemType": 26,
+  "Id": 100017,
+  "Elements": [
+    {
+      "Type": 1,
+      "Image": "bbforceblast.png",
+      "Color": "#00000000"
+    }
+  ]
+}

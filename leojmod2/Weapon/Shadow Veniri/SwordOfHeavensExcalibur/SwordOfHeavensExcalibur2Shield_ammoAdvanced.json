@@ -53,7 +53,29 @@
       "Condition": 2,
       "EffectType": 2,
       "Ammunition": 1000143,
-      "Color": "#00000000"
+      "Color": "#00000000",
+      "OffsetY": "-2"
+    },
+    {
+      "Condition": 2,
+      "EffectType": 2,
+      "Ammunition": 1000443,
+      "Color": "#00000000",
+      "OffsetY": "2"
+    },
+    {
+      "Condition": 2,
+      "EffectType": 2,
+      "Ammunition": 1000444,
+      "Color": "#00000000",
+      "OffsetX": "10"
+    },
+    {
+      "Condition": 1,
+      "EffectType": 2,
+      "Ammunition": 1000448,
+      "Color": "#4000FF00",
+      "ColorMode": 1
     }
   ],
   "ImpactType": 1
