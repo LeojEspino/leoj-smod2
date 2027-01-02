@@ -1,0 +1,32 @@
+{
+  "ItemType": 25,
+  "Id": 5042,
+  "Body": {
+    "Size": 10.0,
+    "ParentVelocityEffect": 0.0,
+    "Lifetime": 3.0,
+    "Color": "#B0BAFF",
+    "EnergyCost": 100.0
+  },
+  "Controller": {
+    "StartingVelocityModifier": 0.1
+  },
+  "Triggers": [
+    {
+      "SyncLifetimeWithBullet": true,
+      "Condition": 1,
+      "EffectType": 1,
+      "VisualEffect": 5006,
+      "Size": 36.0,
+      "Lifetime": 1.0
+    },
+    {
+      "Condition": 1,
+      "EffectType": 2,
+      "Ammunition": 5043,
+      "Quantity": 1
+    }
+  ],
+  "ImpactType": 1,
+  "Effects": []
+}

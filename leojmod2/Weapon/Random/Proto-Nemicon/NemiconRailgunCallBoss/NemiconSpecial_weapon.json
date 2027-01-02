@@ -1,0 +1,8 @@
+{
+  "ItemType": 3,
+  "Id": 5040,
+  "WeaponClass": 1,
+  "FireRate": 0.05,
+  "ActivationType": 1,
+  "ControlButtonIcon": "controls_selfdestruct"
+}

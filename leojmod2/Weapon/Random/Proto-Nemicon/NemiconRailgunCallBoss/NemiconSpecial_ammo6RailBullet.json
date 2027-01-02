@@ -1,0 +1,50 @@
+{
+  "ItemType": 25,
+  "Id": 5046,
+  "Body": {
+    "Size": 7.5,
+    "Lifetime": 1.2,
+    "BulletPrefab": 5006
+  },
+  "Controller": {
+    "Type": 3,
+    "StartingVelocityModifier": 0.1,
+    "X": "-100+200*t"
+  },
+  "Triggers": [
+    {
+      "Condition": 1,
+      "EffectType": 1,
+      "AudioClip": "shot_01"
+    },
+    {
+      "Condition": 8,
+      "EffectType": 2,
+      "Ammunition": 5047,
+      "Quantity": 1,
+      "Cooldown": 0.02,
+      "Rotation": "0"
+    },
+    {
+      "Condition": 3,
+      "EffectType": 2,
+      "Ammunition": 5048,
+      "Quantity": 4,
+      "Cooldown": 0.05,
+      "RandomFactor": 1.0,
+      "Rotation": "RANDOM(-30,30)"
+    },
+    {
+      "Condition": 3,
+      "EffectType": 2,
+      "Ammunition": 5049,
+      "Quantity": 1
+    }
+  ],
+  "ImpactType": 1,
+  "Effects": [
+    {
+      "Power": 1200.0
+    }
+  ]
+}

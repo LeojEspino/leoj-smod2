@@ -1,0 +1,15 @@
+{
+  "ItemType": 1,
+  "Id": 5040,
+  "Name": "Nemicon \"Termination\" Targeting Protocol - Last Stand -",
+  "Description": "-- RESTRICTED INFORMATION --\n\n-- DO NOT DISTRIBUTE --\n\nExperimental Radar System.\n\nProvides targeting and hyperspace positioning link for JayVee Shipyard's Bombardment Railgun Array, allowing the Nemicon to designate an area for total annihilation.\n\nThe Nemicon has just passed a rift to another universe, and thus can still request fire support from the Railgun Array...at least for this last fight.",
+  "DisplayCategory": 1,
+  "ComponentStatsId": 1,
+  "Icon": "call.png",
+  "Color": "#B8B7FE",
+  "Layout": "1",
+  "CellType": "4",
+  "WeaponId": 5040,
+  "AmmunitionId": 5040,
+  "WeaponSlotType": "B"
+}
