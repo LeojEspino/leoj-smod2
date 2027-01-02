@@ -1,0 +1,33 @@
+{
+  "ItemType": 25,
+  "Id": 1000465,
+  "Body": {
+    "Size": 1.0,
+    "AttachedToParent": true,
+    "Lifetime": 15.0,
+    "CanBeDisarmed": true,
+    "FriendlyFire": true
+  },
+  "Controller": {
+    "Type": 3,
+    "StartingVelocityModifier": 0.1,
+    "X": "IF(t<12, 1000, 0)"
+  },
+  "Triggers": [
+    {
+      "Condition": 8,
+      "EffectType": 2,
+      "Ammunition": 1000466,
+      "Color": "#00000000",
+      "Cooldown": 0.1,
+      "OffsetX": "-300"
+    },
+    {
+      "Condition": 5,
+      "EffectType": 1,
+      "AudioClip": "loboutis_3_1-3",
+      "Color": "#00000000"
+    }
+  ],
+  "ImpactType": 1
+}

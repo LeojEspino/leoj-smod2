@@ -1,0 +1,23 @@
+{
+  "ItemType": 25,
+  "Id": 1000459,
+  "Body": {
+    "Size": 1.0,
+    "Lifetime": 1.0
+  },
+  "Triggers": [
+    {
+      "Condition": 1,
+      "EffectType": 2,
+      "AudioClip": "loboutis_3_1-4",
+      "Ammunition": 1000460,
+      "Color": "#00000000",
+      "Quantity": 3,
+      "Size": 10.0,
+      "PowerMultiplier": 30.0,
+      "Rotation": "i*120",
+      "OffsetX": "10"
+    }
+  ],
+  "ImpactType": 1
+}

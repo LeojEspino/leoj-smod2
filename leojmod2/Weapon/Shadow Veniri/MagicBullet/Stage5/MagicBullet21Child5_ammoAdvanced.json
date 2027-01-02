@@ -1,0 +1,19 @@
+{
+  "ItemType": 25,
+  "Id": 1000466,
+  "Body": {
+    "Size": 10.0,
+    "ParentVelocityEffect": 0.0,
+    "Range": 999.0,
+    "Lifetime": 0.1
+  },
+  "Triggers": [
+    {
+      "Condition": 1,
+      "EffectType": 2,
+      "Ammunition": 1000467,
+      "Color": "#00000000"
+    }
+  ],
+  "ImpactType": 1
+}

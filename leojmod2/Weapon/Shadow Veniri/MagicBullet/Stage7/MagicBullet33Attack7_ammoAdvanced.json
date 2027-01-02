@@ -1,0 +1,17 @@
+{
+  "ItemType": 25,
+  "Id": 1000478,
+  "Body": {
+    "Size": 4.0,
+    "Velocity": 80.0,
+    "Range": 100.0,
+    "BulletPrefab": 10,
+    "FriendlyFire": true
+  },
+  "ImpactType": 1,
+  "Effects": [
+    {
+      "Power": 777.0
+    }
+  ]
+}

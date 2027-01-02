@@ -1,0 +1,77 @@
+{
+  "ItemType": 25,
+  "Id": 1000109,
+  "Body": {
+    "Size": 1.0,
+    "AttachedToParent": true,
+    "Range": 100.0,
+    "Lifetime": 0.05,
+    "Color": "#0094FF",
+    "EnergyCost": 7.0,
+    "FriendlyFire": true,
+    "AiBulletBehavior": 1
+  },
+  "Controller": {
+    "Type": 3,
+    "StartingVelocityModifier": 0.1,
+    "X": "1"
+  },
+  "Triggers": [
+    {
+      "Condition": 1,
+      "EffectType": 1,
+      "AudioClip": "loboutis_3_1-3",
+      "Color": "#00000000"
+    },
+    {
+      "Condition": 5,
+      "EffectType": 2,
+      "Ammunition": 1000449,
+      "Color": "#00000000",
+      "OffsetX": "-300"
+    },
+    {
+      "Condition": 1,
+      "EffectType": 2,
+      "Ammunition": 1000110,
+      "Color": "#00000000"
+    },
+    {
+      "Condition": 1,
+      "EffectType": 2,
+      "Ammunition": 1000452,
+      "Color": "#00000000"
+    },
+    {
+      "Condition": 1,
+      "EffectType": 2,
+      "Ammunition": 1000456,
+      "Color": "#00000000"
+    },
+    {
+      "Condition": 1,
+      "EffectType": 2,
+      "Ammunition": 1000461,
+      "Color": "#00000000"
+    },
+    {
+      "Condition": 1,
+      "EffectType": 2,
+      "Ammunition": 1000465,
+      "Color": "#00000000"
+    },
+    {
+      "Condition": 1,
+      "EffectType": 2,
+      "Ammunition": 1000469,
+      "Color": "#00000000"
+    },
+    {
+      "Condition": 1,
+      "EffectType": 2,
+      "Ammunition": 1000475,
+      "Color": "#00000000"
+    }
+  ],
+  "ImpactType": 1
+}

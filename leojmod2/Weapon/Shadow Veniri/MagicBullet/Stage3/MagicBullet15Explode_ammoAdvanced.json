@@ -1,0 +1,24 @@
+{
+  "ItemType": 25,
+  "Id": 1000460,
+  "Body": {
+    "Size": 1.0,
+    "Lifetime": 0.5
+  },
+  "Triggers": [
+    {
+      "Condition": 1,
+      "EffectType": 1,
+      "VisualEffect": 9,
+      "Color": "#00000000",
+      "Size": 1.0,
+      "Lifetime": 0.5
+    }
+  ],
+  "ImpactType": 1,
+  "Effects": [
+    {
+      "Power": 1.0
+    }
+  ]
+}

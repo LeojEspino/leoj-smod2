@@ -1,0 +1,16 @@
+{
+  "ItemType": 25,
+  "Id": 1000449,
+  "Body": {
+    "Size": 20.0,
+    "Lifetime": 0.5,
+    "FriendlyFire": true
+  },
+  "ImpactType": 1,
+  "Effects": [
+    {
+      "DamageType": 3,
+      "Power": 20.0
+    }
+  ]
+}

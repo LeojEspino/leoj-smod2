@@ -1,0 +1,16 @@
+{
+  "ItemType": 25,
+  "Id": 1000451,
+  "Body": {
+    "Size": 1.0,
+    "Velocity": 80.0,
+    "Range": 100.0,
+    "BulletPrefab": 10
+  },
+  "ImpactType": 1,
+  "Effects": [
+    {
+      "Power": 77.0
+    }
+  ]
+}
