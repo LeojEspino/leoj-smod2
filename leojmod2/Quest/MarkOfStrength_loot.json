@@ -1,0 +1,10 @@
+{
+  "ItemType": 16,
+  "Id": 100075,
+  "Loot": {
+    "Type": 25,
+    "ItemId": 10006,
+    "MinAmount": 1,
+    "MaxAmount": 1
+  }
+}

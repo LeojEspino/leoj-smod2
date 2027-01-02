@@ -1,0 +1,14 @@
+{
+  "ItemType": 30,
+  "Id": 100080,
+  "MaxEnemyShips": "1",
+  "TimeLimit": "0",
+  "LootCondition": 2,
+  "DisableRandomLoot": true,
+  "DisableAsteroids": true,
+  "CustomSoundtrack": [
+    {
+      "Audio": "The Rabbit Has Landed"
+    }
+  ]
+}

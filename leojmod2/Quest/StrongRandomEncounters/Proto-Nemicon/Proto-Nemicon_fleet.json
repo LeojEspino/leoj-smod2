@@ -1,0 +1,11 @@
+{
+  "ItemType": 18,
+  "Id": 100081,
+  "Factions": {},
+  "LevelBonus": 500,
+  "NoRandomShips": true,
+  "SpecificShips": [
+    5001
+  ],
+  "CombatRules": 100080
+}
