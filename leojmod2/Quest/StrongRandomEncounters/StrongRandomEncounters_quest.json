@@ -1,0 +1,124 @@
+{
+  "ItemType": 15,
+  "Id": 100076,
+  "Name": "Strong Random Encounter",
+  "Nodes": [
+    {
+      "Id": 1,
+      "Type": 16,
+      "DefaultTransition": 2,
+      "Transitions": [
+        {
+          "TargetNode": 4,
+          "Requirement": {
+            "Type": 3,
+            "Requirements": [
+              {
+                "Type": 26,
+                "Loot": {
+                  "Type": 30,
+                  "ItemId": 5000
+                }
+              }
+            ]
+          },
+          "Weight": 1.0
+        }
+      ]
+    },
+    {
+      "Id": 999,
+      "Type": 40
+    },
+    {
+      "Id": 2,
+      "Type": 10,
+      "Message": "Oh, you already fought all the available ones bud!",
+      "Loot": 100081,
+      "Character": 5365,
+      "Actions": [
+        {
+          "TargetNode": 3,
+          "ButtonText": ">>>"
+        }
+      ]
+    },
+    {
+      "Id": 3,
+      "Type": 35,
+      "DefaultTransition": 999,
+      "Loot": 100081
+    },
+    {
+      "Id": 4,
+      "Type": 10,
+      "Message": "A powerful foe is coming!",
+      "Character": 5365,
+      "Actions": [
+        {
+          "TargetNode": 5,
+          "ButtonText": ">>>"
+        }
+      ]
+    },
+    {
+      "Id": 5,
+      "Type": 10,
+      "Message": "A sleek, blue-white vessel appeared. This vessel appears unassuming, but you cannot shake off the feeling that something is amiss, especially given the warning you just received. This may be a tough one.",
+      "Enemy": 100081,
+      "Actions": [
+        {
+          "TargetNode": 6,
+          "ButtonText": "Attack!"
+        },
+        {
+          "TargetNode": 999,
+          "ButtonText": "I'M OUT!"
+        }
+      ]
+    },
+    {
+      "Id": 6,
+      "Type": 20,
+      "DefaultTransition": 8,
+      "FailureTransition": 7,
+      "Enemy": 100081
+    },
+    {
+      "Id": 7,
+      "Type": 10,
+      "Message": "Darn you lost! Will you rematch?",
+      "Enemy": 100081,
+      "Character": 5365,
+      "Actions": [
+        {
+          "TargetNode": 6,
+          "ButtonText": "Again!"
+        },
+        {
+          "TargetNode": 999,
+          "ButtonText": "Nah bro."
+        }
+      ]
+    },
+    {
+      "Id": 8,
+      "Type": 10,
+      "Message": "You defeated it!",
+      "Loot": 100082,
+      "Character": 5365,
+      "Actions": [
+        {
+          "TargetNode": 9,
+          "ButtonText": "Nice"
+        }
+      ]
+    },
+    {
+      "Id": 9,
+      "Type": 35,
+      "DefaultTransition": 999,
+      "Loot": 100082
+    }
+  ]
+}

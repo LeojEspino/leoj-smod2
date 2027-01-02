@@ -263,6 +263,15 @@
             ]
           },
           "Weight": 1.0
+        },
+        {
+          "TargetNode": 49,
+          "Requirement": {
+            "Type": 25,
+            "ItemId": 10006,
+            "MinValue": 1
+          },
+          "Weight": 1.0
         }
       ]
     },
@@ -774,6 +783,23 @@
       "Type": 35,
       "DefaultTransition": 999,
       "Loot": 100081
+    },
+    {
+      "Id": 49,
+      "Type": 10,
+      "Message": "! ! ! Powerful energy signature detected ! ! !",
+      "Actions": [
+        {
+          "TargetNode": 50,
+          "ButtonText": "Oh no"
+        }
+      ]
+    },
+    {
+      "Id": 50,
+      "Type": 43,
+      "DefaultTransition": 999,
+      "Quest": 100076
     }
   ]
 }
